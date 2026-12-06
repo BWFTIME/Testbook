@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sync-fc147eaa027ce273e6b5",
+    "title": "Reflection of Light · Part 1",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6f3ee8d21ba0f29aa7c1",
+        "q": "Reflection of Light Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6f48e8d21ba0f29aa7c3",
+        "q": "Home Physics Reflection of Light Nirman 2026 29-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-d22642c0c3ec9938d301",
+    "title": "Reflection of Light · Part 2",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6f53e8d21ba0f29aa7c5",
+        "q": "Reflection of Light Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6f60e8d21ba0f29aa7c7",
+        "q": "Home Physics Reflection of Light Nirman Part 2 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-5f14f9f3c0cc4ab34072",
+    "title": "Reflection of Light · Part 3",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6f6ae8d21ba0f29aa7c9",
+        "q": "Reflection of Light Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6f77e8d21ba0f29aa7cb",
+        "q": "Home Physics Reflection of Light Nirman Part 3-1 01-05-2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-1b8c91a9bbd677dd267a",
+    "title": "Reflection of Light · Part 4",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6f81e8d21ba0f29aa7cd",
+        "q": "Reflection of Light Part-04"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6f91e8d21ba0f29aa7cf",
+        "q": "Home Physics Reflection of Light Nirman Part 4 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-1d01d49165f68933c235",
+    "title": "Reflection of Light · Part 5",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6f9ee8d21ba0f29aa7d1",
+        "q": "Reflection of Light Part-05"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6fabe8d21ba0f29aa7d3",
+        "q": "Home Physics Reflection of Light Nirman Part 5 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-449ca66ece551a233292",
+    "title": "Reflection of Light · Part 6",
+    "chapter": "Physics / Reflection of Light",
+    "videos": [
+      {
+        "i": "6a5f6fb6e8d21ba0f29aa7d5",
+        "q": "Reflection of Light Part-06"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6fbfe8d21ba0f29aa7d7",
+        "q": "Home Physics Reflection of Light Nirman Part 6 2026"
+      }
+    ],
+    "tests": []
+  }
+]

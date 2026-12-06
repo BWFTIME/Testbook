@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sync-4dc4ee4f7bf2af551922",
+    "title": "Sound · Part 1",
+    "chapter": "Physics / Sound",
+    "videos": [
+      {
+        "i": "6a5f70b3e8d21ba0f29aa801",
+        "q": "Home Physics Sound Part-1 25-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f70cce8d21ba0f29aa805",
+        "q": "Home Physics Sound Part-1 25-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-73c894fb6bbc9f4042b5",
+    "title": "Sound · Part 2",
+    "chapter": "Physics / Sound",
+    "videos": [
+      {
+        "i": "6a5f70bfe8d21ba0f29aa803",
+        "q": "Home Physics Sound Part-2 26-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f70d8e8d21ba0f29aa807",
+        "q": "Home Physics Sound Part 2 Nirman 2026 26-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-4eee74db97c1ffcdf901",
+    "title": "Sound · Part 3",
+    "chapter": "Physics / Sound",
+    "videos": [
+      {
+        "i": "6a5f70e3e8d21ba0f29aa809",
+        "q": "Home Physics Sound Part-3 27-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f70eee8d21ba0f29aa80b",
+        "q": "Home Physics Sound Part 3 Nirman 2026 27-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-f0886c654ba730ca0fd8",
+    "title": "Sound · Part 4",
+    "chapter": "Physics / Sound",
+    "videos": [
+      {
+        "i": "6a5f70fae8d21ba0f29aa80d",
+        "q": "Home Physics Sound Part-4 28-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7115e8d21ba0f29aa811",
+        "q": "Home Physics Sound Part 4 Nirman 2026 28-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-876741ef947fa951feb6",
+    "title": "Sound · Part 5",
+    "chapter": "Physics / Sound",
+    "videos": [
+      {
+        "i": "6a5f7109e8d21ba0f29aa80f",
+        "q": "Home Physics Sound Part-5 29-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7123e8d21ba0f29aa813",
+        "q": "Home Physics Sound Part 5 Nirman 2026 29-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

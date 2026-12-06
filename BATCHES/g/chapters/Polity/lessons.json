@@ -1,0 +1,554 @@
+[
+  {
+    "id": "0-0",
+    "title": "Lecture-1 Making Of Constitution",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b059bf9794678687ed52e61"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0599c5794678687ed52e53"
+      },
+      {
+        "i": "6b059bf9794678687ed52e62"
+      },
+      {
+        "i": "6b05a6d6794678687ed52ec4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a6c5794678687ed52ec1"
+      }
+    ]
+  },
+  {
+    "id": "0-1",
+    "title": "Lecture-2 Salient Feature Of Constitution",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a6df794678687ed52ec6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0599c6794678687ed52e58"
+      },
+      {
+        "i": "6b05a6f1794678687ed52eca"
+      },
+      {
+        "i": "6b05a6f9794678687ed52ecc"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a6e8794678687ed52ec8"
+      }
+    ]
+  },
+  {
+    "id": "0-2",
+    "title": "Lecture-3 Preamble",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a702794678687ed52ece"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0599c5794678687ed52e55"
+      },
+      {
+        "i": "6b05a713794678687ed52ed2"
+      },
+      {
+        "i": "6b05a71d794678687ed52ed4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a70b794678687ed52ed0"
+      }
+    ]
+  },
+  {
+    "id": "0-3",
+    "title": "Lecture-4 Union & Its Territory",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a727794678687ed52ed6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a631794678687ed52e9a"
+      },
+      {
+        "i": "6b05a73f794678687ed52ee2"
+      },
+      {
+        "i": "6b05a747794678687ed52ee4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a730794678687ed52ed8"
+      }
+    ]
+  },
+  {
+    "id": "0-4",
+    "title": "Lecture-5 Citizenship",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a750794678687ed52ee6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a639794678687ed52e9c"
+      },
+      {
+        "i": "6b05a762794678687ed52eea"
+      },
+      {
+        "i": "6b05a76a794678687ed52eec"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a759794678687ed52ee8"
+      }
+    ]
+  },
+  {
+    "id": "0-5",
+    "title": "Lecture-6 Fundamental Rights",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a777794678687ed52eee"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a642794678687ed52ea2"
+      },
+      {
+        "i": "6b05a788794678687ed52ef2"
+      },
+      {
+        "i": "6b05a791794678687ed52ef4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a77f794678687ed52ef0"
+      }
+    ]
+  },
+  {
+    "id": "0-6",
+    "title": "Lecture-7 Fundamental Rights Part-2",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a799794678687ed52ef6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a64e794678687ed52ea8"
+      },
+      {
+        "i": "6b05a7ab794678687ed52efa"
+      },
+      {
+        "i": "6b05a7b4794678687ed52efc"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a7a2794678687ed52ef8"
+      }
+    ]
+  },
+  {
+    "id": "0-7",
+    "title": "Lecture-8 Fundamental Rights Part-3",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a7bc794678687ed52efe"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a656794678687ed52eaa"
+      },
+      {
+        "i": "6b05a7e2794678687ed52f02"
+      },
+      {
+        "i": "6b05a7ea794678687ed52f04"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a7da794678687ed52f00"
+      }
+    ]
+  },
+  {
+    "id": "0-8",
+    "title": "Lecture-9 Dpsp & Fundamental Rights",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a7f3794678687ed52f06"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a65f794678687ed52eac"
+      },
+      {
+        "i": "6b05a804794678687ed52f0a"
+      },
+      {
+        "i": "6b05a80d794678687ed52f0c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a7fb794678687ed52f08"
+      }
+    ]
+  },
+  {
+    "id": "0-9",
+    "title": "Lecture-10 Fundamental Duties & Amendments",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a816794678687ed52f0e"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a668794678687ed52eae"
+      },
+      {
+        "i": "6b05a827794678687ed52f12"
+      },
+      {
+        "i": "6b05a82f794678687ed52f14"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a81e794678687ed52f10"
+      }
+    ]
+  },
+  {
+    "id": "0-10",
+    "title": "Lecture-11 President & Vice President",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a838794678687ed52f16"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a670794678687ed52eb0"
+      },
+      {
+        "i": "6b05a84a794678687ed52f1a"
+      },
+      {
+        "i": "6b05a853794678687ed52f1c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a841794678687ed52f18"
+      }
+    ]
+  },
+  {
+    "id": "0-11",
+    "title": "Lecture-12 Prime Minister & Council Of Ministers",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a85f794678687ed52f1e"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a67f794678687ed52eb2"
+      },
+      {
+        "i": "6b05a870794678687ed52f22"
+      },
+      {
+        "i": "6b05a879794678687ed52f24"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a867794678687ed52f20"
+      }
+    ]
+  },
+  {
+    "id": "0-12",
+    "title": "Lecture-13 Parliament Part-1",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a881794678687ed52f26"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a688794678687ed52eb4"
+      },
+      {
+        "i": "6b05a893794678687ed52f2a"
+      },
+      {
+        "i": "6b05a89c794678687ed52f2c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a88a794678687ed52f28"
+      }
+    ]
+  },
+  {
+    "id": "0-13",
+    "title": "Lecture-14 Parliament Part-2",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a8a4794678687ed52f2e"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a690794678687ed52eb6"
+      },
+      {
+        "i": "6b05a8b5794678687ed52f32"
+      },
+      {
+        "i": "6b05a8be794678687ed52f34"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a8ad794678687ed52f30"
+      }
+    ]
+  },
+  {
+    "id": "0-14",
+    "title": "Lecture-15 Parliament Part-3",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a8c7794678687ed52f36"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a699794678687ed52eb8"
+      },
+      {
+        "i": "6b05a8d8794678687ed52f3a"
+      },
+      {
+        "i": "6b05a8e1794678687ed52f3c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a8d0794678687ed52f38"
+      }
+    ]
+  },
+  {
+    "id": "0-15",
+    "title": "Lecture-16 State Legislature",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a8ea794678687ed52f3e"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a6a2794678687ed52eba"
+      },
+      {
+        "i": "6b05a8fb794678687ed52f42"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a8f2794678687ed52f40"
+      }
+    ]
+  },
+  {
+    "id": "0-16",
+    "title": "Lecture-17 Supreme Court & High Court",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a904794678687ed52f44"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a6aa794678687ed52ebc"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "0-17",
+    "title": "Lecture-18 High Court & Suboordinate Courts",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a90c794678687ed52f46"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a6b3794678687ed52ebe"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "0-18",
+    "title": "Lecture-19 Local Government",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a915794678687ed52f48"
+      }
+    ],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b05a91e794678687ed52f4a"
+      }
+    ]
+  },
+  {
+    "id": "0-19",
+    "title": "Lecture-20 Center-State Relations",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a927794678687ed52f4c"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a938794678687ed52f50"
+      },
+      {
+        "i": "6b05a941794678687ed52f52"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a92f794678687ed52f4e"
+      }
+    ]
+  },
+  {
+    "id": "0-20",
+    "title": "Lecture-21 Constitutional & Non-Constitutional Bodies",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a94a794678687ed52f54"
+      }
+    ],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b05a952794678687ed52f56"
+      }
+    ]
+  },
+  {
+    "id": "0-21",
+    "title": "Lecture-22 Emergency & Union Territories",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05a95b794678687ed52f58"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a964794678687ed52f5a"
+      },
+      {
+        "i": "6b05a96c794678687ed52f5c"
+      },
+      {
+        "i": "6b05a998794678687ed52f66"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a975794678687ed52f5e"
+      }
+    ]
+  },
+  {
+    "id": "0-22",
+    "title": "Lecture-23 Historical Backgrounds",
+    "chapter": "Polity",
+    "videos": [
+      {
+        "i": "6b05b540b015bc08a2e24871"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a97e794678687ed52f60"
+      },
+      {
+        "i": "6b05a986794678687ed52f62"
+      },
+      {
+        "i": "6b05a9a0794678687ed52f68"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a98f794678687ed52f64"
+      }
+    ]
+  }
+]

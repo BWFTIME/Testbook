@@ -1,0 +1,1478 @@
+{
+  "id": "m",
+  "name": "Mathematics",
+  "shortName": "Maths",
+  "description": "",
+  "cover": "",
+  "chapters": [
+    "Start Here",
+    "Calculations Booster",
+    "Percentage",
+    "Simple Interest",
+    "Ratio And Proportion",
+    "Compound Interest",
+    "Installment",
+    "Profit & Loss",
+    "Discount",
+    "Mixture & Alligation"
+  ],
+  "items": [
+    {
+      "id": "m2",
+      "title": "Maths Toppers Batch 2027 - Complete Strategy",
+      "chapter": "Start Here",
+      "videos": [
+        {
+          "i": "6b065345b015bc08a2e2489f",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "m3",
+      "title": "Parmar Maths Toppers Batch Schedule",
+      "chapter": "Start Here",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065350b015bc08a2e248a1"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m4",
+      "title": "Preparation Strategy - How To Use This Course",
+      "chapter": "Start Here",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06535bb015bc08a2e248a3"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m5",
+      "title": "Lecture-1 Calculations Booster",
+      "chapter": "Calculations Booster",
+      "videos": [
+        {
+          "i": "6b065366b015bc08a2e248a5",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06537bb015bc08a2e248a9"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065371b015bc08a2e248a7"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "title": "Lecture-2 Calculations Booster",
+      "chapter": "Calculations Booster",
+      "videos": [
+        {
+          "i": "6b065386b015bc08a2e248ab",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0654cdb015bc08a2e248b0"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0654c2b015bc08a2e248ae"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "title": "Lecture-3 Calculations Booster",
+      "chapter": "Calculations Booster",
+      "videos": [
+        {
+          "i": "6b0654d4b015bc08a2e248b2",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0654ebb015bc08a2e248b6"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0654e0b015bc08a2e248b4"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "title": "Calculation Booster",
+      "chapter": "Calculations Booster",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0654f6b015bc08a2e248b8"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m15",
+      "title": "Lecture-1 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b0654fcb015bc08a2e248ba",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065512b015bc08a2e248be"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065507b015bc08a2e248bc"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "title": "Lecture-2 Speed Building Test",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b06551db015bc08a2e248c0",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065533b015bc08a2e248c4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065528b015bc08a2e248c2"
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "title": "Lecture-3 Concept Building Part-1",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b06553eb015bc08a2e248c6",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065553b015bc08a2e248ca"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065548b015bc08a2e248c8"
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "title": "Lecture-3 Concept Building Part-2",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b06555eb015bc08a2e248cc",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065569b015bc08a2e248ce"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m26",
+      "title": "Lecture-4 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b065574b015bc08a2e248d0",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065589b015bc08a2e248d4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06557fb015bc08a2e248d2"
+        }
+      ]
+    },
+    {
+      "id": "m29",
+      "title": "Lecture-5 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b065595b015bc08a2e248d6",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0655abb015bc08a2e248da"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0655a0b015bc08a2e248d8"
+        }
+      ]
+    },
+    {
+      "id": "m32",
+      "title": "Lecture-6 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b0655b6b015bc08a2e248dc",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0655ccb015bc08a2e248e0"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0655c1b015bc08a2e248de"
+        }
+      ]
+    },
+    {
+      "id": "m35",
+      "title": "Lecture-7 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b0655d7b015bc08a2e248e2",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0655e9b015bc08a2e248e6"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0655deb015bc08a2e248e4"
+        }
+      ]
+    },
+    {
+      "id": "m38",
+      "title": "Lecture-8 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b0655f4b015bc08a2e248e8",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065606b015bc08a2e248ec"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0655ffb015bc08a2e248ea"
+        }
+      ]
+    },
+    {
+      "id": "m41",
+      "title": "Lecture-9 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b065611b015bc08a2e248ee",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065627b015bc08a2e248f2"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06561bb015bc08a2e248f0"
+        }
+      ]
+    },
+    {
+      "id": "m44",
+      "title": "Lecture-10 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b065632b015bc08a2e248f4",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065644b015bc08a2e248f8"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065639b015bc08a2e248f6"
+        }
+      ]
+    },
+    {
+      "id": "m47",
+      "title": "Lecture-11 Percentage",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b06564bb015bc08a2e248fa",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065661b015bc08a2e248fe"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065656b015bc08a2e248fc"
+        }
+      ]
+    },
+    {
+      "id": "m50",
+      "title": "Percentage Concept Pdf",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06566cb015bc08a2e24900"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m51",
+      "title": "Percentage",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065672b015bc08a2e24902"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m52",
+      "title": "Percentage Pratice Sheet (Hindi)",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06567db015bc08a2e24904"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m53",
+      "title": "Percentage Pratice Sheet (English)",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065684b015bc08a2e24906"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m54",
+      "title": "Percentage Digital Notes",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06568bb015bc08a2e24908"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m55",
+      "title": "Lecture-1 Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [
+        {
+          "i": "6b065696b015bc08a2e2490a",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0656acb015bc08a2e24910"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0656a1b015bc08a2e2490e"
+        }
+      ]
+    },
+    {
+      "id": "m58",
+      "title": "Lecture-2 Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [
+        {
+          "i": "6b0656b7b015bc08a2e24914",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0656c2b015bc08a2e24916"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m82",
+      "title": "Lecture-3 Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [
+        {
+          "i": "6b065797b015bc08a2e24942",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0657adb015bc08a2e24946"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0657a2b015bc08a2e24944"
+        }
+      ]
+    },
+    {
+      "id": "m85",
+      "title": "Lecture-4 Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [
+        {
+          "i": "6b0657b7b015bc08a2e24948",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0657ceb015bc08a2e2494c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0657c3b015bc08a2e2494a"
+        }
+      ]
+    },
+    {
+      "id": "m88",
+      "title": "Lecture-5 Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [
+        {
+          "i": "6b0657d9b015bc08a2e2494e",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0657eab015bc08a2e24952"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0657e4b015bc08a2e24950"
+        }
+      ]
+    },
+    {
+      "id": "m91",
+      "title": "Simple Interest",
+      "chapter": "Simple Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0657f1b015bc08a2e24954"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m92",
+      "title": "Simple Interest (English)",
+      "chapter": "Simple Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0657f8b015bc08a2e24956"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m93",
+      "title": "Simple Interest (Hindi)",
+      "chapter": "Simple Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065803b015bc08a2e24958"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m60",
+      "title": "Lecture-1 Ratio & Proportion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b0656ceb015bc08a2e24918",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0656dfb015bc08a2e2491c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0656d8b015bc08a2e2491a"
+        }
+      ]
+    },
+    {
+      "id": "m63",
+      "title": "Lecture-2 Ratio & Proportion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b0656eab015bc08a2e2491e",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0656fbb015bc08a2e24922"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0656f5b015bc08a2e24920"
+        }
+      ]
+    },
+    {
+      "id": "m66",
+      "title": "Lecture-3 Ratio & Proportion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b065702b015bc08a2e24924",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065714b015bc08a2e24928"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065709b015bc08a2e24926"
+        }
+      ]
+    },
+    {
+      "id": "m69",
+      "title": "Lecture-4 Ratio & Proportion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b06571fb015bc08a2e2492a",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065731b015bc08a2e2492e"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06572ab015bc08a2e2492c"
+        }
+      ]
+    },
+    {
+      "id": "m72",
+      "title": "Lecture-5 Ratio & Propotion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b06573cb015bc08a2e24930",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b065747b015bc08a2e24932"
+        }
+      ]
+    },
+    {
+      "id": "m74",
+      "title": "Lecture-6 Ratio & Propotion",
+      "chapter": "Ratio And Proportion",
+      "videos": [
+        {
+          "i": "6b065752b015bc08a2e24934",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065760b015bc08a2e24938"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065759b015bc08a2e24936"
+        }
+      ]
+    },
+    {
+      "id": "m77",
+      "title": "Ratio & Proportion Concept Pdf",
+      "chapter": "Ratio And Proportion",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06576bb015bc08a2e2493a"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m78",
+      "title": "Ratio & Proportion Practice Sheet (Hindi)",
+      "chapter": "Ratio And Proportion",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065776b015bc08a2e2493c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m79",
+      "title": "Ratio & Proportion Practice Sheet (English)",
+      "chapter": "Ratio And Proportion",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065781b015bc08a2e2493e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m80",
+      "title": "Ratio & Proportion Centuary Pdf",
+      "chapter": "Ratio And Proportion",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06578cb015bc08a2e24940"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m102",
+      "title": "Ratio & Proportion Digital Notes",
+      "chapter": "Ratio And Proportion",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b065852b015bc08a2e2496b"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m94",
+      "title": "Lecture-1 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b06580ab015bc08a2e2495b",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06581cb015bc08a2e2495f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065815b015bc08a2e2495d"
+        }
+      ]
+    },
+    {
+      "id": "m97",
+      "title": "Lecture-2 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b065827b015bc08a2e24961",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065835b015bc08a2e24965"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06582eb015bc08a2e24963"
+        }
+      ]
+    },
+    {
+      "id": "m100",
+      "title": "Lecture-3 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b065840b015bc08a2e24967",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065847b015bc08a2e24969"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m103",
+      "title": "Lecture-4 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b06585db015bc08a2e2496d",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065868b015bc08a2e2496f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065873b015bc08a2e24971"
+        }
+      ]
+    },
+    {
+      "id": "m106",
+      "title": "Lecture-5 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b06587eb015bc08a2e24973",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065889b015bc08a2e24975"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065890b015bc08a2e24977"
+        }
+      ]
+    },
+    {
+      "id": "m109",
+      "title": "Lecture-6 Compound Interest",
+      "chapter": "Compound Interest",
+      "videos": [
+        {
+          "i": "6b065897b015bc08a2e24979",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06589eb015bc08a2e2497b"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0658a5b015bc08a2e2497d"
+        }
+      ]
+    },
+    {
+      "id": "m112",
+      "title": "Compound Interest Practice Sheet English",
+      "chapter": "Compound Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0658b0b015bc08a2e2497f"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m113",
+      "title": "Compound Interest Practice Sheet Hindi",
+      "chapter": "Compound Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0658bbb015bc08a2e24981"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m114",
+      "title": "Compound Interest - Concept Pdf",
+      "chapter": "Compound Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0658c2b015bc08a2e24983"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m115",
+      "title": "Compound Interest Digital Notes",
+      "chapter": "Compound Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0658cdb015bc08a2e24985"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m116",
+      "title": "Compound Interest Century Pdf",
+      "chapter": "Compound Interest",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0658d4b015bc08a2e24987"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m118",
+      "title": "Lecture-1 Installment",
+      "chapter": "Installment",
+      "videos": [
+        {
+          "i": "6b0658dfb015bc08a2e24989",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0658e6b015bc08a2e2498b"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0658f0b015bc08a2e2498d"
+        }
+      ]
+    },
+    {
+      "id": "m121",
+      "title": "Lecture-2 Installment",
+      "chapter": "Installment",
+      "videos": [
+        {
+          "i": "6b0658fbb015bc08a2e2498f",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065906b015bc08a2e24991"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065911b015bc08a2e24993"
+        }
+      ]
+    },
+    {
+      "id": "m124",
+      "title": "Installment - Practice Sheet",
+      "chapter": "Installment",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06591cb015bc08a2e24995"
+        },
+        {
+          "i": "6b065923b015bc08a2e24997"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m126",
+      "title": "Installment - Concept Pdf",
+      "chapter": "Installment",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06592ab015bc08a2e24999"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m128",
+      "title": "Lecture-1 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b065935b015bc08a2e2499b",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06593cb015bc08a2e2499d"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065943b015bc08a2e2499f"
+        }
+      ]
+    },
+    {
+      "id": "m131",
+      "title": "Lecture-2 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b06594eb015bc08a2e249a1",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065959b015bc08a2e249a3"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065963b015bc08a2e249a5"
+        }
+      ]
+    },
+    {
+      "id": "m134",
+      "title": "Lecture-3 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b06596ab015bc08a2e249a7",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065975b015bc08a2e249a9"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m136",
+      "title": "Lecture-4 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b065980b015bc08a2e249ab",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06598bb015bc08a2e249ad"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m141",
+      "title": "Lecture-5 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b065992b015bc08a2e249af",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06599db015bc08a2e249b1"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0659a8b015bc08a2e249b3"
+        }
+      ]
+    },
+    {
+      "id": "m144",
+      "title": "Lecture-6 Profit & Loss",
+      "chapter": "Profit & Loss",
+      "videos": [
+        {
+          "i": "6b0659b2b015bc08a2e249b5",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0659bdb015bc08a2e249b7"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0659c8b015bc08a2e249b9"
+        }
+      ]
+    },
+    {
+      "id": "m147",
+      "title": "Profit & Loss Pratice Sheet Hindi",
+      "chapter": "Profit & Loss",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0659d3b015bc08a2e249bb"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m148",
+      "title": "Profit And Loss - Concept Pdf",
+      "chapter": "Profit & Loss",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0659deb015bc08a2e249bd"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m157",
+      "title": "Profit & Loss Pratice Sheet - English",
+      "chapter": "Profit & Loss",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0659e8b015bc08a2e249bf"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m161",
+      "title": "Lecture-1 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b065a09b015bc08a2e249c5",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b065a11b015bc08a2e249c7"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b065a1cb015bc08a2e249c9"
+        }
+      ]
+    },
+    {
+      "id": "m162",
+      "title": "Lecture-2 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b07de68f745e2fe0d8cbfe1"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07de68f745e2fe0d8cbfdf"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07de68f745e2fe0d8cbfde"
+        }
+      ]
+    },
+    {
+      "id": "m163",
+      "title": "Lecture-3 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b07de68f745e2fe0d8cbfe0"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07de69f745e2fe0d8cbfe5"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07de68f745e2fe0d8cbfe2"
+        }
+      ]
+    },
+    {
+      "id": "m164",
+      "title": "Lecture-4 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b092ba67168aebcb5532a33",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b092bac7168aebcb5532a35"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "m165",
+      "title": "Lecture-1 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b0eda64b4cf19291b251cea",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0eda6bb4cf19291b251cec"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0eda72b4cf19291b251cee"
+        }
+      ]
+    },
+    {
+      "id": "m166",
+      "title": "Lecture-2 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b0eda77b4cf19291b251cf0",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0eda7eb4cf19291b251cf2"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0eda84b4cf19291b251cf4"
+        }
+      ]
+    },
+    {
+      "id": "m167",
+      "title": "Lecture-3 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b0eda8ab4cf19291b251cf6",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0eda90b4cf19291b251cf8"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0eda96b4cf19291b251cfa"
+        }
+      ]
+    },
+    {
+      "id": "m168",
+      "title": "Lecture-4 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b0eda9cb4cf19291b251cfc",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0edaa3b4cf19291b251cfe"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0edaa9b4cf19291b251d00"
+        }
+      ]
+    },
+    {
+      "id": "m169",
+      "title": "Lecture-5 Discount",
+      "chapter": "Discount",
+      "videos": [
+        {
+          "i": "6b0edaafb4cf19291b251d02",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0edab5b4cf19291b251d04"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0edabcb4cf19291b251d06"
+        }
+      ]
+    },
+    {
+      "id": "m170",
+      "title": "Discount - Concept Pdf",
+      "chapter": "Discount",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0edac2b4cf19291b251d08"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c4c02069014f2b60a52c",
+      "title": "Discount Practice Sheet Hindi",
+      "chapter": "Discount",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152064ae69fc2764f6edf"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-cd322c546c9d4ddddbf3",
+      "title": "Discount Practice Sheet English",
+      "chapter": "Discount",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11520c4ae69fc2764f6ee1"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3c68616d2133b27e560b",
+      "title": "Discount  Century Pdf",
+      "chapter": "Discount",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152184ae69fc2764f6ee5"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-11142191aee5541357b7",
+      "title": "11. Election Based Questions",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1151704ae69fc2764f6eaf"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8195279e5f833ea92e7c",
+      "title": "11. Election Based Questions (Pdf2 Notes)",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1151764ae69fc2764f6eb1"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-6c9712f8dcae98c52db8",
+      "title": "12. Optional Percentage Extra Practice Part 1",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b11517c4ae69fc2764f6eb3",
+          "q": "480p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1151824ae69fc2764f6eb5"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c7469088fc6708116705",
+      "title": "12. Optional Percentage Extra Practice Part 1 (Pdf2 Notes)",
+      "chapter": "Percentage",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1151884ae69fc2764f6eb7"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3a91ad8b74cd807deee8",
+      "title": "13. Optional Percentage Extra Practice Part 2",
+      "chapter": "Percentage",
+      "videos": [
+        {
+          "i": "6b11518e4ae69fc2764f6eb9",
+          "q": "480p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1151944ae69fc2764f6ebb"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-81e6f2c216eebd258260",
+      "title": "02. W,a & M Concept Lecture 2",
+      "chapter": "Mixture & Alligation",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11519a4ae69fc2764f6ebd"
+        }
+      ],
+      "tests": []
+    }
+  ]
+}

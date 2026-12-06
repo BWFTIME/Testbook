@@ -1,0 +1,71 @@
+[
+  {
+    "id": "m118",
+    "title": "Lecture-1 Installment",
+    "chapter": "Installment",
+    "videos": [
+      {
+        "i": "6b0658dfb015bc08a2e24989",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0658e6b015bc08a2e2498b"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0658f0b015bc08a2e2498d"
+      }
+    ]
+  },
+  {
+    "id": "m121",
+    "title": "Lecture-2 Installment",
+    "chapter": "Installment",
+    "videos": [
+      {
+        "i": "6b0658fbb015bc08a2e2498f",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065906b015bc08a2e24991"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065911b015bc08a2e24993"
+      }
+    ]
+  },
+  {
+    "id": "m124",
+    "title": "Installment - Practice Sheet",
+    "chapter": "Installment",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06591cb015bc08a2e24995"
+      },
+      {
+        "i": "6b065923b015bc08a2e24997"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m126",
+    "title": "Installment - Concept Pdf",
+    "chapter": "Installment",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06592ab015bc08a2e24999"
+      }
+    ],
+    "tests": []
+  }
+]

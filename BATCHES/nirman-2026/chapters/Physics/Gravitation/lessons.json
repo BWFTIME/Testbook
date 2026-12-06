@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sync-d925a117a5cb49f16688",
+    "title": "Gravitation · Part 1",
+    "chapter": "Physics / Gravitation",
+    "videos": [
+      {
+        "i": "6a5f6e71e8d21ba0f29aa79d",
+        "q": "Gravitation Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e7ae8d21ba0f29aa79f",
+        "q": "Home Physics Gravitation Nirman Batch 2026 16-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-f2f19565f7f07f94baa5",
+    "title": "Gravitation · Part 2",
+    "chapter": "Physics / Gravitation",
+    "videos": [
+      {
+        "i": "6a5f6e86e8d21ba0f29aa7a1",
+        "q": "Gravitation Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e94e8d21ba0f29aa7a3",
+        "q": "Home Physics Gravitation Part 2 17-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-c289ac438b8d44e03c82",
+    "title": "Gravitation · Part 3",
+    "chapter": "Physics / Gravitation",
+    "videos": [
+      {
+        "i": "6a5f6e9fe8d21ba0f29aa7a5",
+        "q": "Gravitation Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6eaae8d21ba0f29aa7a7",
+        "q": "Home Physics Gravitation Part 3 20-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-7337155d3cae5461dc79",
+    "title": "Gravitation · Part 4",
+    "chapter": "Physics / Gravitation",
+    "videos": [
+      {
+        "i": "6a5f6eb5e8d21ba0f29aa7a9",
+        "q": "Gravitation Part-04"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6ebfe8d21ba0f29aa7ab",
+        "q": "Home Physics Gravitation Part 4 21-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-b4a99c545f4e9a260724",
+    "title": "Gravitation · Part 5",
+    "chapter": "Physics / Gravitation",
+    "videos": [
+      {
+        "i": "6a5f6ecae8d21ba0f29aa7ad",
+        "q": "Gravitation Part-05"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6ed6e8d21ba0f29aa7af",
+        "q": "Home Physics Gravitation Part 5 Nirman Batch 2026"
+      }
+    ],
+    "tests": []
+  }
+]

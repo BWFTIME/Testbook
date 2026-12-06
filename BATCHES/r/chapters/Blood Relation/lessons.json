@@ -1,0 +1,145 @@
+[
+  {
+    "id": "r228",
+    "title": "Lecture-1 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b07df5af745e2fe0d8cbfea"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b07df5af745e2fe0d8cbfeb"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r229",
+    "title": "Lecture-2 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b0932487168aebcb5532a73",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b09324f7168aebcb5532a75"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r230",
+    "title": "Lecture-1 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b0eda18b4cf19291b251cd4",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0eda22b4cf19291b251cd6"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r231",
+    "title": "Lecture-2 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b0eda29b4cf19291b251cd8",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0eda2fb4cf19291b251cda"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0eda36b4cf19291b251cdc"
+      }
+    ]
+  },
+  {
+    "id": "r232",
+    "title": "Lecture-3 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b0eda3db4cf19291b251cde",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0eda43b4cf19291b251ce0"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0eda49b4cf19291b251ce2"
+      }
+    ]
+  },
+  {
+    "id": "r233",
+    "title": "Lecture-4 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b0eda4fb4cf19291b251ce4",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0eda56b4cf19291b251ce6"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0eda5cb4cf19291b251ce8"
+      }
+    ]
+  },
+  {
+    "id": "sync-aaef6c831899b544c51d",
+    "title": "Lecture-5 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b1151f14ae69fc2764f6ed9",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [],
+    "tests": []
+  },
+  {
+    "id": "sync-4d25c98661cbc15df235",
+    "title": "Lecture-6 Blood Relation",
+    "chapter": "Blood Relation",
+    "videos": [
+      {
+        "i": "6b1151f74ae69fc2764f6edb",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1152004ae69fc2764f6edd"
+      }
+    ],
+    "tests": []
+  }
+]

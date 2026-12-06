@@ -1,0 +1,94 @@
+[
+  {
+    "id": "r220",
+    "title": "Lecture-1 Direction Test",
+    "chapter": "Direction Test",
+    "videos": [
+      {
+        "i": "6b066580238735e897d8f4ca",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06658b238735e897d8f4cc"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r222",
+    "title": "Lecture-2 Direction Test",
+    "chapter": "Direction Test",
+    "videos": [
+      {
+        "i": "6b066595238735e897d8f4ce",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0665a0238735e897d8f4d0"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0665a7238735e897d8f4d2"
+      }
+    ]
+  },
+  {
+    "id": "r225",
+    "title": "Lecture-3 Direction Test",
+    "chapter": "Direction Test",
+    "videos": [
+      {
+        "i": "6b0665b2238735e897d8f4d4",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b0665bd238735e897d8f4d6"
+      }
+    ]
+  },
+  {
+    "id": "r227",
+    "title": "Lecture-4 Direction Test",
+    "chapter": "Direction Test",
+    "videos": [
+      {
+        "i": "6b0665c7238735e897d8f4d8",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [],
+    "tests": []
+  },
+  {
+    "id": "sync-8bd843b704d3ead6ee69",
+    "title": "Direction Test - Bilingual Notes",
+    "chapter": "Direction Test",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b11512a4ae69fc2764f6e99"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-508c4b9f1cc8356e7258",
+    "title": "Direction Test - Century Pdf",
+    "chapter": "Direction Test",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1151304ae69fc2764f6e9b"
+      }
+    ],
+    "tests": []
+  }
+]

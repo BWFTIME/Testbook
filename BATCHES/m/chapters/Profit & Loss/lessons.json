@@ -1,0 +1,156 @@
+[
+  {
+    "id": "m128",
+    "title": "Lecture-1 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b065935b015bc08a2e2499b",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06593cb015bc08a2e2499d"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065943b015bc08a2e2499f"
+      }
+    ]
+  },
+  {
+    "id": "m131",
+    "title": "Lecture-2 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b06594eb015bc08a2e249a1",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065959b015bc08a2e249a3"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065963b015bc08a2e249a5"
+      }
+    ]
+  },
+  {
+    "id": "m134",
+    "title": "Lecture-3 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b06596ab015bc08a2e249a7",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065975b015bc08a2e249a9"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m136",
+    "title": "Lecture-4 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b065980b015bc08a2e249ab",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06598bb015bc08a2e249ad"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m141",
+    "title": "Lecture-5 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b065992b015bc08a2e249af",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06599db015bc08a2e249b1"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0659a8b015bc08a2e249b3"
+      }
+    ]
+  },
+  {
+    "id": "m144",
+    "title": "Lecture-6 Profit & Loss",
+    "chapter": "Profit & Loss",
+    "videos": [
+      {
+        "i": "6b0659b2b015bc08a2e249b5",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0659bdb015bc08a2e249b7"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0659c8b015bc08a2e249b9"
+      }
+    ]
+  },
+  {
+    "id": "m147",
+    "title": "Profit & Loss Pratice Sheet Hindi",
+    "chapter": "Profit & Loss",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0659d3b015bc08a2e249bb"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m148",
+    "title": "Profit And Loss - Concept Pdf",
+    "chapter": "Profit & Loss",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0659deb015bc08a2e249bd"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m157",
+    "title": "Profit & Loss Pratice Sheet - English",
+    "chapter": "Profit & Loss",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0659e8b015bc08a2e249bf"
+      }
+    ],
+    "tests": []
+  }
+]

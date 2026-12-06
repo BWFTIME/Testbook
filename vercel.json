@@ -1,0 +1,95 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "functions": {
+    "api/resource.js": {
+      "includeFiles": "{initial-settings.json,runtime-resource.js,admin-store.js,admin-validation.js,courses.js,media-manifest.json,sync-service.js,sync-core.js,sync-baseline.json,synced-resources.js,quiz-converter.js,nirman-source.js,nirman-sync.js}",
+      "maxDuration": 60
+    },
+    "api/admin.js": {
+      "includeFiles": "{initial-settings.json,runtime-admin.js,admin-store.js,admin-validation.js,courses.js,media-manifest.json,sync-service.js,sync-core.js,sync-baseline.json,synced-resources.js,quiz-converter.js,nirman-source.js,nirman-sync.js}",
+      "maxDuration": 60
+    },
+    "api/sync.js": {
+      "includeFiles": "{initial-settings.json,runtime-sync.js,admin-store.js,admin-validation.js,courses.js,media-manifest.json,sync-service.js,sync-core.js,sync-baseline.json,synced-resources.js,quiz-converter.js,nirman-source.js,nirman-sync.js}",
+      "maxDuration": 60
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/vendor/(.*).mjs",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/quiz-data/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/download-worker.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/admin(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/sync?cron=1",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}

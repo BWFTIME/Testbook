@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sync-5d99805f9c2bb6a15fcb",
+    "title": "Atom & Molecule · Part 1",
+    "chapter": "Chemistry / Atom & Molecule",
+    "videos": [
+      {
+        "i": "6a5f72ede8d21ba0f29aa85f",
+        "q": "Home Chemistry Atom Molecule Part-1 10-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f72fbe8d21ba0f29aa861",
+        "q": "Home Chemistry Atom Molecule Nirman 2026 10-07-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-5cd6c3c6ce7c9d58785e",
+    "title": "Atom & Molecule · Part 2",
+    "chapter": "Chemistry / Atom & Molecule",
+    "videos": [
+      {
+        "i": "6a7ec38ce825913d38fe98c7",
+        "q": "Chemistry Atom & Molecule Atom & Molecule Part 2 13 07 2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a7ec396e825913d38fe98c9",
+        "q": "Chemistry Atom & Molecule Atom & Molecule Part 2 Nirman 2026 13 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

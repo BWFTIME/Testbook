@@ -1,0 +1,166 @@
+[
+  {
+    "id": "r8",
+    "title": "Lecture-1 Coding Decoding",
+    "chapter": "Coding Decoding",
+    "videos": [
+      {
+        "i": "6b065fad238735e897d8f3b0",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d25238735e897d8f32e"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065db2238735e897d8f34a"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r9",
+    "title": "Lecture-2 Coding Decoding",
+    "chapter": "Coding Decoding",
+    "videos": [
+      {
+        "i": "6b065fc2238735e897d8f3b4",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d2f238735e897d8f330"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065db8238735e897d8f34c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065fcd238735e897d8f3b6"
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "title": "Lecture-3 Coding Decoding",
+    "chapter": "Coding Decoding",
+    "videos": [
+      {
+        "i": "6b065fe3238735e897d8f3ba",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d3a238735e897d8f332"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065dc3238735e897d8f34e"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065fee238735e897d8f3bc"
+      }
+    ]
+  },
+  {
+    "id": "r11",
+    "title": "Lecture-4 Coding Decoding",
+    "chapter": "Coding Decoding",
+    "videos": [
+      {
+        "i": "6b066003238735e897d8f3c0",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d40238735e897d8f334"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065dca238735e897d8f350"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06600e238735e897d8f3c2"
+      }
+    ]
+  },
+  {
+    "id": "r12",
+    "title": "Lecture-5 Coding Decoding",
+    "chapter": "Coding Decoding",
+    "videos": [
+      {
+        "i": "6b066023238735e897d8f3c6",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d4b238735e897d8f336"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b066039238735e897d8f3ca"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06602e238735e897d8f3c8"
+      }
+    ]
+  },
+  {
+    "id": "r40",
+    "title": "Coding Decoding - Bilingual Notes",
+    "chapter": "Coding Decoding",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b065e50238735e897d8f36c"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r89",
+    "title": "Coding & Decoding_century",
+    "chapter": "Coding Decoding",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06604e238735e897d8f3ce"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r90",
+    "title": "Coding Decoding - Hindi",
+    "chapter": "Coding Decoding",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b066059238735e897d8f3d0"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r91",
+    "title": "Coding Decoding - English",
+    "chapter": "Coding Decoding",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b066064238735e897d8f3d2"
+      }
+    ],
+    "tests": []
+  }
+]

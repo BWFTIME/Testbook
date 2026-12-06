@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-c9ea77511a10a381207d",
+    "title": "Force & Laws of Motion · Part 1",
+    "chapter": "Physics / Force & Laws of Motion",
+    "videos": [
+      {
+        "i": "6a5f6e2ae8d21ba0f29aa791",
+        "q": "Force & Laws of Motion Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e35e8d21ba0f29aa793",
+        "q": "Home Physics Force and Laws of Motion Part-1 13-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-4d33792eadfd9ed34808",
+    "title": "Force & Laws of Motion · Part 2",
+    "chapter": "Physics / Force & Laws of Motion",
+    "videos": [
+      {
+        "i": "6a5f6e40e8d21ba0f29aa795",
+        "q": "Force & Laws of Motion Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e5ae8d21ba0f29aa799",
+        "q": "Home Physics Force and Laws of Motion Part 2 14-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-419e780072bb37530add",
+    "title": "Force & Laws of Motion · Part 3",
+    "chapter": "Physics / Force & Laws of Motion",
+    "videos": [
+      {
+        "i": "6a5f6e4ee8d21ba0f29aa797",
+        "q": "Force & Laws of Motion Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e66e8d21ba0f29aa79b",
+        "q": "Home Physics Force and Laws of Motion Part 3 15-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

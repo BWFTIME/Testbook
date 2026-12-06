@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-530921a3d4efe47c7d6b",
+    "title": "Botany · Part 1",
+    "chapter": "Biology / Botany",
+    "videos": [
+      {
+        "i": "6a5f6c9ce8d21ba0f29aa74a",
+        "q": "Botany Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6ca6e8d21ba0f29aa74c",
+        "q": "Home Biology Botany Part-1 23-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-e9604ad7fa4d0f020320",
+    "title": "Botany · Part 2",
+    "chapter": "Biology / Botany",
+    "videos": [
+      {
+        "i": "6a5f6cb2e8d21ba0f29aa74e",
+        "q": "Botany Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6cbde8d21ba0f29aa750",
+        "q": "Home Biology Botany Part 2 Nirman 2026 24-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-3553efa1fae3a36c7c23",
+    "title": "Botany · Part 3",
+    "chapter": "Biology / Botany",
+    "videos": [
+      {
+        "i": "6a5f6cc7e8d21ba0f29aa752",
+        "q": "Botany Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6cd3e8d21ba0f29aa754",
+        "q": "Home Biology Botany Part 3 Nirman 2026 25-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

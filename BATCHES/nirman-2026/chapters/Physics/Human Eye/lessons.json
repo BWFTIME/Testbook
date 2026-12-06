@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sync-232e80eeb2c0efe38af2",
+    "title": "Human Eye · Part 1",
+    "chapter": "Physics / Human Eye",
+    "videos": [
+      {
+        "i": "6a5f7054e8d21ba0f29aa7f1",
+        "q": "Home Physics Human Eye 18-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7062e8d21ba0f29aa7f3",
+        "q": "Home Physics Human eye Part-1 18-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-427fcf3c738fe377a0d2",
+    "title": "Human Eye · Part 2",
+    "chapter": "Physics / Human Eye",
+    "videos": [
+      {
+        "i": "6a5f7073e8d21ba0f29aa7f5",
+        "q": "Home Physics Human Eye Part-2 20-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f707ee8d21ba0f29aa7f7",
+        "q": "Home Physics Human eye Part 2 Nirman 2026 20-05-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

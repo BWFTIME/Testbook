@@ -1,0 +1,91 @@
+[
+  {
+    "id": "3-0",
+    "title": "Lecture-1 Stone Age",
+    "chapter": "Ancient History",
+    "videos": [
+      {
+        "i": "6b0edac8b4cf19291b251d0a",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0edacfb4cf19291b251d0c"
+      },
+      {
+        "i": "6b0edae7b4cf19291b251d14"
+      },
+      {
+        "i": "6b1152244ae69fc2764f6ee9"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0edad5b4cf19291b251d0e"
+      }
+    ]
+  },
+  {
+    "id": "3-1",
+    "title": "Lecture-2 Indus Valley Civilization",
+    "chapter": "Ancient History",
+    "videos": [
+      {
+        "i": "6b0edadbb4cf19291b251d10",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0edaeeb4cf19291b251d16"
+      },
+      {
+        "i": "6b1152364ae69fc2764f6eef"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0edae1b4cf19291b251d12"
+      }
+    ]
+  },
+  {
+    "id": "sync-73b0231056c41e275906",
+    "title": "Lecture-3 Vedic Age",
+    "chapter": "Ancient History",
+    "videos": [
+      {
+        "i": "6b1152424ae69fc2764f6ef3",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1152694ae69fc2764f6eff"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b11524b4ae69fc2764f6ef5"
+      }
+    ]
+  },
+  {
+    "id": "sync-7f851f24f8bfa349fd53",
+    "title": "Lecture-4 Jainism & Buddhism",
+    "chapter": "Ancient History",
+    "videos": [
+      {
+        "i": "6b1152514ae69fc2764f6ef7",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b1152574ae69fc2764f6ef9"
+      }
+    ]
+  }
+]

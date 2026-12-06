@@ -1,0 +1,184 @@
+[
+  {
+    "id": "m94",
+    "title": "Lecture-1 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b06580ab015bc08a2e2495b",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06581cb015bc08a2e2495f"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065815b015bc08a2e2495d"
+      }
+    ]
+  },
+  {
+    "id": "m97",
+    "title": "Lecture-2 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b065827b015bc08a2e24961",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065835b015bc08a2e24965"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06582eb015bc08a2e24963"
+      }
+    ]
+  },
+  {
+    "id": "m100",
+    "title": "Lecture-3 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b065840b015bc08a2e24967",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065847b015bc08a2e24969"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m103",
+    "title": "Lecture-4 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b06585db015bc08a2e2496d",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065868b015bc08a2e2496f"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065873b015bc08a2e24971"
+      }
+    ]
+  },
+  {
+    "id": "m106",
+    "title": "Lecture-5 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b06587eb015bc08a2e24973",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065889b015bc08a2e24975"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065890b015bc08a2e24977"
+      }
+    ]
+  },
+  {
+    "id": "m109",
+    "title": "Lecture-6 Compound Interest",
+    "chapter": "Compound Interest",
+    "videos": [
+      {
+        "i": "6b065897b015bc08a2e24979",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06589eb015bc08a2e2497b"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0658a5b015bc08a2e2497d"
+      }
+    ]
+  },
+  {
+    "id": "m112",
+    "title": "Compound Interest Practice Sheet English",
+    "chapter": "Compound Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0658b0b015bc08a2e2497f"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m113",
+    "title": "Compound Interest Practice Sheet Hindi",
+    "chapter": "Compound Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0658bbb015bc08a2e24981"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m114",
+    "title": "Compound Interest - Concept Pdf",
+    "chapter": "Compound Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0658c2b015bc08a2e24983"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m115",
+    "title": "Compound Interest Digital Notes",
+    "chapter": "Compound Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0658cdb015bc08a2e24985"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m116",
+    "title": "Compound Interest Century Pdf",
+    "chapter": "Compound Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0658d4b015bc08a2e24987"
+      }
+    ],
+    "tests": []
+  }
+]

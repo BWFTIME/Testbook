@@ -1,0 +1,139 @@
+[
+  {
+    "id": "m55",
+    "title": "Lecture-1 Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [
+      {
+        "i": "6b065696b015bc08a2e2490a",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0656acb015bc08a2e24910"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0656a1b015bc08a2e2490e"
+      }
+    ]
+  },
+  {
+    "id": "m58",
+    "title": "Lecture-2 Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [
+      {
+        "i": "6b0656b7b015bc08a2e24914",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0656c2b015bc08a2e24916"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m82",
+    "title": "Lecture-3 Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [
+      {
+        "i": "6b065797b015bc08a2e24942",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0657adb015bc08a2e24946"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0657a2b015bc08a2e24944"
+      }
+    ]
+  },
+  {
+    "id": "m85",
+    "title": "Lecture-4 Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [
+      {
+        "i": "6b0657b7b015bc08a2e24948",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0657ceb015bc08a2e2494c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0657c3b015bc08a2e2494a"
+      }
+    ]
+  },
+  {
+    "id": "m88",
+    "title": "Lecture-5 Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [
+      {
+        "i": "6b0657d9b015bc08a2e2494e",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0657eab015bc08a2e24952"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0657e4b015bc08a2e24950"
+      }
+    ]
+  },
+  {
+    "id": "m91",
+    "title": "Simple Interest",
+    "chapter": "Simple Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0657f1b015bc08a2e24954"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m92",
+    "title": "Simple Interest (English)",
+    "chapter": "Simple Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0657f8b015bc08a2e24956"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m93",
+    "title": "Simple Interest (Hindi)",
+    "chapter": "Simple Interest",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b065803b015bc08a2e24958"
+      }
+    ],
+    "tests": []
+  }
+]

@@ -1,0 +1,2940 @@
+{
+  "id": "e",
+  "name": "English",
+  "shortName": "English",
+  "description": "",
+  "cover": "",
+  "chapters": [
+    "Start Here",
+    "Noun",
+    "Pronoun",
+    "Adjective",
+    "Verb",
+    "Adverb",
+    "Determiner",
+    "One Word",
+    "Para Jumble",
+    "Cloze Test",
+    "Comprehension",
+    "Samvaad (Live)",
+    "SSC Exams",
+    "Mock Tests",
+    "Extra Tests"
+  ],
+  "items": [
+    {
+      "id": "e2",
+      "title": "Parmar English Toppers Batch - Strategy",
+      "chapter": "Start Here",
+      "videos": [
+        {
+          "i": "6b067255a450da3574f4b6c5",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066eaf238735e897d8f4e2"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "e59",
+      "title": "Parmar Topers Batch English Schedule",
+      "chapter": "Start Here",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067260a450da3574f4b6c7"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e60",
+      "title": "Editorial-7",
+      "chapter": "Start Here",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06726ba450da3574f4b6c9"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e61",
+      "title": "Editorial-8",
+      "chapter": "Start Here",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067277a450da3574f4b6cb"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e3",
+      "title": "Lecture-1 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b0672e2a450da3574f4b6df",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066ec2238735e897d8f4e4"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0672f8a450da3574f4b6e3"
+        },
+        {
+          "i": "6b0673f3a450da3574f4b720"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0672eda450da3574f4b6e1"
+        }
+      ]
+    },
+    {
+      "id": "e74",
+      "title": "Lecture-1 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067303a450da3574f4b6e5"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e4",
+      "title": "Lecture-2 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b06730ea450da3574f4b6e7",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066eca238735e897d8f4e6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067323a450da3574f4b6eb"
+        },
+        {
+          "i": "6b0673f9a450da3574f4b722"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067318a450da3574f4b6e9"
+        }
+      ]
+    },
+    {
+      "id": "e78",
+      "title": "Lecture-2 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06732ea450da3574f4b6ed"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e5",
+      "title": "Lecture-3 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b067338a450da3574f4b6ef",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066ed5238735e897d8f4e8"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06734ea450da3574f4b6f3"
+        },
+        {
+          "i": "6b067407a450da3574f4b724"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067343a450da3574f4b6f1"
+        }
+      ]
+    },
+    {
+      "id": "e82",
+      "title": "Lecture-3 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067359a450da3574f4b6f5"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e6",
+      "title": "Lecture-4 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b067384a450da3574f4b6fa",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066ef2238735e897d8f4ea"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067390a450da3574f4b6fe"
+        },
+        {
+          "i": "6b06740ca450da3574f4b726"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06738aa450da3574f4b6fc"
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "title": "Lecture-5 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b067395a450da3574f4b700",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f0a238735e897d8f4ec"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0673a1a450da3574f4b704"
+        },
+        {
+          "i": "6b067413a450da3574f4b728"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06739ba450da3574f4b702"
+        }
+      ]
+    },
+    {
+      "id": "e89",
+      "title": "Lecture-5 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0673a7a450da3574f4b706"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e29",
+      "title": "Lecture-6 One Word",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b0673ada450da3574f4b708",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0670c0238735e897d8f51b"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0673b3a450da3574f4b70a"
+        }
+      ]
+    },
+    {
+      "id": "e93",
+      "title": "Lecture-6 One Word (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0673bfa450da3574f4b70e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e106",
+      "title": "Lecture-6 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06741aa450da3574f4b72a"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e32",
+      "title": "Lecture-7 One Word",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b0673c7a450da3574f4b710",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067151a450da3574f4b693"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0673cda450da3574f4b712"
+        }
+      ]
+    },
+    {
+      "id": "e107",
+      "title": "Lecture-7 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06741fa450da3574f4b72c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e54",
+      "title": "Lecture-8 One Word",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b0673dba450da3574f4b718",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067235a450da3574f4b6bf"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0673e1a450da3574f4b71a"
+        }
+      ]
+    },
+    {
+      "id": "e100",
+      "title": "Lecture-8 One Word (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0673eda450da3574f4b71e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e8",
+      "title": "Lecture-1 Noun",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b067426a450da3574f4b72e",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f1d238735e897d8f4ee"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067432a450da3574f4b732"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06742ca450da3574f4b730"
+        }
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "LECTURE-1 NOUN (PDF2 Notes)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067065238735e897d8f50d"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e9",
+      "title": "Lecture-2 Noun",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b06743ea450da3574f4b736",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f2f238735e897d8f4f0"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06706f238735e897d8f50f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067445a450da3574f4b738"
+        }
+      ]
+    },
+    {
+      "id": "e25",
+      "title": "LECTURE-2 NOUN (PDF2 Notes)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067085238735e897d8f511"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e10",
+      "title": "Lecture-3 Noun",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b067456a450da3574f4b73e",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f48238735e897d8f4f2"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067463a450da3574f4b742"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06745da450da3574f4b740"
+        }
+      ]
+    },
+    {
+      "id": "e26",
+      "title": "LECTURE-3 NOUN (PDF2 Notes)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067091238735e897d8f513"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e11",
+      "title": "Lecture-4 Noun",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b06746fa450da3574f4b746",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f50238735e897d8f4f4"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06709d238735e897d8f515"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067475a450da3574f4b748"
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "Lecture-5 Noun",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b067481a450da3574f4b74c",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f5d238735e897d8f4f6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06748da450da3574f4b750"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067487a450da3574f4b74e"
+        }
+      ]
+    },
+    {
+      "id": "e126",
+      "title": "Lecture-5 Noun (Pdf2 Notes)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067494a450da3574f4b752"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e13",
+      "title": "Lecture-6 Practice Session",
+      "chapter": "Noun",
+      "videos": [
+        {
+          "i": "6b06749aa450da3574f4b754",
+          "q": "1080p"
+        },
+        {
+          "i": "6b066f66238735e897d8f4f8"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067166a450da3574f4b697"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0674a0a450da3574f4b756"
+        }
+      ]
+    },
+    {
+      "id": "e130",
+      "title": "Lecture-6 Practice Session (Pdf2 Notes)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0674aba450da3574f4b75a"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e36",
+      "title": "Noun - Digital Notes (PDF)",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067171a450da3574f4b699"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e132",
+      "title": "English Century Pdf",
+      "chapter": "Noun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0674b8a450da3574f4b75e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e37",
+      "title": "Lecture-1 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b0674bea450da3574f4b760",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067186a450da3574f4b69d"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0674c4a450da3574f4b762"
+        }
+      ]
+    },
+    {
+      "id": "e136",
+      "title": "Lecture-1 Pronoun (Pdf2 Notes)",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0674d0a450da3574f4b766"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e40",
+      "title": "Lecture-2 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b0674d6a450da3574f4b768",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0671a3a450da3574f4b6a3"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0674dca450da3574f4b76a"
+        }
+      ]
+    },
+    {
+      "id": "e140",
+      "title": "Lecture-2 Pronoun (Pdf2 Notes)",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0674e8a450da3574f4b76e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e43",
+      "title": "Lecture-3 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b0674eea450da3574f4b770",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0671c3a450da3574f4b6a9"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0674f4a450da3574f4b772"
+        }
+      ]
+    },
+    {
+      "id": "e144",
+      "title": "Lecture-3 Pronoun (Pdf2 Notes)",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067500a450da3574f4b776"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e46",
+      "title": "Lecture-4 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b067506a450da3574f4b778",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0671e0a450da3574f4b6af"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06750ba450da3574f4b77a"
+        }
+      ]
+    },
+    {
+      "id": "e148",
+      "title": "Lecture-4 Pronoun (Pdf2 Notes)",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067518a450da3574f4b77e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e49",
+      "title": "Lecture-5 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b06751ea450da3574f4b780",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067200a450da3574f4b6b5"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067523a450da3574f4b782"
+        }
+      ]
+    },
+    {
+      "id": "e51",
+      "title": "Lecture-6 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b067531a450da3574f4b786",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067542a450da3574f4b78a"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06753ca450da3574f4b788"
+        }
+      ]
+    },
+    {
+      "id": "e56",
+      "title": "Lecture-7 Pronoun",
+      "chapter": "Pronoun",
+      "videos": [
+        {
+          "i": "6b067548a450da3574f4b78c",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b06724ba450da3574f4b6c3"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b06754ea450da3574f4b78e"
+        }
+      ]
+    },
+    {
+      "id": "e439",
+      "title": "Pronoun - Digital Notes",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067c37a450da3574f4b914"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e440",
+      "title": "Pronoun - Century Pdf",
+      "chapter": "Pronoun",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067c3ca450da3574f4b916"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e62",
+      "title": "Session-1",
+      "chapter": "Samvaad (Live)",
+      "videos": [
+        {
+          "i": "6b067282a450da3574f4b6cd",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "e63",
+      "title": "Lecture-1 Determiners",
+      "chapter": "Determiner",
+      "videos": [
+        {
+          "i": "6b06728ca450da3574f4b6cf",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0672a2a450da3574f4b6d3"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067297a450da3574f4b6d1"
+        }
+      ]
+    },
+    {
+      "id": "e66",
+      "title": "Lecture-1 Determiners (Pdf2 Notes)",
+      "chapter": "Determiner",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0672ada450da3574f4b6d5"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e67",
+      "title": "Lecture-2 Determiners",
+      "chapter": "Determiner",
+      "videos": [
+        {
+          "i": "6b0672b7a450da3574f4b6d7",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0672cda450da3574f4b6db"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0672c2a450da3574f4b6d9"
+        }
+      ]
+    },
+    {
+      "id": "e70",
+      "title": "Lecture-2 Determiners (Pdf2 Notes)",
+      "chapter": "Determiner",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0672d7a450da3574f4b6dd"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e158",
+      "title": "Para Jumbled - Lec - 1",
+      "chapter": "Para Jumble",
+      "videos": [
+        {
+          "i": "6b06755ba450da3574f4b792",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067561a450da3574f4b794"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e160",
+      "title": "Para Jumbled - Lec - 1 (Pdf2 Notes)",
+      "chapter": "Para Jumble",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067567a450da3574f4b796"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e161",
+      "title": "Para Jumbled - Lec - 2",
+      "chapter": "Para Jumble",
+      "videos": [
+        {
+          "i": "6b06756da450da3574f4b798",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067573a450da3574f4b79a"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e163",
+      "title": "Para Jumbled - Lec - 2 (Pdf2 Notes)",
+      "chapter": "Para Jumble",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067579a450da3574f4b79c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e164",
+      "title": "Para Jumbled - Lec - 3",
+      "chapter": "Para Jumble",
+      "videos": [
+        {
+          "i": "6b06757fa450da3574f4b79e",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067586a450da3574f4b7a0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e166",
+      "title": "Para Jumbled - Lec - 3 (Pdf2 Notes)",
+      "chapter": "Para Jumble",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06758ba450da3574f4b7a2"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e167",
+      "title": "Para Jumbled - Lec - 4",
+      "chapter": "Para Jumble",
+      "videos": [
+        {
+          "i": "6b067591a450da3574f4b7a4",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067597a450da3574f4b7a6"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e169",
+      "title": "Para Jumbled - Lec - 4 (Pdf2 Notes)",
+      "chapter": "Para Jumble",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06759da450da3574f4b7a8"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e170",
+      "title": "Cloze Test - Lec - 1",
+      "chapter": "Cloze Test",
+      "videos": [
+        {
+          "i": "6b0675a4a450da3574f4b7aa",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0675aaa450da3574f4b7ac"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e172",
+      "title": "Cloze Test - Lec - 1 (Pdf2 Notes)",
+      "chapter": "Cloze Test",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0675b0a450da3574f4b7ae"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e173",
+      "title": "Cloze Test - Lec - 2",
+      "chapter": "Cloze Test",
+      "videos": [
+        {
+          "i": "6b0675b6a450da3574f4b7b0",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0675bca450da3574f4b7b2"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e175",
+      "title": "Cloze Test - Lec - 2 (Pdf2 Notes)",
+      "chapter": "Cloze Test",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0675c2a450da3574f4b7b4"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e176",
+      "title": "Cloze Test Lec 3",
+      "chapter": "Cloze Test",
+      "videos": [
+        {
+          "i": "6b0675c8a450da3574f4b7b6",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0675cea450da3574f4b7b8"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e178",
+      "title": "Cloze Test Lec 3 (Pdf2 Notes)",
+      "chapter": "Cloze Test",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0675d4a450da3574f4b7ba"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e179",
+      "title": "Cloze Test - Lec - 4",
+      "chapter": "Cloze Test",
+      "videos": [
+        {
+          "i": "6b0675daa450da3574f4b7bc",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0675e0a450da3574f4b7be"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e181",
+      "title": "Cloze Test - Lec - 4 (Pdf2 Notes)",
+      "chapter": "Cloze Test",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0675e7a450da3574f4b7c0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e182",
+      "title": "Cloze Test - Lec - 5",
+      "chapter": "Cloze Test",
+      "videos": [
+        {
+          "i": "6b0675eda450da3574f4b7c2",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0675f3a450da3574f4b7c4"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e184",
+      "title": "Cloze Test - Lec - 5 (Pdf2 Notes)",
+      "chapter": "Cloze Test",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0675f9a450da3574f4b7c6"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e185",
+      "title": "Passage - Lec - 1",
+      "chapter": "Comprehension",
+      "videos": [
+        {
+          "i": "6b0675ffa450da3574f4b7c8",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067605a450da3574f4b7ca"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e187",
+      "title": "Passage - Lec - 1 (Pdf2 Notes)",
+      "chapter": "Comprehension",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06760ca450da3574f4b7cc"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e188",
+      "title": "Passage - Lec - 2",
+      "chapter": "Comprehension",
+      "videos": [
+        {
+          "i": "6b067612a450da3574f4b7ce",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067618a450da3574f4b7d0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e190",
+      "title": "Passage - Lec - 2 (Pdf2 Notes)",
+      "chapter": "Comprehension",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06761fa450da3574f4b7d2"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e191",
+      "title": "English Ssc-1",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067624a450da3574f4b7d4"
+        }
+      ]
+    },
+    {
+      "id": "e192",
+      "title": "English Ssc-2",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06762ba450da3574f4b7d6"
+        }
+      ]
+    },
+    {
+      "id": "e195",
+      "title": "English Ssc Ows-1",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06763ca450da3574f4b7dc"
+        }
+      ]
+    },
+    {
+      "id": "e197",
+      "title": "English Ssc-5",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067649a450da3574f4b7e0"
+        }
+      ]
+    },
+    {
+      "id": "e199",
+      "title": "English Ssc Ows-3",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067655a450da3574f4b7e4"
+        }
+      ]
+    },
+    {
+      "id": "e201",
+      "title": "English Ssc Ows-5",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067662a450da3574f4b7e8"
+        }
+      ]
+    },
+    {
+      "id": "e202",
+      "title": "English Ssc Pronoun -1",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067668a450da3574f4b7ea"
+        }
+      ]
+    },
+    {
+      "id": "e203",
+      "title": "English Ssc Pronoun -2",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06766ea450da3574f4b7ec"
+        }
+      ]
+    },
+    {
+      "id": "e204",
+      "title": "English Ssc Pronoun -3",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067674a450da3574f4b7ee"
+        }
+      ]
+    },
+    {
+      "id": "e205",
+      "title": "English Ssc Ows-6",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06767aa450da3574f4b7f0"
+        }
+      ]
+    },
+    {
+      "id": "e206",
+      "title": "English Ssc Ows-7",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067680a450da3574f4b7f2"
+        }
+      ]
+    },
+    {
+      "id": "e207",
+      "title": "English Ssc Pronoun -4",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067686a450da3574f4b7f4"
+        }
+      ]
+    },
+    {
+      "id": "e208",
+      "title": "English Ssc Pronoun -5",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06768ca450da3574f4b7f6"
+        }
+      ]
+    },
+    {
+      "id": "e209",
+      "title": "English Ssc Pronoun -6",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067692a450da3574f4b7f8"
+        }
+      ]
+    },
+    {
+      "id": "e210",
+      "title": "English Ssc Ows-8",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067698a450da3574f4b7fa"
+        }
+      ]
+    },
+    {
+      "id": "e211",
+      "title": "English Ssc Pronoun -7",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06769ea450da3574f4b7fc"
+        }
+      ]
+    },
+    {
+      "id": "e212",
+      "title": "English Ssc Determiner -1",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676a7a450da3574f4b7fe"
+        }
+      ]
+    },
+    {
+      "id": "e213",
+      "title": "English Ssc Determiners -2",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676ada450da3574f4b800"
+        }
+      ]
+    },
+    {
+      "id": "e193",
+      "title": "English Ssc-3",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067630a450da3574f4b7d8"
+        }
+      ]
+    },
+    {
+      "id": "e194",
+      "title": "English Ssc-4",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067636a450da3574f4b7da"
+        }
+      ]
+    },
+    {
+      "id": "e196",
+      "title": "English Ssc Ows-2",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067643a450da3574f4b7de"
+        }
+      ]
+    },
+    {
+      "id": "e198",
+      "title": "English Ssc-6",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06764fa450da3574f4b7e2"
+        }
+      ]
+    },
+    {
+      "id": "e200",
+      "title": "English Ssc Ows-4",
+      "chapter": "SSC Exams",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06765ba450da3574f4b7e6"
+        }
+      ]
+    },
+    {
+      "id": "e214",
+      "title": "Mock-01 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676b3a450da3574f4b802"
+        }
+      ]
+    },
+    {
+      "id": "e236",
+      "title": "Mock-1 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06773ba450da3574f4b82e"
+        }
+      ]
+    },
+    {
+      "id": "e215",
+      "title": "Mock-02 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676b9a450da3574f4b804"
+        }
+      ]
+    },
+    {
+      "id": "e237",
+      "title": "Mock-2 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067741a450da3574f4b830"
+        }
+      ]
+    },
+    {
+      "id": "e216",
+      "title": "Mock-03 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676bfa450da3574f4b806"
+        }
+      ]
+    },
+    {
+      "id": "e238",
+      "title": "Mock-3 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067747a450da3574f4b832"
+        }
+      ]
+    },
+    {
+      "id": "e217",
+      "title": "Mock-04 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676c5a450da3574f4b808"
+        }
+      ]
+    },
+    {
+      "id": "e239",
+      "title": "Mock-4 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06774da450da3574f4b834"
+        }
+      ]
+    },
+    {
+      "id": "e218",
+      "title": "Mock-05 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676cba450da3574f4b80a"
+        }
+      ]
+    },
+    {
+      "id": "e240",
+      "title": "Mock-5 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067753a450da3574f4b836"
+        }
+      ]
+    },
+    {
+      "id": "e219",
+      "title": "Mock-06 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676d1a450da3574f4b80c"
+        }
+      ]
+    },
+    {
+      "id": "e241",
+      "title": "Mock-6 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067759a450da3574f4b838"
+        }
+      ]
+    },
+    {
+      "id": "e220",
+      "title": "Mock-07 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676d7a450da3574f4b80e"
+        }
+      ]
+    },
+    {
+      "id": "e242",
+      "title": "Mock-7 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06775fa450da3574f4b83a"
+        }
+      ]
+    },
+    {
+      "id": "e221",
+      "title": "Mock-08 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676dea450da3574f4b810"
+        }
+      ]
+    },
+    {
+      "id": "e243",
+      "title": "Mock-8 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067765a450da3574f4b83c"
+        }
+      ]
+    },
+    {
+      "id": "e222",
+      "title": "Mock-09 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676e4a450da3574f4b812"
+        }
+      ]
+    },
+    {
+      "id": "e244",
+      "title": "Mock-9 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06776ba450da3574f4b83e"
+        }
+      ]
+    },
+    {
+      "id": "e223",
+      "title": "Mock-10 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676eaa450da3574f4b814"
+        },
+        {
+          "i": "6b067771a450da3574f4b840"
+        }
+      ]
+    },
+    {
+      "id": "e224",
+      "title": "Mock-11 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676f0a450da3574f4b816"
+        }
+      ]
+    },
+    {
+      "id": "e225",
+      "title": "Mock-12 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676f6a450da3574f4b818"
+        }
+      ]
+    },
+    {
+      "id": "e226",
+      "title": "Mock-13 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0676fea450da3574f4b81a"
+        }
+      ]
+    },
+    {
+      "id": "e227",
+      "title": "Mock-14 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067704a450da3574f4b81c"
+        }
+      ]
+    },
+    {
+      "id": "e228",
+      "title": "Mock-15 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06770aa450da3574f4b81e"
+        }
+      ]
+    },
+    {
+      "id": "e229",
+      "title": "Mock-16 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067710a450da3574f4b820"
+        }
+      ]
+    },
+    {
+      "id": "e230",
+      "title": "Mock-17 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067716a450da3574f4b822"
+        }
+      ]
+    },
+    {
+      "id": "e231",
+      "title": "Mock-18 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06771ca450da3574f4b824"
+        }
+      ]
+    },
+    {
+      "id": "e232",
+      "title": "Mock-19 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067722a450da3574f4b826"
+        }
+      ]
+    },
+    {
+      "id": "e233",
+      "title": "Mock-20 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067729a450da3574f4b828"
+        }
+      ]
+    },
+    {
+      "id": "e234",
+      "title": "Mock-21 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06772fa450da3574f4b82a"
+        }
+      ]
+    },
+    {
+      "id": "e235",
+      "title": "Mock-22 - Test",
+      "chapter": "Mock Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067735a450da3574f4b82c"
+        }
+      ]
+    },
+    {
+      "id": "e246",
+      "title": "Test-1 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067777a450da3574f4b842"
+        }
+      ]
+    },
+    {
+      "id": "e247",
+      "title": "Test-2 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06777da450da3574f4b844"
+        }
+      ]
+    },
+    {
+      "id": "e248",
+      "title": "Test-3 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067783a450da3574f4b846"
+        }
+      ]
+    },
+    {
+      "id": "e249",
+      "title": "Test-4 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067789a450da3574f4b848"
+        }
+      ]
+    },
+    {
+      "id": "e250",
+      "title": "Test-5 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06778ea450da3574f4b84a"
+        }
+      ]
+    },
+    {
+      "id": "e251",
+      "title": "Test-6 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067795a450da3574f4b84c"
+        }
+      ]
+    },
+    {
+      "id": "e252",
+      "title": "Test-7 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b06779ea450da3574f4b84e"
+        }
+      ]
+    },
+    {
+      "id": "e253",
+      "title": "Test-8 - Test",
+      "chapter": "Extra Tests",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0677a4a450da3574f4b850"
+        }
+      ]
+    },
+    {
+      "id": "e374",
+      "title": "Lecture-1 Adjective",
+      "chapter": "Adjective",
+      "videos": [
+        {
+          "i": "6b067a98a450da3574f4b8ca",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067aa4a450da3574f4b8ce"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067a9ea450da3574f4b8cc"
+        }
+      ]
+    },
+    {
+      "id": "e377",
+      "title": "Lecture-1 Adjective (Pdf2 Notes)",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067aaba450da3574f4b8d0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e378",
+      "title": "Lecture-2 Adjective",
+      "chapter": "Adjective",
+      "videos": [
+        {
+          "i": "6b067ab1a450da3574f4b8d2",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067abda450da3574f4b8d6"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067ab7a450da3574f4b8d4"
+        }
+      ]
+    },
+    {
+      "id": "e381",
+      "title": "Lecture-2 Adjective (Pdf2 Notes)",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067ac3a450da3574f4b8d8"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e461",
+      "title": "Lecture-3 Adjective",
+      "chapter": "Adjective",
+      "videos": [
+        {
+          "i": "6b067cbea450da3574f4b92c",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067cc4a450da3574f4b92e"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067cd0a450da3574f4b932"
+        }
+      ]
+    },
+    {
+      "id": "e463",
+      "title": "Lecture-3 Adjective (Pdf2 Notes)",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067ccaa450da3574f4b930"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e465",
+      "title": "Lecture-4 Adjective",
+      "chapter": "Adjective",
+      "videos": [
+        {
+          "i": "6b067cd7a450da3574f4b934",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067cdda450da3574f4b936"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067ce9a450da3574f4b93a"
+        }
+      ]
+    },
+    {
+      "id": "e467",
+      "title": "Lecture-4 Adjective (Pdf2 Notes)",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067ce3a450da3574f4b938"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e469",
+      "title": "Lecture-5 Adjectives",
+      "chapter": "Adjective",
+      "videos": [
+        {
+          "i": "6b067ceea450da3574f4b93c",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067cf4a450da3574f4b93e"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067d00a450da3574f4b942"
+        }
+      ]
+    },
+    {
+      "id": "e471",
+      "title": "Lecture-5 Adjectives (Pdf2 Notes)",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067cfaa450da3574f4b940"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e473",
+      "title": "Adjective - Digital Notes",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d06a450da3574f4b944"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e474",
+      "title": "Adjective - Century Pdf",
+      "chapter": "Adjective",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d0ca450da3574f4b946"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e475",
+      "title": "Lecture-1 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d12a450da3574f4b948",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067d18a450da3574f4b94a"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067d24a450da3574f4b94e"
+        }
+      ]
+    },
+    {
+      "id": "e477",
+      "title": "Lecture-1 Verb (Pdf2 Notes)",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d1ea450da3574f4b94c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e479",
+      "title": "Lecture-2 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d29a450da3574f4b950",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067d2fa450da3574f4b952"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067d39a450da3574f4b954"
+        }
+      ]
+    },
+    {
+      "id": "e482",
+      "title": "Lecture-3 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d40a450da3574f4b956",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067d46a450da3574f4b958"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067d53a450da3574f4b95c"
+        }
+      ]
+    },
+    {
+      "id": "e484",
+      "title": "Lecture-3 Verb (Pdf2 Notes)",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d4da450da3574f4b95a"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e486",
+      "title": "Lecture-4 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d59a450da3574f4b95e",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b067d5fa450da3574f4b960"
+        }
+      ]
+    },
+    {
+      "id": "e488",
+      "title": "Lecture-5 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d64a450da3574f4b962",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067d6aa450da3574f4b964"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b067d76a450da3574f4b968"
+        }
+      ]
+    },
+    {
+      "id": "e490",
+      "title": "Lecture-5 Verb (Pdf2 Notes)",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d70a450da3574f4b966"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e492",
+      "title": "Lecture-6 Verb",
+      "chapter": "Verb",
+      "videos": [
+        {
+          "i": "6b067d7ca450da3574f4b96a",
+          "q": "1080p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b067d83a450da3574f4b96c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e494",
+      "title": "Lecture-6 Verb (Pdf2 Notes)",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d89a450da3574f4b96e"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e499",
+      "title": "Verb - Digital Notes",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d8ea450da3574f4b970"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e500",
+      "title": "Form Of Verbs - Digital Notes",
+      "chapter": "Verb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b067d94a450da3574f4b972"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e19",
+      "title": "LECTURE-3 ONE WORD SUBSTITUTION (PDF2 Notes) Vivid",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b06703a238735e897d8f505"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e501",
+      "title": "Lecture-1 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b07dfe8f745e2fe0d8cbff0"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07dfe8f745e2fe0d8cbfee"
+        },
+        {
+          "i": "6b07dfe9f745e2fe0d8cbff7"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07dfe8f745e2fe0d8cbff2"
+        }
+      ]
+    },
+    {
+      "id": "e502",
+      "title": "Lecture-2 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b07dfe8f745e2fe0d8cbfef"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07dfe8f745e2fe0d8cbff1"
+        },
+        {
+          "i": "6b07dff4f745e2fe0d8cbffa"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07dff4f745e2fe0d8cbffb"
+        }
+      ]
+    },
+    {
+      "id": "e503",
+      "title": "Lecture-3 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b07dff5f745e2fe0d8cbfff"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07dff5f745e2fe0d8cbffe"
+        },
+        {
+          "i": "6b07e006f745e2fe0d8cc003"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07e006f745e2fe0d8cc002"
+        }
+      ]
+    },
+    {
+      "id": "e504",
+      "title": "Lecture-2 Adverb (Pdf2 Notes)",
+      "chapter": "Adverb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0ed9d4b4cf19291b251cc0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e505",
+      "title": "Lecture-2 Adverb",
+      "chapter": "Adverb",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b0ed9dbb4cf19291b251cc2"
+        }
+      ]
+    },
+    {
+      "id": "e506",
+      "title": "Lecture-3 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b0ed9e2b4cf19291b251cc4",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0ed9e9b4cf19291b251cc6"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0ed9f6b4cf19291b251cca"
+        }
+      ]
+    },
+    {
+      "id": "e507",
+      "title": "Lecture-3 Adverb (Pdf2 Notes)",
+      "chapter": "Adverb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0ed9efb4cf19291b251cc8"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "e508",
+      "title": "Lecture-4 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b0ed9feb4cf19291b251ccc",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0eda05b4cf19291b251cce"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0eda12b4cf19291b251cd2"
+        }
+      ]
+    },
+    {
+      "id": "e509",
+      "title": "Lecture-4 Adverb (Pdf2 Notes)",
+      "chapter": "Adverb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0eda0bb4cf19291b251cd0"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-064747a034604a196798",
+      "title": "Lecture-1 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b114fdd4ae69fc2764f6e2d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b114fe44ae69fc2764f6e2f"
+        },
+        {
+          "i": "6b1150ee4ae69fc2764f6e85"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b114fef4ae69fc2764f6e33"
+        }
+      ]
+    },
+    {
+      "id": "sync-d71e4a205b1f2fce29ed",
+      "title": "Lecture-1 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b114fe94ae69fc2764f6e31"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-12c5590b42f8ca0fd5e1",
+      "title": "Lecture-1 One Word Substitution Test",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150d14ae69fc2764f6e7d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150d84ae69fc2764f6e7f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150e74ae69fc2764f6e83"
+        }
+      ]
+    },
+    {
+      "id": "sync-7caa46d295cf211593f9",
+      "title": "Lecture-1 One Word Substitution Test (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150e04ae69fc2764f6e81"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-ec4b64ea6cdae95140b4",
+      "title": "Lecture-2 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b114ff64ae69fc2764f6e35",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b114ffb4ae69fc2764f6e37"
+        },
+        {
+          "i": "6b1150f44ae69fc2764f6e87"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150074ae69fc2764f6e3b"
+        }
+      ]
+    },
+    {
+      "id": "sync-68fdbbe5b58bc7cbf34d",
+      "title": "Lecture-2 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150024ae69fc2764f6e39"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-405e379a3ec4761cec8d",
+      "title": "Lecture-3 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b11500e4ae69fc2764f6e3d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150144ae69fc2764f6e3f"
+        },
+        {
+          "i": "6b1150fa4ae69fc2764f6e89"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150204ae69fc2764f6e43"
+        }
+      ]
+    },
+    {
+      "id": "sync-58aa5ba917f18af8f317",
+      "title": "Lecture-3 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11501a4ae69fc2764f6e41"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4295bef3bd7da70a686f",
+      "title": "Lecture-4 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150264ae69fc2764f6e45",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b11502c4ae69fc2764f6e47"
+        },
+        {
+          "i": "6b1151004ae69fc2764f6e8b"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150384ae69fc2764f6e4b"
+        }
+      ]
+    },
+    {
+      "id": "sync-2bd58ba25d04b0557359",
+      "title": "Lecture-5 Adverb",
+      "chapter": "Adverb",
+      "videos": [
+        {
+          "i": "6b1151b94ae69fc2764f6ec7",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1151bf4ae69fc2764f6ec9"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1151cc4ae69fc2764f6ecd"
+        }
+      ]
+    },
+    {
+      "id": "sync-70a56f9366e104b5b368",
+      "title": "Lecture-5 Adverb (Pdf2 Notes)",
+      "chapter": "Adverb",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1151c54ae69fc2764f6ecb"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c9398bdd0a60d3d5ba9c",
+      "title": "Lecture-4 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150324ae69fc2764f6e49"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-60bc066194e548bce14c",
+      "title": "Lecture-5 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b11503e4ae69fc2764f6e4d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150444ae69fc2764f6e4f"
+        },
+        {
+          "i": "6b1151064ae69fc2764f6e8d"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b11504f4ae69fc2764f6e53"
+        }
+      ]
+    },
+    {
+      "id": "sync-202bfb01626fcc1b37b2",
+      "title": "Lecture-5 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11504a4ae69fc2764f6e51"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-66ad811be04a6bc220b3",
+      "title": "Lecture-6 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150554ae69fc2764f6e55",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b11505d4ae69fc2764f6e57"
+        },
+        {
+          "i": "6b11510c4ae69fc2764f6e8f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150694ae69fc2764f6e5b"
+        }
+      ]
+    },
+    {
+      "id": "sync-497fb47c462b4d464ba5",
+      "title": "Lecture-6 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150634ae69fc2764f6e59"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d973dac17c66faa49fee",
+      "title": "Lecture-7 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b11506f4ae69fc2764f6e5d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150754ae69fc2764f6e5f"
+        },
+        {
+          "i": "6b1151124ae69fc2764f6e91"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150814ae69fc2764f6e63"
+        }
+      ]
+    },
+    {
+      "id": "sync-cd021c23a14b3faacc11",
+      "title": "Lecture-7 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11507b4ae69fc2764f6e61"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-347fea5af6d5e0ea3594",
+      "title": "Lecture-8 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150874ae69fc2764f6e65",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b11508e4ae69fc2764f6e67"
+        },
+        {
+          "i": "6b1151184ae69fc2764f6e93"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b11509b4ae69fc2764f6e6b"
+        }
+      ]
+    },
+    {
+      "id": "sync-e24a777e7ef6d5b8c72b",
+      "title": "Lecture-8 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150944ae69fc2764f6e69"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-be2f16ee61c335617ab0",
+      "title": "Lecture-9 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150a14ae69fc2764f6e6d",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150a74ae69fc2764f6e6f"
+        },
+        {
+          "i": "6b11511e4ae69fc2764f6e95"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150b34ae69fc2764f6e73"
+        }
+      ]
+    },
+    {
+      "id": "sync-a4ed151f542eac7e3e69",
+      "title": "Lecture-9 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150ad4ae69fc2764f6e71"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-648a7d67d47c48eaf2cc",
+      "title": "Lecture-10 One Word Substitution",
+      "chapter": "One Word",
+      "videos": [
+        {
+          "i": "6b1150b94ae69fc2764f6e75",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1150bf4ae69fc2764f6e77"
+        },
+        {
+          "i": "6b1151244ae69fc2764f6e97"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1150cb4ae69fc2764f6e7b"
+        }
+      ]
+    },
+    {
+      "id": "sync-3726be824bc8d41cd161",
+      "title": "Lecture-10 One Word Substitution (Pdf2 Notes)",
+      "chapter": "One Word",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1150c54ae69fc2764f6e79"
+        }
+      ],
+      "tests": []
+    }
+  ]
+}

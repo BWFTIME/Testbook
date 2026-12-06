@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-b3ef4bd819a112fc6421",
+    "title": "Earth · Part 1",
+    "chapter": "Physics / Earth",
+    "videos": [
+      {
+        "i": "6a9684efec7a0543ebea6d85",
+        "q": "Home Physics Earth Part-1"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a9684f9ec7a0543ebea6d87",
+        "q": "Home Physics Earth Part-1 Nirman 2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-c1d42b4fc3a4e220a917",
+    "title": "Earth · Part 2",
+    "chapter": "Physics / Earth",
+    "videos": [
+      {
+        "i": "6a968506ec7a0543ebea6d89",
+        "q": "Home Physics Earth Part-2 07-08-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a968510ec7a0543ebea6d8b",
+        "q": "Home Physics Earth Part-2 Nirman 2026 07-08-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-0d10ed133bc77f65153c",
+    "title": "Earth · Part 3",
+    "chapter": "Physics / Earth",
+    "videos": [
+      {
+        "i": "6a96851eec7a0543ebea6d8d",
+        "q": "Earth Earth Part 3"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a968529ec7a0543ebea6d8f",
+        "q": "Earth Earth Part 3"
+      }
+    ],
+    "tests": []
+  }
+]

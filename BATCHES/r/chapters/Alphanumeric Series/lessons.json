@@ -1,0 +1,61 @@
+[
+  {
+    "id": "r49",
+    "title": "Lecture-1 Alphanumeric Puzzle",
+    "chapter": "Alphanumeric Series",
+    "videos": [
+      {
+        "i": "6b06616a238735e897d8f404",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065eaf238735e897d8f380"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b066175238735e897d8f406"
+      }
+    ]
+  },
+  {
+    "id": "r51",
+    "title": "Lecture-2 Alphanumeric Puzzle",
+    "chapter": "Alphanumeric Series",
+    "videos": [
+      {
+        "i": "6b06618a238735e897d8f40a",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06619f238735e897d8f40e"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b066195238735e897d8f40c"
+      }
+    ]
+  },
+  {
+    "id": "r52",
+    "title": "Lecture-3 Alphanumeric Puzzle",
+    "chapter": "Alphanumeric Series",
+    "videos": [
+      {
+        "i": "6b0661aa238735e897d8f410",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0661b5238735e897d8f412"
+      }
+    ],
+    "tests": []
+  }
+]

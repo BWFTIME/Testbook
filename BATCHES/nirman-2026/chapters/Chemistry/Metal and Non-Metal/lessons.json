@@ -1,0 +1,100 @@
+[
+  {
+    "id": "sync-170d92fa9fc79c3e2370",
+    "title": "Metal and Non-Metal · Part 1",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [
+      {
+        "i": "6a9683abec7a0543ebea6d65",
+        "q": "Metal and Non-Metal · Part 1 (source label corrected)"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a9683b6ec7a0543ebea6d68",
+        "q": "Metal and Non-Metal · Part 1 (source label corrected)"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-2c9fb85b79da57dd2adf",
+    "title": "Metal and Non-Metal · Part 2",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [
+      {
+        "i": "6a9683c2ec7a0543ebea6d6b",
+        "q": "Metal and Non-Metal · Part 2 (source label corrected)"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a9683ceec7a0543ebea6d6e",
+        "q": "Metal and Non-Metal · Part 2 (source label corrected)"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-41a591f47ad41f5b3ce2",
+    "title": "Metal and Non-Metal · Part 3",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6a9683e3ec7a0543ebea6d73",
+        "q": "Metal and Non-Metal · Part 3 (source label corrected)"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-9af5e9e18d0578535bcc",
+    "title": "Metal and Non-Metal · Part 4",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [
+      {
+        "i": "6a9683f6ec7a0543ebea6d76",
+        "q": "Home Chemistry Metal and Non-Metal Part-4 18-08-2026"
+      }
+    ],
+    "pdfs": [],
+    "tests": []
+  },
+  {
+    "id": "sync-aff57487c87a3a3d089c",
+    "title": "Metal and Non-Metal · Part 5",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [
+      {
+        "i": "6a9684d0ec7a0543ebea6d82",
+        "q": "Source repeats the same video for Parts 5 and 6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a9684c6ec7a0543ebea6d7f",
+        "q": "Home Chemistry Metal and Non-Metal Part-5 Nirman 2026 19-08-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-4bf7704b532a082b4ece",
+    "title": "Metal and Non-Metal · Part 6",
+    "chapter": "Chemistry / Metal and Non-Metal",
+    "videos": [
+      {
+        "i": "6a9684d0ec7a0543ebea6d82",
+        "q": "Source repeats the same video for Parts 5 and 6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a9984361beb270ddec0d865",
+        "q": "Home Chemistry Metal and Non-Metal Part-6 Nirman 2026 20-08-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

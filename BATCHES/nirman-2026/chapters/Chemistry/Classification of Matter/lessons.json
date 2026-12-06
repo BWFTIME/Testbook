@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sync-761be0531cf4f54705d2",
+    "title": "Classification of Matter · Part 1",
+    "chapter": "Chemistry / Classification of Matter",
+    "videos": [
+      {
+        "i": "6a5f7290e8d21ba0f29aa84f",
+        "q": "Home Chemistry Classification of Matter Part-1 03-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f729ae8d21ba0f29aa851",
+        "q": "Home Chemistry CLassification of Matter Nirman 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-68755985996af8cc06f3",
+    "title": "Classification of Matter · Part 2",
+    "chapter": "Chemistry / Classification of Matter",
+    "videos": [
+      {
+        "i": "6a5f72a5e8d21ba0f29aa853",
+        "q": "Home Chemistry Classification of Matter part-2 06-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f72b2e8d21ba0f29aa855",
+        "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 02"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-d6df984a35700122c935",
+    "title": "Classification of Matter · Part 3",
+    "chapter": "Chemistry / Classification of Matter",
+    "videos": [
+      {
+        "i": "6a5f72bfe8d21ba0f29aa857",
+        "q": "Home Chemistry Classification of Matter Part-3 07-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f72cbe8d21ba0f29aa859",
+        "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 03"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-b998e16aeff803186107",
+    "title": "Classification of Matter · Part 4",
+    "chapter": "Chemistry / Classification of Matter",
+    "videos": [
+      {
+        "i": "6a5f72d6e8d21ba0f29aa85b",
+        "q": "Home Chemistry Classification of Matter Part-4 09-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f72e1e8d21ba0f29aa85d",
+        "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 04"
+      }
+    ],
+    "tests": []
+  }
+]

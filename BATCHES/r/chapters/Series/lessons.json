@@ -1,0 +1,199 @@
+[
+  {
+    "id": "r13",
+    "title": "Lecture-1 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b06606e238735e897d8f3d4",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065d56238735e897d8f338"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b066079238735e897d8f3d6"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r26",
+    "title": "Lecture-2 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b066084238735e897d8f3d8",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065dd5238735e897d8f352"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065dea238735e897d8f356"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06608f238735e897d8f3da"
+      }
+    ]
+  },
+  {
+    "id": "r27",
+    "title": "Lecture-3 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b0660a4238735e897d8f3de",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065df5238735e897d8f358"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0660ae238735e897d8f3e0"
+      }
+    ]
+  },
+  {
+    "id": "r100",
+    "title": "Lecture-4 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b0660c4238735e897d8f3e4",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0660d9238735e897d8f3e8"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0660ce238735e897d8f3e6"
+      }
+    ]
+  },
+  {
+    "id": "r31",
+    "title": "Lecture-5 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b0660e4238735e897d8f3ea",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065e0d238735e897d8f35e"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0660eb238735e897d8f3ec"
+      }
+    ]
+  },
+  {
+    "id": "r45",
+    "title": "Lecture-6 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b066100238735e897d8f3f0",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065e88238735e897d8f378"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06610b238735e897d8f3f2"
+      }
+    ]
+  },
+  {
+    "id": "r47",
+    "title": "Lecture-7 Series",
+    "chapter": "Series",
+    "videos": [
+      {
+        "i": "6b066120238735e897d8f3f6",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065e9a238735e897d8f37c"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06612a238735e897d8f3f8"
+      }
+    ]
+  },
+  {
+    "id": "r112",
+    "title": "Series",
+    "chapter": "Series",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b066140238735e897d8f3fc"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r113",
+    "title": "Series - Bilingual Notes",
+    "chapter": "Series",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06614b238735e897d8f3fe"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r114",
+    "title": "Series - English Practice Sheet",
+    "chapter": "Series",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b066155238735e897d8f400"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "r115",
+    "title": "Series - Hindi Practice Sheet",
+    "chapter": "Series",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b066160238735e897d8f402"
+      }
+    ],
+    "tests": []
+  }
+]

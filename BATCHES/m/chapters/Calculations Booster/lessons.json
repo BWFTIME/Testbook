@@ -1,0 +1,77 @@
+[
+  {
+    "id": "m5",
+    "title": "Lecture-1 Calculations Booster",
+    "chapter": "Calculations Booster",
+    "videos": [
+      {
+        "i": "6b065366b015bc08a2e248a5",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06537bb015bc08a2e248a9"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065371b015bc08a2e248a7"
+      }
+    ]
+  },
+  {
+    "id": "m8",
+    "title": "Lecture-2 Calculations Booster",
+    "chapter": "Calculations Booster",
+    "videos": [
+      {
+        "i": "6b065386b015bc08a2e248ab",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0654cdb015bc08a2e248b0"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0654c2b015bc08a2e248ae"
+      }
+    ]
+  },
+  {
+    "id": "m11",
+    "title": "Lecture-3 Calculations Booster",
+    "chapter": "Calculations Booster",
+    "videos": [
+      {
+        "i": "6b0654d4b015bc08a2e248b2",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0654ebb015bc08a2e248b6"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0654e0b015bc08a2e248b4"
+      }
+    ]
+  },
+  {
+    "id": "m14",
+    "title": "Calculation Booster",
+    "chapter": "Calculations Booster",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0654f6b015bc08a2e248b8"
+      }
+    ],
+    "tests": []
+  }
+]

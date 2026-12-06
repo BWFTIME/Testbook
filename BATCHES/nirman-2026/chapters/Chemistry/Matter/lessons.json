@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sync-07312df992675dd01627",
+    "title": "Matter · Part 1",
+    "chapter": "Chemistry / Matter",
+    "videos": [
+      {
+        "i": "6a5f7226e8d21ba0f29aa83f",
+        "q": "Home Chemistry Matter Part-1 29-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7235e8d21ba0f29aa841",
+        "q": "Home Chemistry Matter Part-1 29-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-5b92dc8c68ed0172e9a4",
+    "title": "Matter · Part 2",
+    "chapter": "Chemistry / Matter",
+    "videos": [
+      {
+        "i": "6a5f7245e8d21ba0f29aa843",
+        "q": "Home Chemistry Matter Part-2 30-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7250e8d21ba0f29aa845",
+        "q": "Home Chemistry Matter Part 2 Nirman 2026 30-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-1b2a93990e880d2e3cc3",
+    "title": "Matter · Part 3",
+    "chapter": "Chemistry / Matter",
+    "videos": [
+      {
+        "i": "6a5f725be8d21ba0f29aa847",
+        "q": "Home Chemistry Matter Part-3 01-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7268e8d21ba0f29aa849",
+        "q": "Home Chemistry Matter Part 3 Nirman 2026 01-07-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-462fc9cbe40237d27987",
+    "title": "Matter · Part 4",
+    "chapter": "Chemistry / Matter",
+    "videos": [
+      {
+        "i": "6a5f7277e8d21ba0f29aa84b",
+        "q": "Home Chemistry Matter Part-4 02-07-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7281e8d21ba0f29aa84d",
+        "q": "Home Chemistry Matter Part 4 Nirman 2026 02-07-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

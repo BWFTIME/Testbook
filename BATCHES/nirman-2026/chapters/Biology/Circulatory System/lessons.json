@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-9440df4aaf0c8a645073",
+    "title": "Circulatory System · Part 1",
+    "chapter": "Biology / Circulatory System",
+    "videos": [
+      {
+        "i": "6a5f685de8d21ba0f29aa692",
+        "q": "Circulatory system Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6868e8d21ba0f29aa694",
+        "q": "Home Biology Circulatory system Part-1 Nirman 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-44abfcfef59a1f372a27",
+    "title": "Circulatory System · Part 2",
+    "chapter": "Biology / Circulatory System",
+    "videos": [
+      {
+        "i": "6a5f6876e8d21ba0f29aa696",
+        "q": "Circulatory system Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6881e8d21ba0f29aa698",
+        "q": "Home Biology Circulatory system Part 2 Nirman 2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-cc00a64778eabe7763da",
+    "title": "Circulatory System · Part 3",
+    "chapter": "Biology / Circulatory System",
+    "videos": [
+      {
+        "i": "6a5f688ae8d21ba0f29aa69a",
+        "q": "Circulatory system Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6894e8d21ba0f29aa69c",
+        "q": "Home Biology Circulatory system Part 3 Nirman 2026"
+      }
+    ],
+    "tests": []
+  }
+]

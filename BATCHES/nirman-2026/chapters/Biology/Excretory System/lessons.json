@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-2343f96314a662d68253",
+    "title": "Excretory System · Part 1",
+    "chapter": "Biology / Excretory System",
+    "videos": [
+      {
+        "i": "6a5f68e0e8d21ba0f29aa6aa",
+        "q": "Excretory System Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f68f0e8d21ba0f29aa6ac",
+        "q": "Home Biology Excretory System Part-1 Nirman 2026 27-01-2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-6f2cc4bb84fc01a71a07",
+    "title": "Excretory System · Part 2",
+    "chapter": "Biology / Excretory System",
+    "videos": [
+      {
+        "i": "6a5f68fbe8d21ba0f29aa6ae",
+        "q": "Excretory System Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6905e8d21ba0f29aa6b0",
+        "q": "Home Biology Excretory System Nirman Part 2 2026 28-01-2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-6f4abef6af9ae0557625",
+    "title": "Excretory System · Part 3",
+    "chapter": "Biology / Excretory System",
+    "videos": [
+      {
+        "i": "6a5f690fe8d21ba0f29aa6b2",
+        "q": "Excretory System Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6919e8d21ba0f29aa6b4",
+        "q": "Home Biology Excretory System Nirman Part 3 2026 29-01-2026"
+      }
+    ],
+    "tests": []
+  }
+]

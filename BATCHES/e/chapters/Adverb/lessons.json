@@ -1,0 +1,194 @@
+[
+  {
+    "id": "e501",
+    "title": "Lecture-1 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b07dfe8f745e2fe0d8cbff0"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b07dfe8f745e2fe0d8cbfee"
+      },
+      {
+        "i": "6b07dfe9f745e2fe0d8cbff7"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b07dfe8f745e2fe0d8cbff2"
+      }
+    ]
+  },
+  {
+    "id": "e502",
+    "title": "Lecture-2 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b07dfe8f745e2fe0d8cbfef"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b07dfe8f745e2fe0d8cbff1"
+      },
+      {
+        "i": "6b07dff4f745e2fe0d8cbffa"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b07dff4f745e2fe0d8cbffb"
+      }
+    ]
+  },
+  {
+    "id": "e503",
+    "title": "Lecture-3 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b07dff5f745e2fe0d8cbfff"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b07dff5f745e2fe0d8cbffe"
+      },
+      {
+        "i": "6b07e006f745e2fe0d8cc003"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b07e006f745e2fe0d8cc002"
+      }
+    ]
+  },
+  {
+    "id": "e504",
+    "title": "Lecture-2 Adverb (Pdf2 Notes)",
+    "chapter": "Adverb",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0ed9d4b4cf19291b251cc0"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e505",
+    "title": "Lecture-2 Adverb",
+    "chapter": "Adverb",
+    "videos": [],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b0ed9dbb4cf19291b251cc2"
+      }
+    ]
+  },
+  {
+    "id": "e506",
+    "title": "Lecture-3 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b0ed9e2b4cf19291b251cc4",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0ed9e9b4cf19291b251cc6"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0ed9f6b4cf19291b251cca"
+      }
+    ]
+  },
+  {
+    "id": "e507",
+    "title": "Lecture-3 Adverb (Pdf2 Notes)",
+    "chapter": "Adverb",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0ed9efb4cf19291b251cc8"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e508",
+    "title": "Lecture-4 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b0ed9feb4cf19291b251ccc",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0eda05b4cf19291b251cce"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0eda12b4cf19291b251cd2"
+      }
+    ]
+  },
+  {
+    "id": "e509",
+    "title": "Lecture-4 Adverb (Pdf2 Notes)",
+    "chapter": "Adverb",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0eda0bb4cf19291b251cd0"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-2bd58ba25d04b0557359",
+    "title": "Lecture-5 Adverb",
+    "chapter": "Adverb",
+    "videos": [
+      {
+        "i": "6b1151b94ae69fc2764f6ec7",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1151bf4ae69fc2764f6ec9"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1151cc4ae69fc2764f6ecd"
+      }
+    ]
+  },
+  {
+    "id": "sync-70a56f9366e104b5b368",
+    "title": "Lecture-5 Adverb (Pdf2 Notes)",
+    "chapter": "Adverb",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1151c54ae69fc2764f6ecb"
+      }
+    ],
+    "tests": []
+  }
+]

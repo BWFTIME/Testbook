@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sync-3fa8c14eb7bcf13e0b07",
+    "title": "Blood · Part 1",
+    "chapter": "Biology / Blood",
+    "videos": [
+      {
+        "i": "6a5f6832e8d21ba0f29aa68a",
+        "q": "Blood Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f683de8d21ba0f29aa68c",
+        "q": "Home Biology Blood Nirman Part-1 2026 20-01-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-80876c2dd0f6c9fe6c5f",
+    "title": "Blood · Part 2",
+    "chapter": "Biology / Blood",
+    "videos": [
+      {
+        "i": "6a5f6846e8d21ba0f29aa68e",
+        "q": "Blood Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6853e8d21ba0f29aa690",
+        "q": "Home Biology Blood Part 2 Nirman 2026 21-01-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

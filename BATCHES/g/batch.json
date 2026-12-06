@@ -1,0 +1,1280 @@
+{
+  "id": "g",
+  "name": "General Knowledge",
+  "shortName": "GK",
+  "description": "",
+  "cover": "",
+  "chapters": [
+    "Ancient History",
+    "Polity",
+    "Economics",
+    "Other Topics"
+  ],
+  "items": [
+    {
+      "id": "0-0",
+      "title": "Lecture-1 Making Of Constitution",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b059bf9794678687ed52e61"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0599c5794678687ed52e53"
+        },
+        {
+          "i": "6b059bf9794678687ed52e62"
+        },
+        {
+          "i": "6b05a6d6794678687ed52ec4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a6c5794678687ed52ec1"
+        }
+      ]
+    },
+    {
+      "id": "0-1",
+      "title": "Lecture-2 Salient Feature Of Constitution",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a6df794678687ed52ec6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0599c6794678687ed52e58"
+        },
+        {
+          "i": "6b05a6f1794678687ed52eca"
+        },
+        {
+          "i": "6b05a6f9794678687ed52ecc"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a6e8794678687ed52ec8"
+        }
+      ]
+    },
+    {
+      "id": "0-2",
+      "title": "Lecture-3 Preamble",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a702794678687ed52ece"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0599c5794678687ed52e55"
+        },
+        {
+          "i": "6b05a713794678687ed52ed2"
+        },
+        {
+          "i": "6b05a71d794678687ed52ed4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a70b794678687ed52ed0"
+        }
+      ]
+    },
+    {
+      "id": "0-3",
+      "title": "Lecture-4 Union & Its Territory",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a727794678687ed52ed6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a631794678687ed52e9a"
+        },
+        {
+          "i": "6b05a73f794678687ed52ee2"
+        },
+        {
+          "i": "6b05a747794678687ed52ee4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a730794678687ed52ed8"
+        }
+      ]
+    },
+    {
+      "id": "0-4",
+      "title": "Lecture-5 Citizenship",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a750794678687ed52ee6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a639794678687ed52e9c"
+        },
+        {
+          "i": "6b05a762794678687ed52eea"
+        },
+        {
+          "i": "6b05a76a794678687ed52eec"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a759794678687ed52ee8"
+        }
+      ]
+    },
+    {
+      "id": "0-5",
+      "title": "Lecture-6 Fundamental Rights",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a777794678687ed52eee"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a642794678687ed52ea2"
+        },
+        {
+          "i": "6b05a788794678687ed52ef2"
+        },
+        {
+          "i": "6b05a791794678687ed52ef4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a77f794678687ed52ef0"
+        }
+      ]
+    },
+    {
+      "id": "0-6",
+      "title": "Lecture-7 Fundamental Rights Part-2",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a799794678687ed52ef6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a64e794678687ed52ea8"
+        },
+        {
+          "i": "6b05a7ab794678687ed52efa"
+        },
+        {
+          "i": "6b05a7b4794678687ed52efc"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a7a2794678687ed52ef8"
+        }
+      ]
+    },
+    {
+      "id": "0-7",
+      "title": "Lecture-8 Fundamental Rights Part-3",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a7bc794678687ed52efe"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a656794678687ed52eaa"
+        },
+        {
+          "i": "6b05a7e2794678687ed52f02"
+        },
+        {
+          "i": "6b05a7ea794678687ed52f04"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a7da794678687ed52f00"
+        }
+      ]
+    },
+    {
+      "id": "0-8",
+      "title": "Lecture-9 Dpsp & Fundamental Rights",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a7f3794678687ed52f06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a65f794678687ed52eac"
+        },
+        {
+          "i": "6b05a804794678687ed52f0a"
+        },
+        {
+          "i": "6b05a80d794678687ed52f0c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a7fb794678687ed52f08"
+        }
+      ]
+    },
+    {
+      "id": "0-9",
+      "title": "Lecture-10 Fundamental Duties & Amendments",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a816794678687ed52f0e"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a668794678687ed52eae"
+        },
+        {
+          "i": "6b05a827794678687ed52f12"
+        },
+        {
+          "i": "6b05a82f794678687ed52f14"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a81e794678687ed52f10"
+        }
+      ]
+    },
+    {
+      "id": "0-10",
+      "title": "Lecture-11 President & Vice President",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a838794678687ed52f16"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a670794678687ed52eb0"
+        },
+        {
+          "i": "6b05a84a794678687ed52f1a"
+        },
+        {
+          "i": "6b05a853794678687ed52f1c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a841794678687ed52f18"
+        }
+      ]
+    },
+    {
+      "id": "0-11",
+      "title": "Lecture-12 Prime Minister & Council Of Ministers",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a85f794678687ed52f1e"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a67f794678687ed52eb2"
+        },
+        {
+          "i": "6b05a870794678687ed52f22"
+        },
+        {
+          "i": "6b05a879794678687ed52f24"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a867794678687ed52f20"
+        }
+      ]
+    },
+    {
+      "id": "0-12",
+      "title": "Lecture-13 Parliament Part-1",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a881794678687ed52f26"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a688794678687ed52eb4"
+        },
+        {
+          "i": "6b05a893794678687ed52f2a"
+        },
+        {
+          "i": "6b05a89c794678687ed52f2c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a88a794678687ed52f28"
+        }
+      ]
+    },
+    {
+      "id": "0-13",
+      "title": "Lecture-14 Parliament Part-2",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a8a4794678687ed52f2e"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a690794678687ed52eb6"
+        },
+        {
+          "i": "6b05a8b5794678687ed52f32"
+        },
+        {
+          "i": "6b05a8be794678687ed52f34"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a8ad794678687ed52f30"
+        }
+      ]
+    },
+    {
+      "id": "0-14",
+      "title": "Lecture-15 Parliament Part-3",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a8c7794678687ed52f36"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a699794678687ed52eb8"
+        },
+        {
+          "i": "6b05a8d8794678687ed52f3a"
+        },
+        {
+          "i": "6b05a8e1794678687ed52f3c"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a8d0794678687ed52f38"
+        }
+      ]
+    },
+    {
+      "id": "0-15",
+      "title": "Lecture-16 State Legislature",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a8ea794678687ed52f3e"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a6a2794678687ed52eba"
+        },
+        {
+          "i": "6b05a8fb794678687ed52f42"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a8f2794678687ed52f40"
+        }
+      ]
+    },
+    {
+      "id": "0-16",
+      "title": "Lecture-17 Supreme Court & High Court",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a904794678687ed52f44"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a6aa794678687ed52ebc"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "0-17",
+      "title": "Lecture-18 High Court & Suboordinate Courts",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a90c794678687ed52f46"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a6b3794678687ed52ebe"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "0-18",
+      "title": "Lecture-19 Local Government",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a915794678687ed52f48"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b05a91e794678687ed52f4a"
+        }
+      ]
+    },
+    {
+      "id": "0-19",
+      "title": "Lecture-20 Center-State Relations",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a927794678687ed52f4c"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a938794678687ed52f50"
+        },
+        {
+          "i": "6b05a941794678687ed52f52"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a92f794678687ed52f4e"
+        }
+      ]
+    },
+    {
+      "id": "0-20",
+      "title": "Lecture-21 Constitutional & Non-Constitutional Bodies",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a94a794678687ed52f54"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b05a952794678687ed52f56"
+        }
+      ]
+    },
+    {
+      "id": "0-21",
+      "title": "Lecture-22 Emergency & Union Territories",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05a95b794678687ed52f58"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a964794678687ed52f5a"
+        },
+        {
+          "i": "6b05a96c794678687ed52f5c"
+        },
+        {
+          "i": "6b05a998794678687ed52f66"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a975794678687ed52f5e"
+        }
+      ]
+    },
+    {
+      "id": "0-22",
+      "title": "Lecture-23 Historical Backgrounds",
+      "chapter": "Polity",
+      "videos": [
+        {
+          "i": "6b05b540b015bc08a2e24871"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a97e794678687ed52f60"
+        },
+        {
+          "i": "6b05a986794678687ed52f62"
+        },
+        {
+          "i": "6b05a9a0794678687ed52f68"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a98f794678687ed52f64"
+        }
+      ]
+    },
+    {
+      "id": "1-0",
+      "title": "Lecture-1 Basics Of Economy",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05a9a9794678687ed52f6a"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a9b1794678687ed52f6c"
+        },
+        {
+          "i": "6b05a9b9794678687ed52f6e"
+        },
+        {
+          "i": "6b05aaa4794678687ed52fa4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a9c2794678687ed52f70"
+        }
+      ]
+    },
+    {
+      "id": "1-1",
+      "title": "Lecture-2 Microeconomy",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05a9cb794678687ed52f72"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a9d3794678687ed52f74"
+        },
+        {
+          "i": "6b05a9dc794678687ed52f76"
+        },
+        {
+          "i": "6b05aaad794678687ed52fa6"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a9e4794678687ed52f78"
+        }
+      ]
+    },
+    {
+      "id": "1-2",
+      "title": "Lecture-3 Microeconomy Part-2",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05a9ed794678687ed52f7a"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a9f6794678687ed52f7c"
+        },
+        {
+          "i": "6b05a9ff794678687ed52f7e"
+        },
+        {
+          "i": "6b05aab6794678687ed52fa8"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa07794678687ed52f80"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "title": "Lecture-4 National Income",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aa10794678687ed52f82"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aa18794678687ed52f84"
+        },
+        {
+          "i": "6b05aa21794678687ed52f86"
+        },
+        {
+          "i": "6b05aabf794678687ed52faa"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa2a794678687ed52f88"
+        }
+      ]
+    },
+    {
+      "id": "1-4",
+      "title": "Lecture-5 National Income Part-2",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aa33794678687ed52f8a"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aa3b794678687ed52f8c"
+        },
+        {
+          "i": "6b05aa44794678687ed52f8e"
+        },
+        {
+          "i": "6b05aac7794678687ed52fac"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa4d794678687ed52f90"
+        }
+      ]
+    },
+    {
+      "id": "1-5",
+      "title": "Lecture-6 Budget & Taxation",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aa55794678687ed52f92"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aa5e794678687ed52f94"
+        },
+        {
+          "i": "6b05aa67794678687ed52f96"
+        },
+        {
+          "i": "6b05aad0794678687ed52fae"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa6f794678687ed52f98"
+        }
+      ]
+    },
+    {
+      "id": "1-6",
+      "title": "Lecture-7 Inflation & Unemployment",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aa78794678687ed52f9a"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aa81794678687ed52f9c"
+        },
+        {
+          "i": "6b05aad9794678687ed52fb0"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa89794678687ed52f9e"
+        }
+      ]
+    },
+    {
+      "id": "1-7",
+      "title": "Lecture-8 Banking System Part-1",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aa92794678687ed52fa0"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aae1794678687ed52fb2"
+        },
+        {
+          "i": "6b05aaea794678687ed52fb4"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05aa9b794678687ed52fa2"
+        }
+      ]
+    },
+    {
+      "id": "1-8",
+      "title": "Lecture-9 Banking System Part-2",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05aaf3794678687ed52fb6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05aafb794678687ed52fb8"
+        },
+        {
+          "i": "6b05ab04794678687ed52fba"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05ab0d794678687ed52fbc"
+        }
+      ]
+    },
+    {
+      "id": "1-9",
+      "title": "Lecture-10 Monetary Policy",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05ab16794678687ed52fbe"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05ab27794678687ed52fc2"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05ab1e794678687ed52fc0"
+        }
+      ]
+    },
+    {
+      "id": "1-10",
+      "title": "Lecture-11 Balance Of Payments",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05a1f7794678687ed52e6b"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b05a1f7794678687ed52e6a"
+        }
+      ]
+    },
+    {
+      "id": "1-11",
+      "title": "Lecture-12 Poverty",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b05a1f7794678687ed52e6d"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b05a1f8794678687ed52e6e"
+        },
+        {
+          "i": "6b05a1f8794678687ed52e6f"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b05a1f7794678687ed52e6c"
+        }
+      ]
+    },
+    {
+      "id": "1-12",
+      "title": "Lecture-13",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b07dd2bf745e2fe0d8cbfd8"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b07dd2bf745e2fe0d8cbfd9"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b07dd2cf745e2fe0d8cbfdc"
+        }
+      ]
+    },
+    {
+      "id": "1-13",
+      "title": "Lecture-14 5-Year Plan",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b092c0c7168aebcb5532a4d"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b092bca7168aebcb5532a3d"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b092c147168aebcb5532a4f"
+        }
+      ]
+    },
+    {
+      "id": "2-0",
+      "title": "Parmar Gk 5.0 Batch - Strategy",
+      "chapter": "Other Topics",
+      "videos": [
+        {
+          "i": "6b0599c6794678687ed52e57"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "2-1",
+      "title": "Parmar Gk 5.0 Toppers Batch Schedule",
+      "chapter": "Other Topics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0599c5794678687ed52e54"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "2-2",
+      "title": "Session-1",
+      "chapter": "Other Topics",
+      "videos": [
+        {
+          "i": "6b0599c6794678687ed52e5a"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "3-0",
+      "title": "Lecture-1 Stone Age",
+      "chapter": "Ancient History",
+      "videos": [
+        {
+          "i": "6b0edac8b4cf19291b251d0a",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0edacfb4cf19291b251d0c"
+        },
+        {
+          "i": "6b0edae7b4cf19291b251d14"
+        },
+        {
+          "i": "6b1152244ae69fc2764f6ee9"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0edad5b4cf19291b251d0e"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "title": "Lecture-2 Indus Valley Civilization",
+      "chapter": "Ancient History",
+      "videos": [
+        {
+          "i": "6b0edadbb4cf19291b251d10",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0edaeeb4cf19291b251d16"
+        },
+        {
+          "i": "6b1152364ae69fc2764f6eef"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0edae1b4cf19291b251d12"
+        }
+      ]
+    },
+    {
+      "id": "1-14",
+      "title": "Lecture-14 5-year Plan",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b0edaf4b4cf19291b251d18",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b0edafab4cf19291b251d1a"
+        },
+        {
+          "i": "6b11516a4ae69fc2764f6ead"
+        },
+        {
+          "i": "6b1153124ae69fc2764f6f35"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b0edb06b4cf19291b251d1e"
+        }
+      ]
+    },
+    {
+      "id": "1-15",
+      "title": "Lecture-14 5-year Plan (Pdf2 Notes)",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b0edb00b4cf19291b251d1c"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-67f01b9db3752ca1d7f0",
+      "title": "Lecture-1 Basics Of Economy",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152bd4ae69fc2764f6f1b"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-a46c69ce37d8c215aaca",
+      "title": "Lecture-2 Microeconomics",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152c74ae69fc2764f6f1d"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-440c8ac1f0caaeedf0c4",
+      "title": "Lecture-3 Microeconomics Part-2",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152cd4ae69fc2764f6f1f"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d3326b480d60051bd82c",
+      "title": "Lecture-4 National Income",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152d34ae69fc2764f6f21"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-ae21b40e8c524ac8217d",
+      "title": "Lecture-5 National Income Part-2",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152d94ae69fc2764f6f23"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-86ae980742ccdbff5de8",
+      "title": "Lecture-6 Budget & Taxation",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152df4ae69fc2764f6f25"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-19690702fc3ca8cdfcc2",
+      "title": "Lecture-7 Inflation & Unemployment",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152e64ae69fc2764f6f27"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-27ff8f49b15967b577cd",
+      "title": "Lecture-8 Banking System Part-1",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152ed4ae69fc2764f6f29"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-73b0231056c41e275906",
+      "title": "Lecture-3 Vedic Age",
+      "chapter": "Ancient History",
+      "videos": [
+        {
+          "i": "6b1152424ae69fc2764f6ef3",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1152694ae69fc2764f6eff"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b11524b4ae69fc2764f6ef5"
+        }
+      ]
+    },
+    {
+      "id": "sync-7f851f24f8bfa349fd53",
+      "title": "Lecture-4 Jainism & Buddhism",
+      "chapter": "Ancient History",
+      "videos": [
+        {
+          "i": "6b1152514ae69fc2764f6ef7",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b1152574ae69fc2764f6ef9"
+        }
+      ]
+    },
+    {
+      "id": "sync-bf94ee0be81b81c04e5e",
+      "title": "Lecture-9 Banking System Part-2",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152f44ae69fc2764f6f2b"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c8f92343ee11c6070b35",
+      "title": "Lecture-10 Monetary Policy",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152f94ae69fc2764f6f2d"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-45a2219bbdbdc5d7f6a2",
+      "title": "Lecture-11 Balance Of Payments",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [],
+      "tests": [
+        {
+          "i": "6b11526f4ae69fc2764f6f01"
+        }
+      ]
+    },
+    {
+      "id": "sync-3b42d0e35898016de751",
+      "title": "Lecture-11 Balance Of Payements",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1153004ae69fc2764f6f2f"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0a54bfae4b633a83bbc6",
+      "title": "Lecture-12 Poverty",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b1152a54ae69fc2764f6f13",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b1152ab4ae69fc2764f6f15"
+        },
+        {
+          "i": "6b1153054ae69fc2764f6f31"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1152b74ae69fc2764f6f19"
+        }
+      ]
+    },
+    {
+      "id": "sync-cb85476febe505e04eab",
+      "title": "Lecture-12 Poverty (Pdf2 Notes)",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152b14ae69fc2764f6f17"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-efdf6af319a33e33dfea",
+      "title": "Lecture-13 Economic Policies & 1991 Reforms",
+      "chapter": "Economics",
+      "videos": [
+        {
+          "i": "6b1152754ae69fc2764f6f03",
+          "q": "720p"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6b11527b4ae69fc2764f6f05"
+        }
+      ],
+      "tests": [
+        {
+          "i": "6b1152874ae69fc2764f6f09"
+        }
+      ]
+    },
+    {
+      "id": "sync-78032894436bfbe8dda1",
+      "title": "Lecture-13 Economic Policies & 1991 Reforms (Pdf2 Notes)",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b1152814ae69fc2764f6f07"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-acba3ed59701360181da",
+      "title": "Lecture-13 Economics Policies & 1991 Reforms",
+      "chapter": "Economics",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6b11530c4ae69fc2764f6f33"
+        }
+      ],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "m15",
+    "title": "Lecture-1 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b0654fcb015bc08a2e248ba",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065512b015bc08a2e248be"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065507b015bc08a2e248bc"
+      }
+    ]
+  },
+  {
+    "id": "m18",
+    "title": "Lecture-2 Speed Building Test",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b06551db015bc08a2e248c0",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065533b015bc08a2e248c4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065528b015bc08a2e248c2"
+      }
+    ]
+  },
+  {
+    "id": "m21",
+    "title": "Lecture-3 Concept Building Part-1",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b06553eb015bc08a2e248c6",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065553b015bc08a2e248ca"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065548b015bc08a2e248c8"
+      }
+    ]
+  },
+  {
+    "id": "m24",
+    "title": "Lecture-3 Concept Building Part-2",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b06555eb015bc08a2e248cc",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065569b015bc08a2e248ce"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m26",
+    "title": "Lecture-4 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b065574b015bc08a2e248d0",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065589b015bc08a2e248d4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06557fb015bc08a2e248d2"
+      }
+    ]
+  },
+  {
+    "id": "m29",
+    "title": "Lecture-5 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b065595b015bc08a2e248d6",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0655abb015bc08a2e248da"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0655a0b015bc08a2e248d8"
+      }
+    ]
+  },
+  {
+    "id": "m32",
+    "title": "Lecture-6 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b0655b6b015bc08a2e248dc",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0655ccb015bc08a2e248e0"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0655c1b015bc08a2e248de"
+      }
+    ]
+  },
+  {
+    "id": "m35",
+    "title": "Lecture-7 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b0655d7b015bc08a2e248e2",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0655e9b015bc08a2e248e6"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0655deb015bc08a2e248e4"
+      }
+    ]
+  },
+  {
+    "id": "m38",
+    "title": "Lecture-8 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b0655f4b015bc08a2e248e8",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065606b015bc08a2e248ec"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0655ffb015bc08a2e248ea"
+      }
+    ]
+  },
+  {
+    "id": "m41",
+    "title": "Lecture-9 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b065611b015bc08a2e248ee",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065627b015bc08a2e248f2"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06561bb015bc08a2e248f0"
+      }
+    ]
+  },
+  {
+    "id": "m44",
+    "title": "Lecture-10 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b065632b015bc08a2e248f4",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065644b015bc08a2e248f8"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065639b015bc08a2e248f6"
+      }
+    ]
+  },
+  {
+    "id": "m47",
+    "title": "Lecture-11 Percentage",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b06564bb015bc08a2e248fa",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b065661b015bc08a2e248fe"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b065656b015bc08a2e248fc"
+      }
+    ]
+  },
+  {
+    "id": "m50",
+    "title": "Percentage Concept Pdf",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06566cb015bc08a2e24900"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m51",
+    "title": "Percentage",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b065672b015bc08a2e24902"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m52",
+    "title": "Percentage Pratice Sheet (Hindi)",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06567db015bc08a2e24904"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m53",
+    "title": "Percentage Pratice Sheet (English)",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b065684b015bc08a2e24906"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "m54",
+    "title": "Percentage Digital Notes",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06568bb015bc08a2e24908"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-11142191aee5541357b7",
+    "title": "11. Election Based Questions",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1151704ae69fc2764f6eaf"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-8195279e5f833ea92e7c",
+    "title": "11. Election Based Questions (Pdf2 Notes)",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1151764ae69fc2764f6eb1"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-6c9712f8dcae98c52db8",
+    "title": "12. Optional Percentage Extra Practice Part 1",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b11517c4ae69fc2764f6eb3",
+        "q": "480p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1151824ae69fc2764f6eb5"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-c7469088fc6708116705",
+    "title": "12. Optional Percentage Extra Practice Part 1 (Pdf2 Notes)",
+    "chapter": "Percentage",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1151884ae69fc2764f6eb7"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-3a91ad8b74cd807deee8",
+    "title": "13. Optional Percentage Extra Practice Part 2",
+    "chapter": "Percentage",
+    "videos": [
+      {
+        "i": "6b11518e4ae69fc2764f6eb9",
+        "q": "480p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1151944ae69fc2764f6ebb"
+      }
+    ],
+    "tests": []
+  }
+]

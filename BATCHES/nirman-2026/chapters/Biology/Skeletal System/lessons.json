@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-7be393c40d7e3742be9d",
+    "title": "Skeletal System · Part 1",
+    "chapter": "Biology / Skeletal System",
+    "videos": [
+      {
+        "i": "6a5f689de8d21ba0f29aa69e",
+        "q": "Skeletal System Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f68aae8d21ba0f29aa6a0",
+        "q": "Home Biology Skeletal System Part-1 2025-04-07 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-e9fbc0667a35efbac022",
+    "title": "Skeletal System · Part 2",
+    "chapter": "Biology / Skeletal System",
+    "videos": [
+      {
+        "i": "6a5f68b5e8d21ba0f29aa6a2",
+        "q": "Skeletal System Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f68c0e8d21ba0f29aa6a4",
+        "q": "Home Biology Skeletal System Nirman - Part 2 2025-04-08 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-98fd4204de9d0f773ddf",
+    "title": "Skeletal System · Part 3",
+    "chapter": "Biology / Skeletal System",
+    "videos": [
+      {
+        "i": "6a5f68cae8d21ba0f29aa6a6",
+        "q": "Skeletal System Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f68d4e8d21ba0f29aa6a8",
+        "q": "Home Biology Skeletal System Nirman - Part 3 2025-04-10 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

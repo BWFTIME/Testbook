@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-1a2ae240eb7833ccdbec",
+    "title": "Heredity · Part 1",
+    "chapter": "Biology / Heredity",
+    "videos": [
+      {
+        "i": "6a5f6c54e8d21ba0f29aa73e",
+        "q": "Heredity Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6c62e8d21ba0f29aa740",
+        "q": "Home Biology Heredity Nirman 2026 Part-1 18-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-756193aa65ac829940d5",
+    "title": "Heredity · Part 2",
+    "chapter": "Biology / Heredity",
+    "videos": [
+      {
+        "i": "6a5f6c6de8d21ba0f29aa742",
+        "q": "Heredity Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6c7ae8d21ba0f29aa744",
+        "q": "Home Biology Heredity Nirman 2026 Part 2 19-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-0c0209a3aeef7e6b4570",
+    "title": "Heredity · Part 3",
+    "chapter": "Biology / Heredity",
+    "videos": [
+      {
+        "i": "6a5f6c86e8d21ba0f29aa746",
+        "q": "Heredity Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6c92e8d21ba0f29aa748",
+        "q": "Home Biology Heredity Nirman 2026 Part 3 20-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

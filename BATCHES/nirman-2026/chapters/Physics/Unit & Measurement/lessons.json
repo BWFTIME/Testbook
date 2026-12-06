@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sync-5a3e4bcaea2c66842ccd",
+    "title": "Unit & Measurement · Part 1",
+    "chapter": "Physics / Unit & Measurement",
+    "videos": [
+      {
+        "i": "6a5f6d6ae8d21ba0f29aa770",
+        "q": "Unit & Measurement Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6d74e8d21ba0f29aa773",
+        "q": "Home Physics Unit Measurement-Part-1 31-03-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-b90e2e2356557b1ced66",
+    "title": "Unit & Measurement · Part 2",
+    "chapter": "Physics / Unit & Measurement",
+    "videos": [
+      {
+        "i": "6a5f6d7fe8d21ba0f29aa775",
+        "q": "Units and measurement Class-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6d8be8d21ba0f29aa777",
+        "q": "Home Physics Unit Measurement-Nirman Batch 2026 Part 02"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-e9ae0b0ac72f9d33a121",
+    "title": "Unit & Measurement · Part 3",
+    "chapter": "Physics / Unit & Measurement",
+    "videos": [
+      {
+        "i": "6a5f6d9ce8d21ba0f29aa779",
+        "q": "Units and measurement Class-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6da8e8d21ba0f29aa77b",
+        "q": "Home Physics Unit MeasurementNirman Batch 2026 Part 03"
+      }
+    ],
+    "tests": []
+  }
+]

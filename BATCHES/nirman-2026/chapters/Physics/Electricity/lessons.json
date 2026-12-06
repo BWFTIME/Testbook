@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sync-2a10b035ed76b205f093",
+    "title": "Electricity · Part 1",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f712ee8d21ba0f29aa815",
+        "q": "Home Physics Electricity Part-1 02-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7139e8d21ba0f29aa817",
+        "q": "Home Physics Electricity nirman 2026 02-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-0d4c774d0dd8480177d8",
+    "title": "Electricity · Part 2",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f7145e8d21ba0f29aa819",
+        "q": "Home Physics Electricity Part-2 03-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7154e8d21ba0f29aa81b",
+        "q": "Home Physics Electricity Part 2 nirman 2026 03-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-d2b290dacac1af42234d",
+    "title": "Electricity · Part 3",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f715fe8d21ba0f29aa81d",
+        "q": "Home Physics Electricity Part-3 04-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f716de8d21ba0f29aa81f",
+        "q": "Home Physics Electricity Part 3 nirman 2026 04-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-c0a10083892522cca1c8",
+    "title": "Electricity · Part 4",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f717ae8d21ba0f29aa821",
+        "q": "Home Physics Electricity Part-4 05-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7184e8d21ba0f29aa823",
+        "q": "Home Physics Electricity Part 4 nirman 2026 05-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-92c34e41f3e6266aabd6",
+    "title": "Electricity · Part 5",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f718ee8d21ba0f29aa825",
+        "q": "Home Physics Electricity Part-5 08-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f719ae8d21ba0f29aa827",
+        "q": "Home Physics Electricity Part 5 nirman 2026 08-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-917b1b2db99393007f26",
+    "title": "Electricity · Part 6",
+    "chapter": "Physics / Electricity",
+    "videos": [
+      {
+        "i": "6a5f71a6e8d21ba0f29aa829",
+        "q": "Home Physics Electricity Part-6 09-06-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f71b4e8d21ba0f29aa82b",
+        "q": "Home Physics Electricity Part 6 nirman 2026 09-06-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

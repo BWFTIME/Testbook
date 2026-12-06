@@ -1,0 +1,701 @@
+[
+  {
+    "id": "e3",
+    "title": "Lecture-1 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b0672e2a450da3574f4b6df",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066ec2238735e897d8f4e4"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0672f8a450da3574f4b6e3"
+      },
+      {
+        "i": "6b0673f3a450da3574f4b720"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0672eda450da3574f4b6e1"
+      }
+    ]
+  },
+  {
+    "id": "e74",
+    "title": "Lecture-1 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b067303a450da3574f4b6e5"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e4",
+    "title": "Lecture-2 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b06730ea450da3574f4b6e7",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066eca238735e897d8f4e6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b067323a450da3574f4b6eb"
+      },
+      {
+        "i": "6b0673f9a450da3574f4b722"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b067318a450da3574f4b6e9"
+      }
+    ]
+  },
+  {
+    "id": "e78",
+    "title": "Lecture-2 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06732ea450da3574f4b6ed"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e5",
+    "title": "Lecture-3 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b067338a450da3574f4b6ef",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066ed5238735e897d8f4e8"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b06734ea450da3574f4b6f3"
+      },
+      {
+        "i": "6b067407a450da3574f4b724"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b067343a450da3574f4b6f1"
+      }
+    ]
+  },
+  {
+    "id": "e82",
+    "title": "Lecture-3 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b067359a450da3574f4b6f5"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e6",
+    "title": "Lecture-4 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b067384a450da3574f4b6fa",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066ef2238735e897d8f4ea"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b067390a450da3574f4b6fe"
+      },
+      {
+        "i": "6b06740ca450da3574f4b726"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06738aa450da3574f4b6fc"
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "title": "Lecture-5 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b067395a450da3574f4b700",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066f0a238735e897d8f4ec"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0673a1a450da3574f4b704"
+      },
+      {
+        "i": "6b067413a450da3574f4b728"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b06739ba450da3574f4b702"
+      }
+    ]
+  },
+  {
+    "id": "e89",
+    "title": "Lecture-5 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0673a7a450da3574f4b706"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e29",
+    "title": "Lecture-6 One Word",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b0673ada450da3574f4b708",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0670c0238735e897d8f51b"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0673b3a450da3574f4b70a"
+      }
+    ]
+  },
+  {
+    "id": "e93",
+    "title": "Lecture-6 One Word (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0673bfa450da3574f4b70e"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e106",
+    "title": "Lecture-6 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06741aa450da3574f4b72a"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e32",
+    "title": "Lecture-7 One Word",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b0673c7a450da3574f4b710",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b067151a450da3574f4b693"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0673cda450da3574f4b712"
+      }
+    ]
+  },
+  {
+    "id": "e107",
+    "title": "Lecture-7 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06741fa450da3574f4b72c"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e54",
+    "title": "Lecture-8 One Word",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b0673dba450da3574f4b718",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b067235a450da3574f4b6bf"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0673e1a450da3574f4b71a"
+      }
+    ]
+  },
+  {
+    "id": "e100",
+    "title": "Lecture-8 One Word (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0673eda450da3574f4b71e"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e19",
+    "title": "LECTURE-3 ONE WORD SUBSTITUTION (PDF2 Notes) Vivid",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06703a238735e897d8f505"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-064747a034604a196798",
+    "title": "Lecture-1 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b114fdd4ae69fc2764f6e2d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b114fe44ae69fc2764f6e2f"
+      },
+      {
+        "i": "6b1150ee4ae69fc2764f6e85"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b114fef4ae69fc2764f6e33"
+      }
+    ]
+  },
+  {
+    "id": "sync-d71e4a205b1f2fce29ed",
+    "title": "Lecture-1 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b114fe94ae69fc2764f6e31"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-12c5590b42f8ca0fd5e1",
+    "title": "Lecture-1 One Word Substitution Test",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150d14ae69fc2764f6e7d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150d84ae69fc2764f6e7f"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150e74ae69fc2764f6e83"
+      }
+    ]
+  },
+  {
+    "id": "sync-7caa46d295cf211593f9",
+    "title": "Lecture-1 One Word Substitution Test (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150e04ae69fc2764f6e81"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-ec4b64ea6cdae95140b4",
+    "title": "Lecture-2 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b114ff64ae69fc2764f6e35",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b114ffb4ae69fc2764f6e37"
+      },
+      {
+        "i": "6b1150f44ae69fc2764f6e87"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150074ae69fc2764f6e3b"
+      }
+    ]
+  },
+  {
+    "id": "sync-68fdbbe5b58bc7cbf34d",
+    "title": "Lecture-2 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150024ae69fc2764f6e39"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-405e379a3ec4761cec8d",
+    "title": "Lecture-3 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b11500e4ae69fc2764f6e3d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150144ae69fc2764f6e3f"
+      },
+      {
+        "i": "6b1150fa4ae69fc2764f6e89"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150204ae69fc2764f6e43"
+      }
+    ]
+  },
+  {
+    "id": "sync-58aa5ba917f18af8f317",
+    "title": "Lecture-3 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b11501a4ae69fc2764f6e41"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-4295bef3bd7da70a686f",
+    "title": "Lecture-4 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150264ae69fc2764f6e45",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b11502c4ae69fc2764f6e47"
+      },
+      {
+        "i": "6b1151004ae69fc2764f6e8b"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150384ae69fc2764f6e4b"
+      }
+    ]
+  },
+  {
+    "id": "sync-c9398bdd0a60d3d5ba9c",
+    "title": "Lecture-4 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150324ae69fc2764f6e49"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-60bc066194e548bce14c",
+    "title": "Lecture-5 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b11503e4ae69fc2764f6e4d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150444ae69fc2764f6e4f"
+      },
+      {
+        "i": "6b1151064ae69fc2764f6e8d"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b11504f4ae69fc2764f6e53"
+      }
+    ]
+  },
+  {
+    "id": "sync-202bfb01626fcc1b37b2",
+    "title": "Lecture-5 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b11504a4ae69fc2764f6e51"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-66ad811be04a6bc220b3",
+    "title": "Lecture-6 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150554ae69fc2764f6e55",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b11505d4ae69fc2764f6e57"
+      },
+      {
+        "i": "6b11510c4ae69fc2764f6e8f"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150694ae69fc2764f6e5b"
+      }
+    ]
+  },
+  {
+    "id": "sync-497fb47c462b4d464ba5",
+    "title": "Lecture-6 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150634ae69fc2764f6e59"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-d973dac17c66faa49fee",
+    "title": "Lecture-7 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b11506f4ae69fc2764f6e5d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150754ae69fc2764f6e5f"
+      },
+      {
+        "i": "6b1151124ae69fc2764f6e91"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150814ae69fc2764f6e63"
+      }
+    ]
+  },
+  {
+    "id": "sync-cd021c23a14b3faacc11",
+    "title": "Lecture-7 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b11507b4ae69fc2764f6e61"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-347fea5af6d5e0ea3594",
+    "title": "Lecture-8 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150874ae69fc2764f6e65",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b11508e4ae69fc2764f6e67"
+      },
+      {
+        "i": "6b1151184ae69fc2764f6e93"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b11509b4ae69fc2764f6e6b"
+      }
+    ]
+  },
+  {
+    "id": "sync-e24a777e7ef6d5b8c72b",
+    "title": "Lecture-8 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150944ae69fc2764f6e69"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-be2f16ee61c335617ab0",
+    "title": "Lecture-9 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150a14ae69fc2764f6e6d",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150a74ae69fc2764f6e6f"
+      },
+      {
+        "i": "6b11511e4ae69fc2764f6e95"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150b34ae69fc2764f6e73"
+      }
+    ]
+  },
+  {
+    "id": "sync-a4ed151f542eac7e3e69",
+    "title": "Lecture-9 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150ad4ae69fc2764f6e71"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-648a7d67d47c48eaf2cc",
+    "title": "Lecture-10 One Word Substitution",
+    "chapter": "One Word",
+    "videos": [
+      {
+        "i": "6b1150b94ae69fc2764f6e75",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1150bf4ae69fc2764f6e77"
+      },
+      {
+        "i": "6b1151244ae69fc2764f6e97"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1150cb4ae69fc2764f6e7b"
+      }
+    ]
+  },
+  {
+    "id": "sync-3726be824bc8d41cd161",
+    "title": "Lecture-10 One Word Substitution (Pdf2 Notes)",
+    "chapter": "One Word",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1150c54ae69fc2764f6e79"
+      }
+    ],
+    "tests": []
+  }
+]

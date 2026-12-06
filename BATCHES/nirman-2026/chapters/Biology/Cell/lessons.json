@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sync-f06bfcbafd2022f614be",
+    "title": "Cell · Part 1",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a12e8d21ba0f29aa6de",
+        "q": "Cell Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a1ee8d21ba0f29aa6e0",
+        "q": "Home Biology Cell Part-1 2026 Nirman 12-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-38dc0f9d291a58a44ba0",
+    "title": "Cell · Part 2",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a2ce8d21ba0f29aa6e2",
+        "q": "Cell Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a38e8d21ba0f29aa6e4",
+        "q": "Home Biology Cell 2026 Nirman Part 2 13-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-e9cf5c0b7fbcd012c0d0",
+    "title": "Cell · Part 3",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a41e8d21ba0f29aa6e6",
+        "q": "Cell Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a4ce8d21ba0f29aa6e8",
+        "q": "Home Biology Cell 2026 Nirman Part 3 17-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-9ea69c543969db2851ef",
+    "title": "Cell · Part 4",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a59e8d21ba0f29aa6ea",
+        "q": "Cell Part-04"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a65e8d21ba0f29aa6ec",
+        "q": "Home Biology Cell 2026 Nirman Part 4 19-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-62ab78262465062f0c4f",
+    "title": "Cell · Part 5",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a71e8d21ba0f29aa6ee",
+        "q": "Cell Part-05"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a7ee8d21ba0f29aa6f0",
+        "q": "Home Biology Cell 2026 Nirman Part 5 19-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-37d30f126a6d26426cd1",
+    "title": "Cell · Part 6",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a8ae8d21ba0f29aa6f2",
+        "q": "Cell Part-06"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6a93e8d21ba0f29aa6f4",
+        "q": "Home Biology Cell 2026 Nirman Part 6 20-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-7714d7c868887861c262",
+    "title": "Cell · Part 7",
+    "chapter": "Biology / Cell",
+    "videos": [
+      {
+        "i": "6a5f6a9de8d21ba0f29aa6f6",
+        "q": "Cell Part-07"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6aa9e8d21ba0f29aa6f8",
+        "q": "Home Biology Cell 2026 Nirman Part 7 20-02-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]

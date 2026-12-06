@@ -1,0 +1,30 @@
+[
+  {
+    "id": "r2",
+    "title": "Parmar Reasoning Toppers Batch - Strategy",
+    "chapter": "Start Here",
+    "videos": [
+      {
+        "i": "6b065ecf238735e897d8f386",
+        "q": "1080p"
+      },
+      {
+        "i": "6b065cec238735e897d8f322"
+      }
+    ],
+    "pdfs": [],
+    "tests": []
+  },
+  {
+    "id": "r54",
+    "title": "Parmar Reasoning Toppers Batch Schedule",
+    "chapter": "Start Here",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b065eda238735e897d8f388"
+      }
+    ],
+    "tests": []
+  }
+]

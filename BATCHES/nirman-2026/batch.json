@@ -1,0 +1,2724 @@
+{
+  "id": "nirman-2026",
+  "name": "Nirman Batch 2026",
+  "shortName": "Nirman 2026",
+  "description": "Biology, Physics and Chemistry — subject-wise topics, ordered lectures and study PDFs.",
+  "cover": "",
+  "chapters": [
+    "Biology / Introduction",
+    "Biology / Nutrition",
+    "Biology / Digestive System",
+    "Biology / Blood",
+    "Biology / Circulatory System",
+    "Biology / Skeletal System",
+    "Biology / Excretory System",
+    "Biology / Nervous System",
+    "Biology / Endocrine System",
+    "Biology / Respiratory System",
+    "Biology / Cell",
+    "Biology / Tissue",
+    "Biology / Improvement in Food Resources",
+    "Biology / Reproduction in Organisms",
+    "Biology / Heredity",
+    "Biology / Botany",
+    "Biology / Biology Test",
+    "Biology / Classification of Organism",
+    "Biology / Plant Kingdom",
+    "Biology / Animal Kingdom",
+    "Biology / Syllabus",
+    "Physics / Unit & Measurement",
+    "Physics / Motion",
+    "Physics / Force & Laws of Motion",
+    "Physics / Gravitation",
+    "Physics / Work Energy Power",
+    "Physics / Reflection of Light",
+    "Physics / Refraction of Light",
+    "Physics / Human Eye",
+    "Physics / Prism",
+    "Physics / Sound",
+    "Physics / Electricity",
+    "Physics / Magnetic Effect of Electric Current",
+    "Physics / Earth",
+    "Chemistry / Matter",
+    "Chemistry / Classification of Matter",
+    "Chemistry / Atom & Molecule",
+    "Chemistry / Acids Bases and Salts",
+    "Chemistry / Metal and Non-Metal",
+    "Chemistry / Carbon and its Compounds"
+  ],
+  "items": [
+    {
+      "id": "sync-d3d77841028e6ffe81dc",
+      "title": "Introduction · Part 1",
+      "chapter": "Biology / Introduction",
+      "videos": [
+        {
+          "i": "6a5f674ae8d21ba0f29aa660",
+          "q": "Science Introduction"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6753e8d21ba0f29aa662",
+          "q": "Home Science Introduction Nirman Batch INtro 2026 - NEW"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e9b37d70fdbefc5a98f4",
+      "title": "Nutrition · Part 1",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f676de8d21ba0f29aa666",
+          "q": "Nutrition Class-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f677ae8d21ba0f29aa668",
+          "q": "Home Biology Nutrition Class-1 new 04-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-25f5d252e184bf9f4dc6",
+      "title": "Nutrition · Part 2",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f6785e8d21ba0f29aa66a",
+          "q": "Nutrition Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f678fe8d21ba0f29aa66c",
+          "q": "Home Biology Nutrition Class-2 Nirman 2026 07-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f2313bb34330bc14e8d5",
+      "title": "Nutrition · Part 3",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f6799e8d21ba0f29aa66e",
+          "q": "Nutrition Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f67a4e8d21ba0f29aa670",
+          "q": "Nutrition Part-3 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0d760f45906efea7d067",
+      "title": "Nutrition · Part 4",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f67b2e8d21ba0f29aa672",
+          "q": "Nutrition Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f67bee8d21ba0f29aa674",
+          "q": "Home Biology Nutrition Class-4 Nirman 2026 09-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-171aec2ea664960fd9cd",
+      "title": "Nutrition · Part 5",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f67c8e8d21ba0f29aa676",
+          "q": "Nutrition Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f67d0e8d21ba0f29aa678",
+          "q": "Home Biology Nutrition Class-5 Nirman 2026 12-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-13b178040b879bf48b76",
+      "title": "Nutrition · Part 6",
+      "chapter": "Biology / Nutrition",
+      "videos": [
+        {
+          "i": "6a5f67dbe8d21ba0f29aa67a",
+          "q": "Nutrition Part-06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f67e7e8d21ba0f29aa67c",
+          "q": "Home Biology Nutrition Class-6 Nirman 2026 13-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e834fbeed1632c2559fe",
+      "title": "Digestive System · Part 1",
+      "chapter": "Biology / Digestive System",
+      "videos": [
+        {
+          "i": "6a5f67f1e8d21ba0f29aa67e",
+          "q": "Digestive system Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f67fce8d21ba0f29aa680",
+          "q": "Home Biology Digestive System Part-1 15-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3ae86d02bb45b1296944",
+      "title": "Digestive System · Part 2",
+      "chapter": "Biology / Digestive System",
+      "videos": [
+        {
+          "i": "6a5f6805e8d21ba0f29aa682",
+          "q": "Digestive system Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6810e8d21ba0f29aa684",
+          "q": "Home Biology Digestive System Nirman part 2 2026 19-01-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8b874b3405d9b6acec62",
+      "title": "Digestive System · Part 3",
+      "chapter": "Biology / Digestive System",
+      "videos": [
+        {
+          "i": "6a5f681ce8d21ba0f29aa686",
+          "q": "Digestive system Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6826e8d21ba0f29aa688",
+          "q": "Home Biology Digestive System Nirman part 3 2026 19-01-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3fa8c14eb7bcf13e0b07",
+      "title": "Blood · Part 1",
+      "chapter": "Biology / Blood",
+      "videos": [
+        {
+          "i": "6a5f6832e8d21ba0f29aa68a",
+          "q": "Blood Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f683de8d21ba0f29aa68c",
+          "q": "Home Biology Blood Nirman Part-1 2026 20-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-80876c2dd0f6c9fe6c5f",
+      "title": "Blood · Part 2",
+      "chapter": "Biology / Blood",
+      "videos": [
+        {
+          "i": "6a5f6846e8d21ba0f29aa68e",
+          "q": "Blood Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6853e8d21ba0f29aa690",
+          "q": "Home Biology Blood Part 2 Nirman 2026 21-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9440df4aaf0c8a645073",
+      "title": "Circulatory System · Part 1",
+      "chapter": "Biology / Circulatory System",
+      "videos": [
+        {
+          "i": "6a5f685de8d21ba0f29aa692",
+          "q": "Circulatory system Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6868e8d21ba0f29aa694",
+          "q": "Home Biology Circulatory system Part-1 Nirman 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-44abfcfef59a1f372a27",
+      "title": "Circulatory System · Part 2",
+      "chapter": "Biology / Circulatory System",
+      "videos": [
+        {
+          "i": "6a5f6876e8d21ba0f29aa696",
+          "q": "Circulatory system Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6881e8d21ba0f29aa698",
+          "q": "Home Biology Circulatory system Part 2 Nirman 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-cc00a64778eabe7763da",
+      "title": "Circulatory System · Part 3",
+      "chapter": "Biology / Circulatory System",
+      "videos": [
+        {
+          "i": "6a5f688ae8d21ba0f29aa69a",
+          "q": "Circulatory system Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6894e8d21ba0f29aa69c",
+          "q": "Home Biology Circulatory system Part 3 Nirman 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-7be393c40d7e3742be9d",
+      "title": "Skeletal System · Part 1",
+      "chapter": "Biology / Skeletal System",
+      "videos": [
+        {
+          "i": "6a5f689de8d21ba0f29aa69e",
+          "q": "Skeletal System Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f68aae8d21ba0f29aa6a0",
+          "q": "Home Biology Skeletal System Part-1 2025-04-07 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e9fbc0667a35efbac022",
+      "title": "Skeletal System · Part 2",
+      "chapter": "Biology / Skeletal System",
+      "videos": [
+        {
+          "i": "6a5f68b5e8d21ba0f29aa6a2",
+          "q": "Skeletal System Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f68c0e8d21ba0f29aa6a4",
+          "q": "Home Biology Skeletal System Nirman - Part 2 2025-04-08 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-98fd4204de9d0f773ddf",
+      "title": "Skeletal System · Part 3",
+      "chapter": "Biology / Skeletal System",
+      "videos": [
+        {
+          "i": "6a5f68cae8d21ba0f29aa6a6",
+          "q": "Skeletal System Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f68d4e8d21ba0f29aa6a8",
+          "q": "Home Biology Skeletal System Nirman - Part 3 2025-04-10 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-2343f96314a662d68253",
+      "title": "Excretory System · Part 1",
+      "chapter": "Biology / Excretory System",
+      "videos": [
+        {
+          "i": "6a5f68e0e8d21ba0f29aa6aa",
+          "q": "Excretory System Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f68f0e8d21ba0f29aa6ac",
+          "q": "Home Biology Excretory System Part-1 Nirman 2026 27-01-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-6f2cc4bb84fc01a71a07",
+      "title": "Excretory System · Part 2",
+      "chapter": "Biology / Excretory System",
+      "videos": [
+        {
+          "i": "6a5f68fbe8d21ba0f29aa6ae",
+          "q": "Excretory System Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6905e8d21ba0f29aa6b0",
+          "q": "Home Biology Excretory System Nirman Part 2 2026 28-01-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-6f4abef6af9ae0557625",
+      "title": "Excretory System · Part 3",
+      "chapter": "Biology / Excretory System",
+      "videos": [
+        {
+          "i": "6a5f690fe8d21ba0f29aa6b2",
+          "q": "Excretory System Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6919e8d21ba0f29aa6b4",
+          "q": "Home Biology Excretory System Nirman Part 3 2026 29-01-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-ec11f9a948735e399d65",
+      "title": "Nervous System · Part 1",
+      "chapter": "Biology / Nervous System",
+      "videos": [
+        {
+          "i": "6a5f6924e8d21ba0f29aa6b6",
+          "q": "Nervous System Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f692de8d21ba0f29aa6b8",
+          "q": "Home Biology Nervous System part-1 30-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d726d362ce6db7d17bcd",
+      "title": "Nervous System · Part 2",
+      "chapter": "Biology / Nervous System",
+      "videos": [
+        {
+          "i": "6a5f6938e8d21ba0f29aa6ba",
+          "q": "Nervous System Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6943e8d21ba0f29aa6bc",
+          "q": "Home Biology Nervous System Part 2 Nirman 2026 02-02-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-7fc7bb3aa5a9f0c28c84",
+      "title": "Nervous System · Part 3",
+      "chapter": "Biology / Nervous System",
+      "videos": [
+        {
+          "i": "6a5f694ce8d21ba0f29aa6be",
+          "q": "Nervous System Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f695be8d21ba0f29aa6c0",
+          "q": "Home Biology Nervous System Part 3 Nirman 2026 03-02-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-58f4916dcd8da456ef3f",
+      "title": "Endocrine System · Part 1",
+      "chapter": "Biology / Endocrine System",
+      "videos": [
+        {
+          "i": "6a5f6969e8d21ba0f29aa6c2",
+          "q": "Endocrine system Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6973e8d21ba0f29aa6c4",
+          "q": "Home Biology Endocrine System part-1 04-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0420ed5df37f6f429b19",
+      "title": "Endocrine System · Part 2",
+      "chapter": "Biology / Endocrine System",
+      "videos": [
+        {
+          "i": "6a5f697fe8d21ba0f29aa6c6",
+          "q": "Endocrine system Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f698be8d21ba0f29aa6c8",
+          "q": "Home Biology Endocrine System Nirman 2026 Part 2 05-02-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-378169b7ba4671613b06",
+      "title": "Endocrine System · Part 3",
+      "chapter": "Biology / Endocrine System",
+      "videos": [
+        {
+          "i": "6a5f6998e8d21ba0f29aa6ca",
+          "q": "Endocrine system Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f69a6e8d21ba0f29aa6cc",
+          "q": "Home Biology Endocrine System Nirman 2026 Part 3 06-02-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9d47822399c18d1c3902",
+      "title": "Endocrine System · Part 4",
+      "chapter": "Biology / Endocrine System",
+      "videos": [
+        {
+          "i": "6a5f69b4e8d21ba0f29aa6ce",
+          "q": "Endocrine system Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f69c2e8d21ba0f29aa6d0",
+          "q": "Home Biology Endocrine System Nirman 2026 Part 4 06-02-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1594c9d83d9fbb07fea4",
+      "title": "Respiratory System · Part 1",
+      "chapter": "Biology / Respiratory System",
+      "videos": [
+        {
+          "i": "6a5f69cce8d21ba0f29aa6d2",
+          "q": "Respiratory System Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f69d7e8d21ba0f29aa6d4",
+          "q": "Home Biology Respiratory system Nirman 2026 09-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c2e5c2e16698167c80f1",
+      "title": "Respiratory System · Part 2",
+      "chapter": "Biology / Respiratory System",
+      "videos": [
+        {
+          "i": "6a5f69e3e8d21ba0f29aa6d6",
+          "q": "Respiratory System Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f69f1e8d21ba0f29aa6d8",
+          "q": "Home Biology Respiratory system Nirman Part 2 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-92eccc7eff4ba03553ea",
+      "title": "Respiratory System · Part 3",
+      "chapter": "Biology / Respiratory System",
+      "videos": [
+        {
+          "i": "6a5f69fce8d21ba0f29aa6da",
+          "q": "Respiratory System Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a08e8d21ba0f29aa6dc",
+          "q": "Home Biology Respiratory system Nirman Part 3 11-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f06bfcbafd2022f614be",
+      "title": "Cell · Part 1",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a12e8d21ba0f29aa6de",
+          "q": "Cell Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a1ee8d21ba0f29aa6e0",
+          "q": "Home Biology Cell Part-1 2026 Nirman 12-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-38dc0f9d291a58a44ba0",
+      "title": "Cell · Part 2",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a2ce8d21ba0f29aa6e2",
+          "q": "Cell Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a38e8d21ba0f29aa6e4",
+          "q": "Home Biology Cell 2026 Nirman Part 2 13-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e9cf5c0b7fbcd012c0d0",
+      "title": "Cell · Part 3",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a41e8d21ba0f29aa6e6",
+          "q": "Cell Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a4ce8d21ba0f29aa6e8",
+          "q": "Home Biology Cell 2026 Nirman Part 3 17-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9ea69c543969db2851ef",
+      "title": "Cell · Part 4",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a59e8d21ba0f29aa6ea",
+          "q": "Cell Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a65e8d21ba0f29aa6ec",
+          "q": "Home Biology Cell 2026 Nirman Part 4 19-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-62ab78262465062f0c4f",
+      "title": "Cell · Part 5",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a71e8d21ba0f29aa6ee",
+          "q": "Cell Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a7ee8d21ba0f29aa6f0",
+          "q": "Home Biology Cell 2026 Nirman Part 5 19-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-37d30f126a6d26426cd1",
+      "title": "Cell · Part 6",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a8ae8d21ba0f29aa6f2",
+          "q": "Cell Part-06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6a93e8d21ba0f29aa6f4",
+          "q": "Home Biology Cell 2026 Nirman Part 6 20-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-7714d7c868887861c262",
+      "title": "Cell · Part 7",
+      "chapter": "Biology / Cell",
+      "videos": [
+        {
+          "i": "6a5f6a9de8d21ba0f29aa6f6",
+          "q": "Cell Part-07"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6aa9e8d21ba0f29aa6f8",
+          "q": "Home Biology Cell 2026 Nirman Part 7 20-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0afec7c502fe46cda39d",
+      "title": "Tissue · Part 1",
+      "chapter": "Biology / Tissue",
+      "videos": [
+        {
+          "i": "6a5f6ab6e8d21ba0f29aa6fa",
+          "q": "Tissue Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ac1e8d21ba0f29aa6fc",
+          "q": "Home Biology Tissue Part-1 23-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-de80f4f3120fb1ee184e",
+      "title": "Tissue · Part 2",
+      "chapter": "Biology / Tissue",
+      "videos": [
+        {
+          "i": "6a5f6acfe8d21ba0f29aa6fe",
+          "q": "Tissue Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6adfe8d21ba0f29aa700",
+          "q": "Home Biology Tissue Nirman 2026 Part 2 24-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d164d684472cf80ac496",
+      "title": "Tissue · Part 3",
+      "chapter": "Biology / Tissue",
+      "videos": [
+        {
+          "i": "6a5f6aeae8d21ba0f29aa702",
+          "q": "Tissue Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6af5e8d21ba0f29aa704",
+          "q": "Home Biology Tissue Nirman 2026 Part 3 25-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-ba654311cbc4299ba64b",
+      "title": "Tissue · Part 4",
+      "chapter": "Biology / Tissue",
+      "videos": [
+        {
+          "i": "6a5f6b02e8d21ba0f29aa706",
+          "q": "Tissue Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b0be8d21ba0f29aa708",
+          "q": "Home Biology Tissue Nirman 2026 Part 4 26-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1571c86e41907b87d19c",
+      "title": "Tissue · Part 5",
+      "chapter": "Biology / Tissue",
+      "videos": [
+        {
+          "i": "6a5f6b19e8d21ba0f29aa70a",
+          "q": "Tissue Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b28e8d21ba0f29aa70c",
+          "q": "Home Biology Tissue Nirman 2026 Part 5 27-02-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8c64f8ed9817c57b8a0d",
+      "title": "Improvement in Food Resources · Part 1",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6b32e8d21ba0f29aa70e",
+          "q": "Improvement in Food Resources part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b3ce8d21ba0f29aa710",
+          "q": "Home Biology Improvement In food resorces Part-1 02-03-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9eb8f311c6cc805aeb05",
+      "title": "Improvement in Food Resources · Part 2",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6b4ae8d21ba0f29aa712",
+          "q": "Improvements in Food Resources Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b58e8d21ba0f29aa714",
+          "q": "Home Biology Improvement In food resorces part 2 04-03-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-60ab0cf9eaa9cd9e3af3",
+      "title": "Improvement in Food Resources · Part 3",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6b66e8d21ba0f29aa716",
+          "q": "Improvements in Food Resources Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b70e8d21ba0f29aa718",
+          "q": "Home Biology Improvement In food resorces nirman part 03"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8c0ec0d6d8695ac9bd32",
+      "title": "Improvement in Food Resources · Part 4",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6b7be8d21ba0f29aa71a",
+          "q": "Improvements in Food Resources Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6b89e8d21ba0f29aa71c",
+          "q": "Home Biology Improvement In food resorces part 4 05-03-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-340b323b50f8cf8929f4",
+      "title": "Improvement in Food Resources · Part 5",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6b94e8d21ba0f29aa71e",
+          "q": "Improvements in Food Resources Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ba0e8d21ba0f29aa720",
+          "q": "Home Biology Improvement In food resorces nirman part 05"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d1db167e232014a68d16",
+      "title": "Improvement in Food Resources · Part 6",
+      "chapter": "Biology / Improvement in Food Resources",
+      "videos": [
+        {
+          "i": "6a5f6bb1e8d21ba0f29aa722",
+          "q": "Improvements in Food Resources Part-06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6bbde8d21ba0f29aa724",
+          "q": "Home Biology Improvement In food resorces nirman part 06"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b9922c7ce4b54c62d80e",
+      "title": "Reproduction in Organisms · Part 1",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6bc8e8d21ba0f29aa726",
+          "q": "Reproduction in organisms Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6bd4e8d21ba0f29aa728",
+          "q": "Home Biology Reproduction in organism PART-1 09-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e8c8686fa3e756f42b60",
+      "title": "Reproduction in Organisms · Part 2",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6be1e8d21ba0f29aa72a",
+          "q": "Reproduction in organisms Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6bece8d21ba0f29aa72c",
+          "q": "Home Biology Reproduction in organism Nirman 2026 Part 02"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-58b2a8dd29df64af117e",
+      "title": "Reproduction in Organisms · Part 3",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6bfae8d21ba0f29aa72e",
+          "q": "Reproduction in organisms Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c04e8d21ba0f29aa730",
+          "q": "Home Biology Reproduction in organism Part 3 13-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-af94862fc63cd6604a7c",
+      "title": "Reproduction in Organisms · Part 4",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6c0fe8d21ba0f29aa732",
+          "q": "Reproduction in organisms Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c1be8d21ba0f29aa734",
+          "q": "Home Biology Reproduction in organism Nirman 2026 Part 04"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-bd1a52c74b8c7feafcfb",
+      "title": "Reproduction in Organisms · Part 5",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6c28e8d21ba0f29aa736",
+          "q": "Reproduction in organisms Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c32e8d21ba0f29aa738",
+          "q": "Home Biology Reproduction in organism Nirman Part 05"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b87aeac5d3a1f4d20006",
+      "title": "Reproduction in Organisms · Part 6",
+      "chapter": "Biology / Reproduction in Organisms",
+      "videos": [
+        {
+          "i": "6a5f6c3be8d21ba0f29aa73a",
+          "q": "Reproduction in organisms Part-06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c45e8d21ba0f29aa73c",
+          "q": "Home Biology Reproduction in organism Nirman 2026 Part 06"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1a2ae240eb7833ccdbec",
+      "title": "Heredity · Part 1",
+      "chapter": "Biology / Heredity",
+      "videos": [
+        {
+          "i": "6a5f6c54e8d21ba0f29aa73e",
+          "q": "Heredity Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c62e8d21ba0f29aa740",
+          "q": "Home Biology Heredity Nirman 2026 Part-1 18-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-756193aa65ac829940d5",
+      "title": "Heredity · Part 2",
+      "chapter": "Biology / Heredity",
+      "videos": [
+        {
+          "i": "6a5f6c6de8d21ba0f29aa742",
+          "q": "Heredity Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c7ae8d21ba0f29aa744",
+          "q": "Home Biology Heredity Nirman 2026 Part 2 19-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0c0209a3aeef7e6b4570",
+      "title": "Heredity · Part 3",
+      "chapter": "Biology / Heredity",
+      "videos": [
+        {
+          "i": "6a5f6c86e8d21ba0f29aa746",
+          "q": "Heredity Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6c92e8d21ba0f29aa748",
+          "q": "Home Biology Heredity Nirman 2026 Part 3 20-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-530921a3d4efe47c7d6b",
+      "title": "Botany · Part 1",
+      "chapter": "Biology / Botany",
+      "videos": [
+        {
+          "i": "6a5f6c9ce8d21ba0f29aa74a",
+          "q": "Botany Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ca6e8d21ba0f29aa74c",
+          "q": "Home Biology Botany Part-1 23-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e9604ad7fa4d0f020320",
+      "title": "Botany · Part 2",
+      "chapter": "Biology / Botany",
+      "videos": [
+        {
+          "i": "6a5f6cb2e8d21ba0f29aa74e",
+          "q": "Botany Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6cbde8d21ba0f29aa750",
+          "q": "Home Biology Botany Part 2 Nirman 2026 24-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3553efa1fae3a36c7c23",
+      "title": "Botany · Part 3",
+      "chapter": "Biology / Botany",
+      "videos": [
+        {
+          "i": "6a5f6cc7e8d21ba0f29aa752",
+          "q": "Botany Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6cd3e8d21ba0f29aa754",
+          "q": "Home Biology Botany Part 3 Nirman 2026 25-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0c78975b9f4b4054d7e2",
+      "title": "Biology Test · Test 1",
+      "chapter": "Biology / Biology Test",
+      "videos": [
+        {
+          "i": "6a5f6cdde8d21ba0f29aa756",
+          "q": "Biology Live Test -01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ce8e8d21ba0f29aa758",
+          "q": "Home Biology Biology Test-1 26-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1f405fee0813875c7d12",
+      "title": "Biology Test · Test 2",
+      "chapter": "Biology / Biology Test",
+      "videos": [
+        {
+          "i": "6a5f6cf3e8d21ba0f29aa75a",
+          "q": "Biology Live Test -02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6cfce8d21ba0f29aa75c",
+          "q": "Home Biology Biology Test-2 27-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3f6980091d9640b6e869",
+      "title": "Classification of Organism · Part 1",
+      "chapter": "Biology / Classification of Organism",
+      "videos": [
+        {
+          "i": "6a5f6d07e8d21ba0f29aa75e",
+          "q": "OF ORGANISM PART-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6d11e8d21ba0f29aa760",
+          "q": "Home Biology CLASSIFICATION OF ORGANISM 2022-12-20 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-65b1964d5a08a7ca6b80",
+      "title": "Classification of Organism · Part 2",
+      "chapter": "Biology / Classification of Organism",
+      "videos": [
+        {
+          "i": "6a5f6d1ce8d21ba0f29aa762",
+          "q": "CLASSIFICATION OF ORGANISM PART-02"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "sync-1e3fe35b8004bcec6139",
+      "title": "Classification of Organism · Part 3",
+      "chapter": "Biology / Classification of Organism",
+      "videos": [
+        {
+          "i": "6a5f6d33e8d21ba0f29aa766",
+          "q": "CLASSIFICATION OF ORGANISM PART-03"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "sync-6c71bf02229b7375adc5",
+      "title": "Plant Kingdom · Part 1",
+      "chapter": "Biology / Plant Kingdom",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6a5f6d29e8d21ba0f29aa764",
+          "q": "Home Biology PLANT KINGDOM 2022-08-13 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-2fdcd4588dbf688ce06e",
+      "title": "Animal Kingdom · Part 1",
+      "chapter": "Biology / Animal Kingdom",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6a5f6d3ee8d21ba0f29aa768",
+          "q": "Home Biology ANIMAL KINGDOM 2022-08-13 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-bbca7bed6607b0b2f2fc",
+      "title": "Syllabus · Part 1",
+      "chapter": "Biology / Syllabus",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6a5f6d56e8d21ba0f29aa76c",
+          "q": "Home science syllabus UNIT PDF 05-01-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-5a3e4bcaea2c66842ccd",
+      "title": "Unit & Measurement · Part 1",
+      "chapter": "Physics / Unit & Measurement",
+      "videos": [
+        {
+          "i": "6a5f6d6ae8d21ba0f29aa770",
+          "q": "Unit & Measurement Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6d74e8d21ba0f29aa773",
+          "q": "Home Physics Unit Measurement-Part-1 31-03-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b90e2e2356557b1ced66",
+      "title": "Unit & Measurement · Part 2",
+      "chapter": "Physics / Unit & Measurement",
+      "videos": [
+        {
+          "i": "6a5f6d7fe8d21ba0f29aa775",
+          "q": "Units and measurement Class-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6d8be8d21ba0f29aa777",
+          "q": "Home Physics Unit Measurement-Nirman Batch 2026 Part 02"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e9ae0b0ac72f9d33a121",
+      "title": "Unit & Measurement · Part 3",
+      "chapter": "Physics / Unit & Measurement",
+      "videos": [
+        {
+          "i": "6a5f6d9ce8d21ba0f29aa779",
+          "q": "Units and measurement Class-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6da8e8d21ba0f29aa77b",
+          "q": "Home Physics Unit MeasurementNirman Batch 2026 Part 03"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-041d30bd9279498a13df",
+      "title": "Motion · Part 1",
+      "chapter": "Physics / Motion",
+      "videos": [
+        {
+          "i": "6a5f6db3e8d21ba0f29aa77d",
+          "q": "Motion Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6dbde8d21ba0f29aa77f",
+          "q": "Home Physics Motion Part-1 06-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f7057f1e961eb1ffe2ab",
+      "title": "Motion · Part 2",
+      "chapter": "Physics / Motion",
+      "videos": [
+        {
+          "i": "6a5f6dcae8d21ba0f29aa781",
+          "q": "Motion Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6dd6e8d21ba0f29aa783",
+          "q": "Home Physics Motion Nirman Batch 2026 Part 2 07-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-724b165b3ed8ac85fc58",
+      "title": "Motion · Part 3",
+      "chapter": "Physics / Motion",
+      "videos": [
+        {
+          "i": "6a5f6de1e8d21ba0f29aa785",
+          "q": "Motion Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6dede8d21ba0f29aa787",
+          "q": "Home Physics Motion Nirman Batch 2026 Part 3 08-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-86fb5c9abbd4b74e4e76",
+      "title": "Motion · Part 4",
+      "chapter": "Physics / Motion",
+      "videos": [
+        {
+          "i": "6a5f6dfde8d21ba0f29aa789",
+          "q": "Motion Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e07e8d21ba0f29aa78b",
+          "q": "Home Physics Motion Part 4 09-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b4c6ff44ab84550f6586",
+      "title": "Motion · Part 5",
+      "chapter": "Physics / Motion",
+      "videos": [
+        {
+          "i": "6a5f6e13e8d21ba0f29aa78d",
+          "q": "Motion Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e1fe8d21ba0f29aa78f",
+          "q": "Home Physics Motion Nirman Batch 2026 Part 5 10-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c9ea77511a10a381207d",
+      "title": "Force & Laws of Motion · Part 1",
+      "chapter": "Physics / Force & Laws of Motion",
+      "videos": [
+        {
+          "i": "6a5f6e2ae8d21ba0f29aa791",
+          "q": "Force & Laws of Motion Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e35e8d21ba0f29aa793",
+          "q": "Home Physics Force and Laws of Motion Part-1 13-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4d33792eadfd9ed34808",
+      "title": "Force & Laws of Motion · Part 2",
+      "chapter": "Physics / Force & Laws of Motion",
+      "videos": [
+        {
+          "i": "6a5f6e40e8d21ba0f29aa795",
+          "q": "Force & Laws of Motion Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e5ae8d21ba0f29aa799",
+          "q": "Home Physics Force and Laws of Motion Part 2 14-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-419e780072bb37530add",
+      "title": "Force & Laws of Motion · Part 3",
+      "chapter": "Physics / Force & Laws of Motion",
+      "videos": [
+        {
+          "i": "6a5f6e4ee8d21ba0f29aa797",
+          "q": "Force & Laws of Motion Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e66e8d21ba0f29aa79b",
+          "q": "Home Physics Force and Laws of Motion Part 3 15-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d925a117a5cb49f16688",
+      "title": "Gravitation · Part 1",
+      "chapter": "Physics / Gravitation",
+      "videos": [
+        {
+          "i": "6a5f6e71e8d21ba0f29aa79d",
+          "q": "Gravitation Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e7ae8d21ba0f29aa79f",
+          "q": "Home Physics Gravitation Nirman Batch 2026 16-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f2f19565f7f07f94baa5",
+      "title": "Gravitation · Part 2",
+      "chapter": "Physics / Gravitation",
+      "videos": [
+        {
+          "i": "6a5f6e86e8d21ba0f29aa7a1",
+          "q": "Gravitation Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6e94e8d21ba0f29aa7a3",
+          "q": "Home Physics Gravitation Part 2 17-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c289ac438b8d44e03c82",
+      "title": "Gravitation · Part 3",
+      "chapter": "Physics / Gravitation",
+      "videos": [
+        {
+          "i": "6a5f6e9fe8d21ba0f29aa7a5",
+          "q": "Gravitation Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6eaae8d21ba0f29aa7a7",
+          "q": "Home Physics Gravitation Part 3 20-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-7337155d3cae5461dc79",
+      "title": "Gravitation · Part 4",
+      "chapter": "Physics / Gravitation",
+      "videos": [
+        {
+          "i": "6a5f6eb5e8d21ba0f29aa7a9",
+          "q": "Gravitation Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ebfe8d21ba0f29aa7ab",
+          "q": "Home Physics Gravitation Part 4 21-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b4a99c545f4e9a260724",
+      "title": "Gravitation · Part 5",
+      "chapter": "Physics / Gravitation",
+      "videos": [
+        {
+          "i": "6a5f6ecae8d21ba0f29aa7ad",
+          "q": "Gravitation Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ed6e8d21ba0f29aa7af",
+          "q": "Home Physics Gravitation Part 5 Nirman Batch 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-515a6c99fe4e3778ee89",
+      "title": "Work Energy Power · Part 1",
+      "chapter": "Physics / Work Energy Power",
+      "videos": [
+        {
+          "i": "6a5f6ee0e8d21ba0f29aa7b1",
+          "q": "Work, Energy, and Power Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6eede8d21ba0f29aa7b3",
+          "q": "Home Physics Work Energy Power Part-1 29-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-fb0bfe1272563a981357",
+      "title": "Work Energy Power · Part 2",
+      "chapter": "Physics / Work Energy Power",
+      "videos": [
+        {
+          "i": "6a5f6ef7e8d21ba0f29aa7b5",
+          "q": "Work, Energy, and Power Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f02e8d21ba0f29aa7b7",
+          "q": "Home Physics Work Energy Power Part 2 Nirman Batch 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-7c0a13b4e42dca662dd2",
+      "title": "Work Energy Power · Part 3",
+      "chapter": "Physics / Work Energy Power",
+      "videos": [
+        {
+          "i": "6a5f6f0ee8d21ba0f29aa7b9",
+          "q": "Work,Energy & Power part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f19e8d21ba0f29aa7bb",
+          "q": "Home Physics Work Energy Power Part 3 Nirman Batch 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9d13b29fdd82dc3f3755",
+      "title": "Work Energy Power · Part 4",
+      "chapter": "Physics / Work Energy Power",
+      "videos": [
+        {
+          "i": "6a5f6f26e8d21ba0f29aa7bd",
+          "q": "Work, Energy, and Power Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f33e8d21ba0f29aa7bf",
+          "q": "Home Physics Work Energy Power Part 4 28-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-fc147eaa027ce273e6b5",
+      "title": "Reflection of Light · Part 1",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6f3ee8d21ba0f29aa7c1",
+          "q": "Reflection of Light Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f48e8d21ba0f29aa7c3",
+          "q": "Home Physics Reflection of Light Nirman 2026 29-04-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d22642c0c3ec9938d301",
+      "title": "Reflection of Light · Part 2",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6f53e8d21ba0f29aa7c5",
+          "q": "Reflection of Light Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f60e8d21ba0f29aa7c7",
+          "q": "Home Physics Reflection of Light Nirman Part 2 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-5f14f9f3c0cc4ab34072",
+      "title": "Reflection of Light · Part 3",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6f6ae8d21ba0f29aa7c9",
+          "q": "Reflection of Light Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f77e8d21ba0f29aa7cb",
+          "q": "Home Physics Reflection of Light Nirman Part 3-1 01-05-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1b8c91a9bbd677dd267a",
+      "title": "Reflection of Light · Part 4",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6f81e8d21ba0f29aa7cd",
+          "q": "Reflection of Light Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6f91e8d21ba0f29aa7cf",
+          "q": "Home Physics Reflection of Light Nirman Part 4 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1d01d49165f68933c235",
+      "title": "Reflection of Light · Part 5",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6f9ee8d21ba0f29aa7d1",
+          "q": "Reflection of Light Part-05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6fabe8d21ba0f29aa7d3",
+          "q": "Home Physics Reflection of Light Nirman Part 5 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-449ca66ece551a233292",
+      "title": "Reflection of Light · Part 6",
+      "chapter": "Physics / Reflection of Light",
+      "videos": [
+        {
+          "i": "6a5f6fb6e8d21ba0f29aa7d5",
+          "q": "Reflection of Light Part-06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6fbfe8d21ba0f29aa7d7",
+          "q": "Home Physics Reflection of Light Nirman Part 6 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8d6c243d43e4a70de81c",
+      "title": "Refraction of Light · Part 1",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f6fcbe8d21ba0f29aa7d9",
+          "q": "Refraction of Light Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6fd6e8d21ba0f29aa7db",
+          "q": "Home Physics REFRACTION of light Nirman Part-1 07-05-2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-fa576139b34dbfb42934",
+      "title": "Refraction of Light · Part 2",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f6fe1e8d21ba0f29aa7dd",
+          "q": "Refraction of Light Part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f6ff6e8d21ba0f29aa7e1",
+          "q": "Home Physics REFRACTION of light Nirman 2026 Part 02"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-482497dbf13fa1bbffdc",
+      "title": "Refraction of Light · Part 3",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f6fede8d21ba0f29aa7df",
+          "q": "Refraction of Light Part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7001e8d21ba0f29aa7e3",
+          "q": "Home Physics REFRACTION of light Nirman 2026 Part 03"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-202650cbf49994b66d82",
+      "title": "Refraction of Light · Part 4",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f700ee8d21ba0f29aa7e5",
+          "q": "Refraction of Light Part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7019e8d21ba0f29aa7e7",
+          "q": "Home Physics REFRACTION of light Nirman 2026 Part 04"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9b910c72b47e256d9a2e",
+      "title": "Refraction of Light · Part 5",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f7023e8d21ba0f29aa7e9",
+          "q": "Home Physics Refraction of Light Part-5 14-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f702de8d21ba0f29aa7eb",
+          "q": "Home Physics REFRACTION of light Nirman 2026 Part 05"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-8932a6df11b57d674bba",
+      "title": "Refraction of Light · Part 6",
+      "chapter": "Physics / Refraction of Light",
+      "videos": [
+        {
+          "i": "6a5f7039e8d21ba0f29aa7ed",
+          "q": "Home Physics Refraction of Light Part-6 15-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7046e8d21ba0f29aa7ef",
+          "q": "Home Physics REFRACTION of light Nirman 2026 Part 06"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-232e80eeb2c0efe38af2",
+      "title": "Human Eye · Part 1",
+      "chapter": "Physics / Human Eye",
+      "videos": [
+        {
+          "i": "6a5f7054e8d21ba0f29aa7f1",
+          "q": "Home Physics Human Eye 18-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7062e8d21ba0f29aa7f3",
+          "q": "Home Physics Human eye Part-1 18-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-427fcf3c738fe377a0d2",
+      "title": "Human Eye · Part 2",
+      "chapter": "Physics / Human Eye",
+      "videos": [
+        {
+          "i": "6a5f7073e8d21ba0f29aa7f5",
+          "q": "Home Physics Human Eye Part-2 20-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f707ee8d21ba0f29aa7f7",
+          "q": "Home Physics Human eye Part 2 Nirman 2026 20-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-24b365da7a18e7b49b4d",
+      "title": "Prism · Part 1",
+      "chapter": "Physics / Prism",
+      "videos": [
+        {
+          "i": "6a5f7089e8d21ba0f29aa7f9",
+          "q": "Home Physics Prism 21-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f709ee8d21ba0f29aa7fd",
+          "q": "Home Physics Prism Nirman 2026 21-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4122dc526c58c9a5ecc0",
+      "title": "Prism · Part 2",
+      "chapter": "Physics / Prism",
+      "videos": [
+        {
+          "i": "6a5f7094e8d21ba0f29aa7fb",
+          "q": "Home Physics Prism Part-2 22-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f70a8e8d21ba0f29aa7ff",
+          "q": "Home Physics Prism Part 2 Nirman 2026 22-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4dc4ee4f7bf2af551922",
+      "title": "Sound · Part 1",
+      "chapter": "Physics / Sound",
+      "videos": [
+        {
+          "i": "6a5f70b3e8d21ba0f29aa801",
+          "q": "Home Physics Sound Part-1 25-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f70cce8d21ba0f29aa805",
+          "q": "Home Physics Sound Part-1 25-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-73c894fb6bbc9f4042b5",
+      "title": "Sound · Part 2",
+      "chapter": "Physics / Sound",
+      "videos": [
+        {
+          "i": "6a5f70bfe8d21ba0f29aa803",
+          "q": "Home Physics Sound Part-2 26-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f70d8e8d21ba0f29aa807",
+          "q": "Home Physics Sound Part 2 Nirman 2026 26-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4eee74db97c1ffcdf901",
+      "title": "Sound · Part 3",
+      "chapter": "Physics / Sound",
+      "videos": [
+        {
+          "i": "6a5f70e3e8d21ba0f29aa809",
+          "q": "Home Physics Sound Part-3 27-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f70eee8d21ba0f29aa80b",
+          "q": "Home Physics Sound Part 3 Nirman 2026 27-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f0886c654ba730ca0fd8",
+      "title": "Sound · Part 4",
+      "chapter": "Physics / Sound",
+      "videos": [
+        {
+          "i": "6a5f70fae8d21ba0f29aa80d",
+          "q": "Home Physics Sound Part-4 28-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7115e8d21ba0f29aa811",
+          "q": "Home Physics Sound Part 4 Nirman 2026 28-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-876741ef947fa951feb6",
+      "title": "Sound · Part 5",
+      "chapter": "Physics / Sound",
+      "videos": [
+        {
+          "i": "6a5f7109e8d21ba0f29aa80f",
+          "q": "Home Physics Sound Part-5 29-05-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7123e8d21ba0f29aa813",
+          "q": "Home Physics Sound Part 5 Nirman 2026 29-05-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-2a10b035ed76b205f093",
+      "title": "Electricity · Part 1",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f712ee8d21ba0f29aa815",
+          "q": "Home Physics Electricity Part-1 02-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7139e8d21ba0f29aa817",
+          "q": "Home Physics Electricity nirman 2026 02-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0d4c774d0dd8480177d8",
+      "title": "Electricity · Part 2",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f7145e8d21ba0f29aa819",
+          "q": "Home Physics Electricity Part-2 03-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7154e8d21ba0f29aa81b",
+          "q": "Home Physics Electricity Part 2 nirman 2026 03-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d2b290dacac1af42234d",
+      "title": "Electricity · Part 3",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f715fe8d21ba0f29aa81d",
+          "q": "Home Physics Electricity Part-3 04-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f716de8d21ba0f29aa81f",
+          "q": "Home Physics Electricity Part 3 nirman 2026 04-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c0a10083892522cca1c8",
+      "title": "Electricity · Part 4",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f717ae8d21ba0f29aa821",
+          "q": "Home Physics Electricity Part-4 05-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7184e8d21ba0f29aa823",
+          "q": "Home Physics Electricity Part 4 nirman 2026 05-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-92c34e41f3e6266aabd6",
+      "title": "Electricity · Part 5",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f718ee8d21ba0f29aa825",
+          "q": "Home Physics Electricity Part-5 08-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f719ae8d21ba0f29aa827",
+          "q": "Home Physics Electricity Part 5 nirman 2026 08-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-917b1b2db99393007f26",
+      "title": "Electricity · Part 6",
+      "chapter": "Physics / Electricity",
+      "videos": [
+        {
+          "i": "6a5f71a6e8d21ba0f29aa829",
+          "q": "Home Physics Electricity Part-6 09-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f71b4e8d21ba0f29aa82b",
+          "q": "Home Physics Electricity Part 6 nirman 2026 09-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-73e9724df8c4c095ea37",
+      "title": "Magnetic Effect of Electric Current · Part 1",
+      "chapter": "Physics / Magnetic Effect of Electric Current",
+      "videos": [
+        {
+          "i": "6a5f71c0e8d21ba0f29aa82d",
+          "q": "Home Physics Magnetic Effect of Electric Current Part-01"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f71cae8d21ba0f29aa82f",
+          "q": "Home Physics Magnetic effect of current nirman 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3fd809ec0475736282cd",
+      "title": "Magnetic Effect of Electric Current · Part 2",
+      "chapter": "Physics / Magnetic Effect of Electric Current",
+      "videos": [
+        {
+          "i": "6a5f71d6e8d21ba0f29aa831",
+          "q": "Home Physics Magnetic Effect of Electric Current part-02"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f71e2e8d21ba0f29aa833",
+          "q": "Home Physics Magnetic effect of current nirman 2026 Part 02"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-3e91aaf9a787dae32004",
+      "title": "Magnetic Effect of Electric Current · Part 3",
+      "chapter": "Physics / Magnetic Effect of Electric Current",
+      "videos": [
+        {
+          "i": "6a5f71ece8d21ba0f29aa835",
+          "q": "Home Physics Magnetic Effect of Electric Current part-03"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f71f8e8d21ba0f29aa837",
+          "q": "Home Physics Magnetic effect of current nirman 2026 Part 03"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-2ab13a10275738303641",
+      "title": "Magnetic Effect of Electric Current · Part 4",
+      "chapter": "Physics / Magnetic Effect of Electric Current",
+      "videos": [
+        {
+          "i": "6a5f7206e8d21ba0f29aa839",
+          "q": "Home Physics Magnetic Effect of Electric Current part-04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7211e8d21ba0f29aa83b",
+          "q": "Home Physics Magnetic effect of current nirman 2026 Part 04"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b3ef4bd819a112fc6421",
+      "title": "Earth · Part 1",
+      "chapter": "Physics / Earth",
+      "videos": [
+        {
+          "i": "6a9684efec7a0543ebea6d85",
+          "q": "Home Physics Earth Part-1"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9684f9ec7a0543ebea6d87",
+          "q": "Home Physics Earth Part-1 Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c1d42b4fc3a4e220a917",
+      "title": "Earth · Part 2",
+      "chapter": "Physics / Earth",
+      "videos": [
+        {
+          "i": "6a968506ec7a0543ebea6d89",
+          "q": "Home Physics Earth Part-2 07-08-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a968510ec7a0543ebea6d8b",
+          "q": "Home Physics Earth Part-2 Nirman 2026 07-08-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0d10ed133bc77f65153c",
+      "title": "Earth · Part 3",
+      "chapter": "Physics / Earth",
+      "videos": [
+        {
+          "i": "6a96851eec7a0543ebea6d8d",
+          "q": "Earth Earth Part 3"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a968529ec7a0543ebea6d8f",
+          "q": "Earth Earth Part 3"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-07312df992675dd01627",
+      "title": "Matter · Part 1",
+      "chapter": "Chemistry / Matter",
+      "videos": [
+        {
+          "i": "6a5f7226e8d21ba0f29aa83f",
+          "q": "Home Chemistry Matter Part-1 29-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7235e8d21ba0f29aa841",
+          "q": "Home Chemistry Matter Part-1 29-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-5b92dc8c68ed0172e9a4",
+      "title": "Matter · Part 2",
+      "chapter": "Chemistry / Matter",
+      "videos": [
+        {
+          "i": "6a5f7245e8d21ba0f29aa843",
+          "q": "Home Chemistry Matter Part-2 30-06-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7250e8d21ba0f29aa845",
+          "q": "Home Chemistry Matter Part 2 Nirman 2026 30-06-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-1b2a93990e880d2e3cc3",
+      "title": "Matter · Part 3",
+      "chapter": "Chemistry / Matter",
+      "videos": [
+        {
+          "i": "6a5f725be8d21ba0f29aa847",
+          "q": "Home Chemistry Matter Part-3 01-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7268e8d21ba0f29aa849",
+          "q": "Home Chemistry Matter Part 3 Nirman 2026 01-07-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-462fc9cbe40237d27987",
+      "title": "Matter · Part 4",
+      "chapter": "Chemistry / Matter",
+      "videos": [
+        {
+          "i": "6a5f7277e8d21ba0f29aa84b",
+          "q": "Home Chemistry Matter Part-4 02-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f7281e8d21ba0f29aa84d",
+          "q": "Home Chemistry Matter Part 4 Nirman 2026 02-07-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-761be0531cf4f54705d2",
+      "title": "Classification of Matter · Part 1",
+      "chapter": "Chemistry / Classification of Matter",
+      "videos": [
+        {
+          "i": "6a5f7290e8d21ba0f29aa84f",
+          "q": "Home Chemistry Classification of Matter Part-1 03-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f729ae8d21ba0f29aa851",
+          "q": "Home Chemistry CLassification of Matter Nirman 2026"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-68755985996af8cc06f3",
+      "title": "Classification of Matter · Part 2",
+      "chapter": "Chemistry / Classification of Matter",
+      "videos": [
+        {
+          "i": "6a5f72a5e8d21ba0f29aa853",
+          "q": "Home Chemistry Classification of Matter part-2 06-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f72b2e8d21ba0f29aa855",
+          "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 02"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-d6df984a35700122c935",
+      "title": "Classification of Matter · Part 3",
+      "chapter": "Chemistry / Classification of Matter",
+      "videos": [
+        {
+          "i": "6a5f72bfe8d21ba0f29aa857",
+          "q": "Home Chemistry Classification of Matter Part-3 07-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f72cbe8d21ba0f29aa859",
+          "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 03"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-b998e16aeff803186107",
+      "title": "Classification of Matter · Part 4",
+      "chapter": "Chemistry / Classification of Matter",
+      "videos": [
+        {
+          "i": "6a5f72d6e8d21ba0f29aa85b",
+          "q": "Home Chemistry Classification of Matter Part-4 09-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f72e1e8d21ba0f29aa85d",
+          "q": "Home Chemistry CLassification of Matter Nirman 2026 Part 04"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-5d99805f9c2bb6a15fcb",
+      "title": "Atom & Molecule · Part 1",
+      "chapter": "Chemistry / Atom & Molecule",
+      "videos": [
+        {
+          "i": "6a5f72ede8d21ba0f29aa85f",
+          "q": "Home Chemistry Atom Molecule Part-1 10-07-2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a5f72fbe8d21ba0f29aa861",
+          "q": "Home Chemistry Atom Molecule Nirman 2026 10-07-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-5cd6c3c6ce7c9d58785e",
+      "title": "Atom & Molecule · Part 2",
+      "chapter": "Chemistry / Atom & Molecule",
+      "videos": [
+        {
+          "i": "6a7ec38ce825913d38fe98c7",
+          "q": "Chemistry Atom & Molecule Atom & Molecule Part 2 13 07 2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec396e825913d38fe98c9",
+          "q": "Chemistry Atom & Molecule Atom & Molecule Part 2 Nirman 2026 13 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-da9adb27efbdf80dffea",
+      "title": "Acids Bases and Salts · Part 1",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a7ec480e825913d38fe98f3",
+          "q": "Chemistry Acids Bases and Salts Acids Bases and Salts Part 1 30"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec48ce825913d38fe98f5",
+          "q": "Chemistry Acids Bases and Salts Acids bases & Salt Part 1 30 07 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-08254623d83ce481aab1",
+      "title": "Acids Bases and Salts · Part 2",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a7ec497e825913d38fe98f7",
+          "q": "Chemistry Acids Bases and Salts Acids Bases and Salts Part 2 31"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec4a3e825913d38fe98f9",
+          "q": "Chemistry Acids Bases and Salts Acids bases & Salt Part 2 Nirman PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-06f92cd4fcfea6e00361",
+      "title": "Acids Bases and Salts · Part 3",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a7ec4ace825913d38fe98fb",
+          "q": "Chemistry Acids Bases and Salts Acids Bases and Salts Part 3 04"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec4b4e825913d38fe98fd",
+          "q": "Chemistry Acids Bases and Salts Acids bases & Salt Part 3 Nirman PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-f18f5d328b5a292820de",
+      "title": "Acids Bases and Salts · Part 4",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a7ec4c0e825913d38fe98ff",
+          "q": "Chemistry Acids Bases and Salts Acids Bases and Salts Part 4 05"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec4cbe825913d38fe9901",
+          "q": "Chemistry Acids Bases and Salts Acids bases & Salt Part 4 Nirman PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-0a4c4d32bc28fce8c0c4",
+      "title": "Acids Bases and Salts · Part 5",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a7ec4d7e825913d38fe9903",
+          "q": "Chemistry Acids Bases and Salts Acids Bases and Salts Part 5 06"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a7ec4e2e825913d38fe9905",
+          "q": "Chemistry Acids Bases and Salts Acids bases & Salt Part 5 Nirman PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-30b56016b20085bc0413",
+      "title": "Acids Bases and Salts · Part 6",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a96838cec7a0543ebea6d5c",
+          "q": "Home Chemistry Acids, Bases and Salts Part-6 Nirman 2026"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a968397ec7a0543ebea6d5e",
+          "q": "Home Chemistry Acids, Bases and Salts Part-6 Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-c5f655dfdfdb4170bd74",
+      "title": "Acids Bases and Salts · Part 7",
+      "chapter": "Chemistry / Acids Bases and Salts",
+      "videos": [
+        {
+          "i": "6a968398ec7a0543ebea6d60",
+          "q": "Home Chemistry Acids, Bases and Salts Part-7"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "sync-170d92fa9fc79c3e2370",
+      "title": "Metal and Non-Metal · Part 1",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [
+        {
+          "i": "6a9683abec7a0543ebea6d65",
+          "q": "Metal and Non-Metal · Part 1 (source label corrected)"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9683b6ec7a0543ebea6d68",
+          "q": "Metal and Non-Metal · Part 1 (source label corrected)"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-2c9fb85b79da57dd2adf",
+      "title": "Metal and Non-Metal · Part 2",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [
+        {
+          "i": "6a9683c2ec7a0543ebea6d6b",
+          "q": "Metal and Non-Metal · Part 2 (source label corrected)"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9683ceec7a0543ebea6d6e",
+          "q": "Metal and Non-Metal · Part 2 (source label corrected)"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-41a591f47ad41f5b3ce2",
+      "title": "Metal and Non-Metal · Part 3",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [],
+      "pdfs": [
+        {
+          "i": "6a9683e3ec7a0543ebea6d73",
+          "q": "Metal and Non-Metal · Part 3 (source label corrected)"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-9af5e9e18d0578535bcc",
+      "title": "Metal and Non-Metal · Part 4",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [
+        {
+          "i": "6a9683f6ec7a0543ebea6d76",
+          "q": "Home Chemistry Metal and Non-Metal Part-4 18-08-2026"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    },
+    {
+      "id": "sync-aff57487c87a3a3d089c",
+      "title": "Metal and Non-Metal · Part 5",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [
+        {
+          "i": "6a9684d0ec7a0543ebea6d82",
+          "q": "Source repeats the same video for Parts 5 and 6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9684c6ec7a0543ebea6d7f",
+          "q": "Home Chemistry Metal and Non-Metal Part-5 Nirman 2026 19-08-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-4bf7704b532a082b4ece",
+      "title": "Metal and Non-Metal · Part 6",
+      "chapter": "Chemistry / Metal and Non-Metal",
+      "videos": [
+        {
+          "i": "6a9684d0ec7a0543ebea6d82",
+          "q": "Source repeats the same video for Parts 5 and 6"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9984361beb270ddec0d865",
+          "q": "Home Chemistry Metal and Non-Metal Part-6 Nirman 2026 20-08-2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-e63cab67d8e2a6ca2c7a",
+      "title": "Carbon and its Compounds · Part 1",
+      "chapter": "Chemistry / Carbon and its Compounds",
+      "videos": [
+        {
+          "i": "6a9984421beb270ddec0d867",
+          "q": "Chemistry Carbon and its Compounds Part-1"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a99844b1beb270ddec0d869",
+          "q": "Chemistry Carbon and its Compounds Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-059ad13863ee6bcce9dc",
+      "title": "Carbon and its Compounds · Part 2",
+      "chapter": "Chemistry / Carbon and its Compounds",
+      "videos": [
+        {
+          "i": "6a9984591beb270ddec0d86b",
+          "q": "Chemistry Carbon and its Compounds Part-2"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9984671beb270ddec0d86d",
+          "q": "Chemistry Carbon and its Compounds Part-2 Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-071f881336264a5f885d",
+      "title": "Carbon and its Compounds · Part 3",
+      "chapter": "Chemistry / Carbon and its Compounds",
+      "videos": [
+        {
+          "i": "6a9984741beb270ddec0d86f",
+          "q": "Chemistry Carbon and its Compounds Part-3"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9984821beb270ddec0d871",
+          "q": "Chemistry Carbon and its Compounds Part-3 Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-983210d6bc7fc24d831d",
+      "title": "Carbon and its Compounds · Part 4",
+      "chapter": "Chemistry / Carbon and its Compounds",
+      "videos": [
+        {
+          "i": "6a9984931beb270ddec0d873",
+          "q": "Chemistry Carbon and its Compounds Part-4"
+        }
+      ],
+      "pdfs": [
+        {
+          "i": "6a9984a01beb270ddec0d875",
+          "q": "Chemistry Carbon and its Compounds Part-4 Nirman 2026 PDF"
+        }
+      ],
+      "tests": []
+    },
+    {
+      "id": "sync-63f5c4a69f3e34f4c93f",
+      "title": "Carbon and its Compounds · Part 5",
+      "chapter": "Chemistry / Carbon and its Compounds",
+      "videos": [
+        {
+          "i": "6a9984ab1beb270ddec0d877",
+          "q": "Chemistry Carbon and its Compounds Part-5"
+        }
+      ],
+      "pdfs": [],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sync-8d6c243d43e4a70de81c",
+    "title": "Refraction of Light · Part 1",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f6fcbe8d21ba0f29aa7d9",
+        "q": "Refraction of Light Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6fd6e8d21ba0f29aa7db",
+        "q": "Home Physics REFRACTION of light Nirman Part-1 07-05-2026"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-fa576139b34dbfb42934",
+    "title": "Refraction of Light · Part 2",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f6fe1e8d21ba0f29aa7dd",
+        "q": "Refraction of Light Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6ff6e8d21ba0f29aa7e1",
+        "q": "Home Physics REFRACTION of light Nirman 2026 Part 02"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-482497dbf13fa1bbffdc",
+    "title": "Refraction of Light · Part 3",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f6fede8d21ba0f29aa7df",
+        "q": "Refraction of Light Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7001e8d21ba0f29aa7e3",
+        "q": "Home Physics REFRACTION of light Nirman 2026 Part 03"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-202650cbf49994b66d82",
+    "title": "Refraction of Light · Part 4",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f700ee8d21ba0f29aa7e5",
+        "q": "Refraction of Light Part-04"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7019e8d21ba0f29aa7e7",
+        "q": "Home Physics REFRACTION of light Nirman 2026 Part 04"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-9b910c72b47e256d9a2e",
+    "title": "Refraction of Light · Part 5",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f7023e8d21ba0f29aa7e9",
+        "q": "Home Physics Refraction of Light Part-5 14-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f702de8d21ba0f29aa7eb",
+        "q": "Home Physics REFRACTION of light Nirman 2026 Part 05"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-8932a6df11b57d674bba",
+    "title": "Refraction of Light · Part 6",
+    "chapter": "Physics / Refraction of Light",
+    "videos": [
+      {
+        "i": "6a5f7039e8d21ba0f29aa7ed",
+        "q": "Home Physics Refraction of Light Part-6 15-05-2026"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f7046e8d21ba0f29aa7ef",
+        "q": "Home Physics REFRACTION of light Nirman 2026 Part 06"
+      }
+    ],
+    "tests": []
+  }
+]

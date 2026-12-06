@@ -1,0 +1,47 @@
+[
+  {
+    "id": "g",
+    "name": "General Knowledge",
+    "chapters": 4,
+    "learningRecords": 63,
+    "videos": 46,
+    "pdfs": 114,
+    "tests": 43
+  },
+  {
+    "id": "r",
+    "name": "Reasoning",
+    "chapters": 11,
+    "learningRecords": 125,
+    "videos": 47,
+    "pdfs": 44,
+    "tests": 113
+  },
+  {
+    "id": "e",
+    "name": "English",
+    "chapters": 15,
+    "learningRecords": 193,
+    "videos": 76,
+    "pdfs": 145,
+    "tests": 114
+  },
+  {
+    "id": "m",
+    "name": "Mathematics",
+    "chapters": 10,
+    "learningRecords": 86,
+    "videos": 52,
+    "pdfs": 85,
+    "tests": 43
+  },
+  {
+    "id": "nirman-2026",
+    "name": "Nirman Batch 2026",
+    "chapters": 40,
+    "learningRecords": 151,
+    "videos": 147,
+    "pdfs": 146,
+    "tests": 0
+  }
+]

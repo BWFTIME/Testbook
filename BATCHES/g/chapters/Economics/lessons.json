@@ -1,0 +1,590 @@
+[
+  {
+    "id": "1-0",
+    "title": "Lecture-1 Basics Of Economy",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05a9a9794678687ed52f6a"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a9b1794678687ed52f6c"
+      },
+      {
+        "i": "6b05a9b9794678687ed52f6e"
+      },
+      {
+        "i": "6b05aaa4794678687ed52fa4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a9c2794678687ed52f70"
+      }
+    ]
+  },
+  {
+    "id": "1-1",
+    "title": "Lecture-2 Microeconomy",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05a9cb794678687ed52f72"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a9d3794678687ed52f74"
+      },
+      {
+        "i": "6b05a9dc794678687ed52f76"
+      },
+      {
+        "i": "6b05aaad794678687ed52fa6"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a9e4794678687ed52f78"
+      }
+    ]
+  },
+  {
+    "id": "1-2",
+    "title": "Lecture-3 Microeconomy Part-2",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05a9ed794678687ed52f7a"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a9f6794678687ed52f7c"
+      },
+      {
+        "i": "6b05a9ff794678687ed52f7e"
+      },
+      {
+        "i": "6b05aab6794678687ed52fa8"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa07794678687ed52f80"
+      }
+    ]
+  },
+  {
+    "id": "1-3",
+    "title": "Lecture-4 National Income",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aa10794678687ed52f82"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aa18794678687ed52f84"
+      },
+      {
+        "i": "6b05aa21794678687ed52f86"
+      },
+      {
+        "i": "6b05aabf794678687ed52faa"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa2a794678687ed52f88"
+      }
+    ]
+  },
+  {
+    "id": "1-4",
+    "title": "Lecture-5 National Income Part-2",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aa33794678687ed52f8a"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aa3b794678687ed52f8c"
+      },
+      {
+        "i": "6b05aa44794678687ed52f8e"
+      },
+      {
+        "i": "6b05aac7794678687ed52fac"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa4d794678687ed52f90"
+      }
+    ]
+  },
+  {
+    "id": "1-5",
+    "title": "Lecture-6 Budget & Taxation",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aa55794678687ed52f92"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aa5e794678687ed52f94"
+      },
+      {
+        "i": "6b05aa67794678687ed52f96"
+      },
+      {
+        "i": "6b05aad0794678687ed52fae"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa6f794678687ed52f98"
+      }
+    ]
+  },
+  {
+    "id": "1-6",
+    "title": "Lecture-7 Inflation & Unemployment",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aa78794678687ed52f9a"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aa81794678687ed52f9c"
+      },
+      {
+        "i": "6b05aad9794678687ed52fb0"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa89794678687ed52f9e"
+      }
+    ]
+  },
+  {
+    "id": "1-7",
+    "title": "Lecture-8 Banking System Part-1",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aa92794678687ed52fa0"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aae1794678687ed52fb2"
+      },
+      {
+        "i": "6b05aaea794678687ed52fb4"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05aa9b794678687ed52fa2"
+      }
+    ]
+  },
+  {
+    "id": "1-8",
+    "title": "Lecture-9 Banking System Part-2",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05aaf3794678687ed52fb6"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05aafb794678687ed52fb8"
+      },
+      {
+        "i": "6b05ab04794678687ed52fba"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05ab0d794678687ed52fbc"
+      }
+    ]
+  },
+  {
+    "id": "1-9",
+    "title": "Lecture-10 Monetary Policy",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05ab16794678687ed52fbe"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05ab27794678687ed52fc2"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05ab1e794678687ed52fc0"
+      }
+    ]
+  },
+  {
+    "id": "1-10",
+    "title": "Lecture-11 Balance Of Payments",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05a1f7794678687ed52e6b"
+      }
+    ],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b05a1f7794678687ed52e6a"
+      }
+    ]
+  },
+  {
+    "id": "1-11",
+    "title": "Lecture-12 Poverty",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b05a1f7794678687ed52e6d"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b05a1f8794678687ed52e6e"
+      },
+      {
+        "i": "6b05a1f8794678687ed52e6f"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b05a1f7794678687ed52e6c"
+      }
+    ]
+  },
+  {
+    "id": "1-12",
+    "title": "Lecture-13",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b07dd2bf745e2fe0d8cbfd8"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b07dd2bf745e2fe0d8cbfd9"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b07dd2cf745e2fe0d8cbfdc"
+      }
+    ]
+  },
+  {
+    "id": "1-13",
+    "title": "Lecture-14 5-Year Plan",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b092c0c7168aebcb5532a4d"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b092bca7168aebcb5532a3d"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b092c147168aebcb5532a4f"
+      }
+    ]
+  },
+  {
+    "id": "1-14",
+    "title": "Lecture-14 5-year Plan",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b0edaf4b4cf19291b251d18",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0edafab4cf19291b251d1a"
+      },
+      {
+        "i": "6b11516a4ae69fc2764f6ead"
+      },
+      {
+        "i": "6b1153124ae69fc2764f6f35"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0edb06b4cf19291b251d1e"
+      }
+    ]
+  },
+  {
+    "id": "1-15",
+    "title": "Lecture-14 5-year Plan (Pdf2 Notes)",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0edb00b4cf19291b251d1c"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-67f01b9db3752ca1d7f0",
+    "title": "Lecture-1 Basics Of Economy",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152bd4ae69fc2764f6f1b"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-a46c69ce37d8c215aaca",
+    "title": "Lecture-2 Microeconomics",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152c74ae69fc2764f6f1d"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-440c8ac1f0caaeedf0c4",
+    "title": "Lecture-3 Microeconomics Part-2",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152cd4ae69fc2764f6f1f"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-d3326b480d60051bd82c",
+    "title": "Lecture-4 National Income",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152d34ae69fc2764f6f21"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-ae21b40e8c524ac8217d",
+    "title": "Lecture-5 National Income Part-2",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152d94ae69fc2764f6f23"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-86ae980742ccdbff5de8",
+    "title": "Lecture-6 Budget & Taxation",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152df4ae69fc2764f6f25"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-19690702fc3ca8cdfcc2",
+    "title": "Lecture-7 Inflation & Unemployment",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152e64ae69fc2764f6f27"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-27ff8f49b15967b577cd",
+    "title": "Lecture-8 Banking System Part-1",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152ed4ae69fc2764f6f29"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-bf94ee0be81b81c04e5e",
+    "title": "Lecture-9 Banking System Part-2",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152f44ae69fc2764f6f2b"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-c8f92343ee11c6070b35",
+    "title": "Lecture-10 Monetary Policy",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152f94ae69fc2764f6f2d"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-45a2219bbdbdc5d7f6a2",
+    "title": "Lecture-11 Balance Of Payments",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [],
+    "tests": [
+      {
+        "i": "6b11526f4ae69fc2764f6f01"
+      }
+    ]
+  },
+  {
+    "id": "sync-3b42d0e35898016de751",
+    "title": "Lecture-11 Balance Of Payements",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1153004ae69fc2764f6f2f"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-0a54bfae4b633a83bbc6",
+    "title": "Lecture-12 Poverty",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b1152a54ae69fc2764f6f13",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b1152ab4ae69fc2764f6f15"
+      },
+      {
+        "i": "6b1153054ae69fc2764f6f31"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1152b74ae69fc2764f6f19"
+      }
+    ]
+  },
+  {
+    "id": "sync-cb85476febe505e04eab",
+    "title": "Lecture-12 Poverty (Pdf2 Notes)",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152b14ae69fc2764f6f17"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-efdf6af319a33e33dfea",
+    "title": "Lecture-13 Economic Policies & 1991 Reforms",
+    "chapter": "Economics",
+    "videos": [
+      {
+        "i": "6b1152754ae69fc2764f6f03",
+        "q": "720p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b11527b4ae69fc2764f6f05"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b1152874ae69fc2764f6f09"
+      }
+    ]
+  },
+  {
+    "id": "sync-78032894436bfbe8dda1",
+    "title": "Lecture-13 Economic Policies & 1991 Reforms (Pdf2 Notes)",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b1152814ae69fc2764f6f07"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-acba3ed59701360181da",
+    "title": "Lecture-13 Economics Policies & 1991 Reforms",
+    "chapter": "Economics",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b11530c4ae69fc2764f6f33"
+      }
+    ],
+    "tests": []
+  }
+]

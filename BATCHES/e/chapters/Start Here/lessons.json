@@ -1,0 +1,54 @@
+[
+  {
+    "id": "e2",
+    "title": "Parmar English Toppers Batch - Strategy",
+    "chapter": "Start Here",
+    "videos": [
+      {
+        "i": "6b067255a450da3574f4b6c5",
+        "q": "1080p"
+      },
+      {
+        "i": "6b066eaf238735e897d8f4e2"
+      }
+    ],
+    "pdfs": [],
+    "tests": []
+  },
+  {
+    "id": "e59",
+    "title": "Parmar Topers Batch English Schedule",
+    "chapter": "Start Here",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b067260a450da3574f4b6c7"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e60",
+    "title": "Editorial-7",
+    "chapter": "Start Here",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b06726ba450da3574f4b6c9"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e61",
+    "title": "Editorial-8",
+    "chapter": "Start Here",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b067277a450da3574f4b6cb"
+      }
+    ],
+    "tests": []
+  }
+]

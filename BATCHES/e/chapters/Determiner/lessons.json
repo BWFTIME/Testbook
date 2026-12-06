@@ -1,0 +1,68 @@
+[
+  {
+    "id": "e63",
+    "title": "Lecture-1 Determiners",
+    "chapter": "Determiner",
+    "videos": [
+      {
+        "i": "6b06728ca450da3574f4b6cf",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0672a2a450da3574f4b6d3"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b067297a450da3574f4b6d1"
+      }
+    ]
+  },
+  {
+    "id": "e66",
+    "title": "Lecture-1 Determiners (Pdf2 Notes)",
+    "chapter": "Determiner",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0672ada450da3574f4b6d5"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "e67",
+    "title": "Lecture-2 Determiners",
+    "chapter": "Determiner",
+    "videos": [
+      {
+        "i": "6b0672b7a450da3574f4b6d7",
+        "q": "1080p"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6b0672cda450da3574f4b6db"
+      }
+    ],
+    "tests": [
+      {
+        "i": "6b0672c2a450da3574f4b6d9"
+      }
+    ]
+  },
+  {
+    "id": "e70",
+    "title": "Lecture-2 Determiners (Pdf2 Notes)",
+    "chapter": "Determiner",
+    "videos": [],
+    "pdfs": [
+      {
+        "i": "6b0672d7a450da3574f4b6dd"
+      }
+    ],
+    "tests": []
+  }
+]

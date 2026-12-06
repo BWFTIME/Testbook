@@ -1,0 +1,21 @@
+{
+  "name": "ascend-five-batches-portable",
+  "version": "9.1.0",
+  "private": true,
+  "description": "Ascend learning workspace with recovered Parmar Toppers Batch catalog",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js",
+    "check": "node --check app.js && node --check server.js && node --check api/resource.js",
+    "setup:keys": "node tools/generate-env.cjs",
+    "verify:package": "node tools/verify-package.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "13.3.3",
+    "json5": "2.2.3",
+    "sanitize-html": "2.18.2"
+  }
+}

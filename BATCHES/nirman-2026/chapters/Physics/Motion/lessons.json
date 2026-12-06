@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sync-041d30bd9279498a13df",
+    "title": "Motion · Part 1",
+    "chapter": "Physics / Motion",
+    "videos": [
+      {
+        "i": "6a5f6db3e8d21ba0f29aa77d",
+        "q": "Motion Part-01"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6dbde8d21ba0f29aa77f",
+        "q": "Home Physics Motion Part-1 06-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-f7057f1e961eb1ffe2ab",
+    "title": "Motion · Part 2",
+    "chapter": "Physics / Motion",
+    "videos": [
+      {
+        "i": "6a5f6dcae8d21ba0f29aa781",
+        "q": "Motion Part-02"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6dd6e8d21ba0f29aa783",
+        "q": "Home Physics Motion Nirman Batch 2026 Part 2 07-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-724b165b3ed8ac85fc58",
+    "title": "Motion · Part 3",
+    "chapter": "Physics / Motion",
+    "videos": [
+      {
+        "i": "6a5f6de1e8d21ba0f29aa785",
+        "q": "Motion Part-03"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6dede8d21ba0f29aa787",
+        "q": "Home Physics Motion Nirman Batch 2026 Part 3 08-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-86fb5c9abbd4b74e4e76",
+    "title": "Motion · Part 4",
+    "chapter": "Physics / Motion",
+    "videos": [
+      {
+        "i": "6a5f6dfde8d21ba0f29aa789",
+        "q": "Motion Part-04"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e07e8d21ba0f29aa78b",
+        "q": "Home Physics Motion Part 4 09-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  },
+  {
+    "id": "sync-b4c6ff44ab84550f6586",
+    "title": "Motion · Part 5",
+    "chapter": "Physics / Motion",
+    "videos": [
+      {
+        "i": "6a5f6e13e8d21ba0f29aa78d",
+        "q": "Motion Part-05"
+      }
+    ],
+    "pdfs": [
+      {
+        "i": "6a5f6e1fe8d21ba0f29aa78f",
+        "q": "Home Physics Motion Nirman Batch 2026 Part 5 10-04-2026 PDF"
+      }
+    ],
+    "tests": []
+  }
+]
